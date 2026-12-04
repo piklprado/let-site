@@ -36,7 +36,7 @@ site:
 
 # Cor de destaque do site: salvia (nó verde) ou manteiga (nó amarelo).
 # As quatro cores do logo aparecem sempre na faixa do topo e do rodapé.
-tema: salvia
+tema: manteiga
 
 # Idiomas: o primeiro é o padrão (para onde a raiz do site redireciona)
 idiomas: [pt, en]
