@@ -29,11 +29,25 @@ with(labsite, {
 # ---------------------------------------------------------------------
 le_yaml <- function(f) if (file.exists(f)) yaml::read_yaml(f, eval.expr = FALSE) else list()
 
+# Remove campos vazios (null, "", listas vazias) para que fichas com todos
+# os campos do modelo, ainda não preenchidos, funcionem como se os campos
+# não existissem.
+limpa <- function(x) {
+  if (is.character(x) && length(x) > 1) return(x[nzchar(trimws(x))])
+  if (!is.list(x)) return(x)
+  x <- lapply(x, limpa)
+  vazio <- vapply(x, function(v) is.null(v) || length(v) == 0 ||
+                    (is.character(v) && length(v) == 1 && !nzchar(trimws(v))), logical(1))
+  x[!vazio]
+}
+tem_titulo <- function(pr) !is.null(pr$pt$titulo %||% NULL) || !is.null(pr$en$titulo %||% NULL)
+
 carrega_pessoas <- function() {
   arqs <- list.files("data/pessoas", pattern = "\\.ya?ml$", full.names = TRUE)
   arqs <- arqs[!startsWith(basename(arqs), "_")]          # _modelo.yml é ignorado
   ps <- lapply(arqs, function(f) {
-    p <- le_yaml(f)
+    p <- limpa(le_yaml(f))
+    p$projetos <- Filter(tem_titulo, p$projetos %||% list())   # ignora projetos ainda sem título
     p$slug <- p$slug %||% sub("\\.ya?ml$", "", basename(f))
     p
   })

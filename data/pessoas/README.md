@@ -27,6 +27,10 @@ nova_pessoa("Maria José Silva", categoria = "mestrado")
 
 ## Campos
 
+Todas as fichas já trazem **todos os campos**, com um comentário explicando
+cada um. Basta preencher o que quiser: campo vazio (ou projeto sem título)
+não aparece no site. Resumo dos campos:
+
 ```yaml
 nome: "Maria José Silva"
 categoria: mestrado        # coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico

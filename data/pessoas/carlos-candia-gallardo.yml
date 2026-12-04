@@ -1,9 +1,117 @@
+# =====================================================================
+#  Ficha pessoal de Carlos Candia-Gallardo
+#  Preencha os campos que quiser; campo vazio simplesmente não aparece.
+#  Guia completo: data/pessoas/README.md
+#  Dicas: use 2 espaços de recuo (nunca tab) e coloque entre aspas
+#  textos que tenham ":" ou "#". Textos longos usam "|" e as linhas
+#  seguintes recuadas (veja os exemplos).
+# =====================================================================
+
+# Nome como deve aparecer no site
 nome: "Carlos Candia-Gallardo"
+
+# Grupo na página Pessoas. Uma destas opções:
+#   coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
 categoria: pos-doc
-status: ex
+
+# Ordem dentro do grupo (opcional; número menor aparece antes)
+ordem:
+
+# Ano de entrada no laboratório, ex.: 2024
+inicio:
+
+# Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
+fim:
+
+# Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
+status: "ex"
+
+# Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: carlos-candia-gallardo.jpg
+foto:
+
+# E-mail de contato (aparece no perfil)
+email:
+
+# Links do perfil (deixe vazio o que não usar)
+links:
+  lattes:      # http://lattes.cnpq.br/...
+  orcid:       # https://orcid.org/0000-0000-0000-0000
+  scholar:     # https://scholar.google.com/citations?user=...
+  github:      # https://github.com/seu-usuario
+  site:        # página pessoal
+  cv:          # link para o currículo em PDF
+
+# ---------------- Português ----------------
 pt:
+  # Cargo ou vínculo, ex.: "Doutoranda em Ecologia (USP)"
   cargo: "Doutorado em Ecologia"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "Mestrado em Ecologia, USP (2022)"
+  formacao:
+    - ""
+
+  # Só para ex-integrantes: onde está agora, ex.: "Professora na UFMG"
   destino: "Pós-doutorado no Departamento de Fisiologia, IB-USP"
+
+# ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
+  # Cargo ou vínculo, ex.: "PhD student in Ecology (USP)"
   cargo: "PhD in Ecology"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "MSc in Ecology, USP (2022)"
+  formacao:
+    - ""
+
+  # Só para ex-integrantes: onde está agora, ex.: "Professor at UFMG"
   destino: "Postdoc, Department of Physiology, IB-USP"
+
+# ---------------- Publicações selecionadas ----------------
+# Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)
+# ex.: - "Silva, A. & Prado, P. I. (2025). Título. *Oikos*, 10, 1–12."
+publicacoes:
+  - ""
+
+# ---------------- Projetos de pesquisa ----------------
+# O projeto aparece no seu cartão da página Pessoas (título + resumo), no seu
+# perfil e na página Pesquisa, com você como responsável. Enquanto o título
+# estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
+# a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
+projetos:
+  - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    inicio:            # ano de início
+    fim:               # ano de término (vazio = em andamento)
+    destaque: false    # true = pode aparecer na página inicial
+    equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
+    imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
+    imagem_credito:    # quem fez a foto
+    pt:
+      titulo: ""       # título do projeto
+      resumo: ""       # uma ou duas frases: a pergunta e a abordagem
+      descricao:       # texto mais longo (opcional; use | e linhas recuadas)
+    en:
+      titulo: ""
+      resumo: ""
+      descricao:

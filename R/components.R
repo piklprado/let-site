@@ -157,7 +157,7 @@ monta_projetos <- function(base, pessoas) {
     if (is.null(pr$fim %||% NULL) && !is.null(p_resp) && eh_ex(p_resp)) pr$fim <- p_resp$fim
     out[[length(out) + 1]] <<- pr
   }
-  for (pr in base) adiciona(pr)
+  for (pr in Filter(function(pr) !is.null(pr$pt$titulo %||% pr$en$titulo %||% NULL), lapply(base, limpa))) adiciona(pr)
   if (length(pessoas)) {
     ordem <- order(match(vapply(pessoas, function(p) p$categoria %||% "", ""), cats, nomatch = 99),
                    vapply(pessoas, function(p) p$nome, ""))

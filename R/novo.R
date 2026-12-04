@@ -11,7 +11,8 @@ nova_pessoa <- function(nome, categoria = "doutorado", inicio = format(Sys.Date(
   destino <- file.path("data/pessoas", paste0(slug, ".yml"))
   if (file.exists(destino)) stop("Já existe: ", destino, call. = FALSE)
   modelo <- readLines("data/pessoas/_modelo.yml", encoding = "UTF-8")
-  modelo <- modelo[cumsum(!grepl("^#|^\\s*$", modelo)) > 0]   # tira o cabeçalho de instruções
+  modelo <- gsub("Nome Sobrenome", nome, modelo, fixed = TRUE)
+  modelo <- gsub("nome-sobrenome", slug, modelo, fixed = TRUE)
   modelo <- sub("^nome:.*$", sprintf('nome: "%s"', nome), modelo)
   modelo <- sub("^categoria:.*$", sprintf("categoria: %s", categoria), modelo)
   modelo <- sub("^inicio:.*$", sprintf("inicio: %s", inicio), modelo)

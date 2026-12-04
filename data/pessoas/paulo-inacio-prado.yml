@@ -1,13 +1,97 @@
+# =====================================================================
+#  Ficha pessoal de Paulo Inácio Prado
+#  Preencha os campos que quiser; campo vazio simplesmente não aparece.
+#  Guia completo: data/pessoas/README.md
+#  Dicas: use 2 espaços de recuo (nunca tab) e coloque entre aspas
+#  textos que tenham ":" ou "#". Textos longos usam "|" e as linhas
+#  seguintes recuadas (veja os exemplos).
+# =====================================================================
+
+# Nome como deve aparecer no site
 nome: "Paulo Inácio Prado"
+
+# Grupo na página Pessoas. Uma destas opções:
+#   coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
 categoria: coordenacao
+
+# Ordem dentro do grupo (opcional; número menor aparece antes)
+ordem:
+
+# Ano de entrada no laboratório, ex.: 2024
+inicio:
+
+# Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
+fim:
+
+# Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
+status:
+
+# Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: paulo-inacio-prado.jpg
+foto:
+
+# E-mail de contato (aparece no perfil)
+email:
+
+# Links do perfil (deixe vazio o que não usar)
+links:
+  lattes:      # http://lattes.cnpq.br/...
+  orcid:       # https://orcid.org/0000-0000-0000-0000
+  scholar:     # https://scholar.google.com/citations?user=...
+  github:      # https://github.com/seu-usuario
+  site:        # página pessoal
+  cv:          # link para o currículo em PDF
+
+# ---------------- Português ----------------
 pt:
+  # Cargo ou vínculo, ex.: "Doutoranda em Ecologia (USP)"
   cargo: "Professor do Departamento de Ecologia, IB-USP"
-  pesquisa_atual: |
-    Ecologia de comunidades.
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual: "Ecologia de comunidades."
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "Mestrado em Ecologia, USP (2022)"
+  formacao:
+    - ""
+
+  # Só para ex-integrantes: onde está agora, ex.: "Professora na UFMG"
+  destino:
+
+# ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
+  # Cargo ou vínculo, ex.: "PhD student in Ecology (USP)"
   cargo: "Professor, Department of Ecology, IB-USP"
-  pesquisa_atual: |
-    Community ecology.
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual: "Community ecology."
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "MSc in Ecology, USP (2022)"
+  formacao:
+    - ""
+
+  # Só para ex-integrantes: onde está agora, ex.: "Professor at UFMG"
+  destino:
+
+# ---------------- Publicações selecionadas ----------------
+# Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)
+# ex.: - "Silva, A. & Prado, P. I. (2025). Título. *Oikos*, 10, 1–12."
+publicacoes:
+  - ""
 
 # ---------------- Projetos de pesquisa ----------------
 # Cada projeto listado aqui aparece na página de Pesquisa com esta pessoa
