@@ -10,9 +10,13 @@
 # Nome como deve aparecer no site
 nome: "Renato A. Ferreira de Lima"
 
-# Grupo na página Pessoas. Uma destas opções:
-#   coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
-categoria: doutorado
+# Atividades que você desenvolve ou desenvolveu no laboratório. Informe
+# TODAS, da primeira até a última, separadas por vírgula, entre colchetes.
+# Opções: graduacao (iniciação científica) | mestrado | doutorado | pos-doc |
+#         pesquisadores (pesquisa associada) | tecnico | coordenacao
+# ex.: [graduacao, mestrado, doutorado]
+# Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
+categoria: [doutorado]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -43,8 +47,10 @@ links:
 
 # ---------------- Português ----------------
 pt:
-  # Cargo ou vínculo, ex.: "Doutoranda em Ecologia (USP)"
-  cargo: "Doutorado em Ecologia (IB-USP)"
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
+  vinculo_atual: "Professor"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -60,15 +66,17 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - ""
+    - "Doutorado em Ecologia (IB-USP)"
 
-  # Só para ex-integrantes: onde está agora, ex.: "Professora na UFMG"
-  destino: "Professor na ESALQ-USP"
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino: "ESALQ-USP"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
-  # Cargo ou vínculo, ex.: "PhD student in Ecology (USP)"
-  cargo: "PhD in Ecology (IB-USP)"
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
+  vinculo_atual: "Professor"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -84,10 +92,10 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - ""
+    - "PhD in Ecology (IB-USP)"
 
-  # Só para ex-integrantes: onde está agora, ex.: "Professor at UFMG"
-  destino: "Professor at ESALQ-USP"
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino: "ESALQ-USP"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

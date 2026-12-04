@@ -21,7 +21,7 @@ pull request**. A coordenação revisa e aprova antes de a página ir para o ar.
 
 ```r
 source("R/build_site.R")
-nova_pessoa("Maria José Silva", categoria = "mestrado")
+nova_pessoa("Maria José Silva", categoria = c("graduacao", "mestrado"))
 # cria data/pessoas/maria-jose-silva.yml a partir do modelo
 ```
 
@@ -33,8 +33,8 @@ não aparece no site. Resumo dos campos:
 
 ```yaml
 nome: "Maria José Silva"
-categoria: mestrado        # coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
-ordem: 1                   # opcional: ordem dentro da categoria (menor vem antes)
+categoria: [graduacao, mestrado]   # atividades no lab, da primeira à última (ver abaixo)
+ordem: 1                   # opcional: ordem dentro do grupo (menor vem antes)
 inicio: 2026               # ano de entrada
 fim:                       # ano de saída (ver abaixo)
 foto: maria-jose-silva.jpg # opcional: arquivo em assets/img/pessoas/
@@ -48,7 +48,7 @@ links:                     # opcionais
   cv: "https://.../cv.pdf"
 
 pt:
-  cargo: "Mestranda em Ecologia"
+  vinculo_atual: "Mestranda em Ecologia (USP)"   # curso, cargo ou ocupação atual
   pesquisa_atual: |        # opcional: texto livre antes dos projetos
     Aceita **markdown**.
   bio: |
@@ -56,10 +56,10 @@ pt:
   interesses: [Ecologia de comunidades, Modelos estatísticos]
   formacao:
     - "Bacharelado em Ciências Biológicas, USP (2024)"
-  destino:                 # só para ex-integrantes
+  destino:                 # só para ex-integrantes: instituição ou empresa atual
 
 en:
-  cargo: "MSc student in Ecology"
+  vinculo_atual: "MSc student in Ecology (USP)"
   pesquisa_atual: |
     ...
   interesses: [Community ecology, Statistical models]
@@ -139,7 +139,7 @@ projetos:
 Resultado:
 
 - na página Pesquisa, o projeto do aluno aparece como cartão em
-  **Subprojetos** do projeto pai, com nome, cargo e período;
+  **Subprojetos** do projeto pai, com nome, vínculo atual e período;
 - no perfil da coordenação, o projeto pai lista os subprojetos e seus
   responsáveis;
 - no perfil do aluno, aparece "Subprojeto de <projeto pai>";
@@ -147,6 +147,41 @@ Resultado:
 
 Os `id` disponíveis estão na ficha de quem coordena o projeto pai. Se o `id`
 em `dentro_de` não existir, o build avisa e mostra o projeto como principal.
+
+### Categorias: atividades no laboratório
+
+O campo `categoria` lista **todas** as atividades que a pessoa desenvolve ou
+desenvolveu no laboratório, da primeira até a última:
+
+```yaml
+categoria: [graduacao, mestrado, doutorado]
+```
+
+| Categoria | Atividade |
+|---|---|
+| `graduacao` | iniciação científica |
+| `mestrado` | mestrado |
+| `doutorado` | doutorado |
+| `pos-doc` | pós-doutorado |
+| `pesquisadores` | pesquisa associada |
+| `tecnico` | equipe técnica |
+| `coordenacao` | coordenação |
+
+- Na aba **Equipe atual**, a pessoa aparece no grupo da categoria **mais
+  alta**, na ordem coordenação → pesquisadores → pós-doc → doutorado →
+  mestrado → graduação → técnico.
+- Na aba **Ex-integrantes** e no perfil, as categorias aparecem da primeira à
+  última: "Iniciação científica, Mestrado, Doutorado".
+- A ordem e os rótulos ficam em `data/i18n.yml` (`categorias` e `categorias_item`).
+
+### Vínculo atual e destino
+
+- `vinculo_atual`: o curso (estudantes), o cargo (docentes, técnicos) ou, para
+  ex-integrantes, a ocupação atual ("Professora", "Analista ambiental").
+- `destino`: só para ex-integrantes, a **instituição ou empresa** onde estão
+  agora ("UNIFESP", "reGreen").
+
+Na lista de ex-integrantes os dois aparecem juntos: *Atualmente: Professora, UNIFESP*.
 
 ## Foto
 
@@ -161,12 +196,15 @@ Para mover alguém para a aba **Ex-integrantes**, basta preencher:
 ```yaml
 fim: 2027
 pt:
-  destino: "Professora na Universidade X"
+  vinculo_atual: "Professora"
+  destino: "Universidade X"
 en:
-  destino: "Professor at University X"
+  vinculo_atual: "Professor"
+  destino: "University X"
 ```
 
 Se o ano de saída for desconhecido, use `status: ex` no lugar de `fim`.
-Mantenha o `cargo` como era no laboratório ("Doutorado em Ecologia").
+O curso feito no laboratório fica registrado em `categoria` e, se quiser, em
+`formacao` ("Doutorado em Ecologia, USP (2023)").
 A lista de ex-integrantes é ordenada pelo ano de saída, do mais recente
 para o mais antigo.

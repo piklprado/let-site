@@ -320,7 +320,7 @@ O GitHub também mostra um link para esse guia sempre que alguém abre um PR.
 | `Pacote 'xxx' não instalado` | `install.packages(c("rmarkdown","knitr","yaml","commonmark"))` |
 | `pandoc not found` | Rode pelo RStudio ou instale o [Pandoc](https://pandoc.org/installing.html) |
 | Acentos estranhos (`Ã©`) | Salve os arquivos em UTF-8 (padrão do RStudio) |
-| Erro de YAML (`mapping values are not allowed`) | Coloque entre aspas textos com `:` — ex.: `cargo: "Professor: Ecologia"` |
+| Erro de YAML (`mapping values are not allowed`) | Coloque entre aspas textos com `:` — ex.: `vinculo_atual: "Professor: Ecologia"` |
 | A pessoa não aparece | O nome do arquivo não pode começar com `_` e deve terminar em `.yml` |
 | O post não aparece | Verifique `date:` (AAAA-MM-DD) e se não há `rascunho: true` |
 | GitHub Actions falhou num post | O post usa um pacote que o servidor não tem: renderize localmente e faça commit de `_freeze/` |

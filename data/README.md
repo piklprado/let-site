@@ -95,6 +95,8 @@ membros_atuais: {pt: "Equipe atual", en: "Current members"}
 ```
 
 As categorias de pessoas (`coordenacao`, `doutorado`, `mestrado`...) também
-ficam aqui, **na ordem em que aparecem** na página Pessoas. Para criar uma
+ficam aqui: `categorias` traz os rótulos dos grupos, **na ordem hierárquica**
+usada na página Pessoas, e `categorias_item` o rótulo de cada atividade no
+perfil e na lista de ex-integrantes. Para criar uma
 nova categoria, acrescente uma linha em `categorias:` e use o mesmo nome no
 campo `categoria:` das fichas.

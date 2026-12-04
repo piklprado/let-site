@@ -257,7 +257,7 @@ gera_pessoa <- function(p, lang) {
   cam <- caminho_pessoa(p$slug, lang)
   .site$root <- prefixo_raiz(cam)
 
-  cargo <- campo(p, "cargo")
+  cargo <- vinculo(p)
   ex <- eh_ex(p)
   links <- p$links %||% list()
   rot_links <- .site$i18n$links
@@ -294,17 +294,19 @@ gera_pessoa <- function(p, lang) {
   if (length(formacao)) lateral <- h(lateral, secao(tr("formacao"), h('<ul class="lista-simples"', attr_lang(formacao), '>', h(sprintf('<li>%s</li>', sapply(unlist(formacao), md, inline = TRUE))), '</ul>')))
   if (length(participa)) lateral <- h(lateral, secao(tr("participa"), h('<ul class="lista-simples">', h(sapply(participa, function(pr) sprintf('<li><a href="%s">%s</a></li>', ancora(pr), esc(campo(pr, "titulo"))))), '</ul>')))
 
-  aviso_ex <- if (ex) h('<p class="aviso-ex"><span class="selo selo-neutro">', tr("ex_membros"), '</span> ',
+  aviso_ex <- if (ex) h('<p class="aviso-ex"><span class="selo selo-neutro">', tr("ex_membro"), '</span> ',
                         if (nzchar(periodo(p))) sprintf('%s %s', tr("no_lab"), esc(periodo(p))) else "",
-                        if (!is.null(destino)) sprintf(' · %s: <span%s>%s</span>', tr("hoje"), attr_lang(destino), md(destino, inline = TRUE)) else "",
+                        if (!is.null(texto_atual(p))) sprintf(' · %s: %s', tr("hoje"), texto_atual(p)) else "",
                         '</p>') else ""
 
   voltar <- paste0(url("people"), if (ex) paste0("#", tr("ancora_ex")) else "")
   conteudo <- h(
     sprintf('<p class="migalha"><a href="%s">← %s</a></p>', voltar, tr("voltar_pessoas")),
     '<header class="perfil-cab">', avatar(p, "perfil-foto"), '<div>',
+    if (length(rotulos_categorias(p))) sprintf('<p class="sobretitulo">%s</p>', esc(paste(rotulos_categorias(p), collapse = " · "))) else "",
     sprintf('<h1>%s</h1>', esc(p$nome)),
-    if (!is.null(cargo)) sprintf('<p class="perfil-cargo"%s>%s</p>', attr_lang(cargo), esc(cargo)) else "",
+    # para ex-integrantes, o vínculo atual aparece em "Atualmente", no aviso abaixo
+    if (!ex && !is.null(cargo)) sprintf('<p class="perfil-cargo"%s>%s</p>', attr_lang(cargo), esc(cargo)) else "",
     aviso_ex,
     if (nzchar(lista_links)) h('<ul class="perfil-links">', lista_links, '</ul>') else "",
     '</div></header>',
@@ -435,7 +437,7 @@ relatorio_traducoes <- function() {
   langs <- idiomas()
   chaves <- unique(sapply(Filter(function(x) x$tipo == "pagina", .site$paginas), `[[`, "chave"))
   for (ch in chaves) for (l in langs) if (is.null(caminho(ch, l))) pend <- c(pend, sprintf("página '%s' sem versão [%s]", ch, l))
-  for (p in .site$pessoas) for (l in langs) for (cp in c("cargo", "pesquisa_atual")) {
+  for (p in .site$pessoas) for (l in langs) for (cp in c("vinculo_atual", "pesquisa_atual")) {
     if (!is.null(campo(p, cp, "pt")) && is.null(p[[l]][[cp]])) pend <- c(pend, sprintf("pessoa '%s': campo '%s' sem [%s]", p$slug, cp, l))
   }
   for (pr in .site$projetos) for (l in langs) if (is.null(pr[[l]]$titulo)) pend <- c(pend, sprintf("projeto '%s' sem [%s]", pr$id, l))

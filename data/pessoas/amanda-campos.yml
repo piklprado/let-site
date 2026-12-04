@@ -10,9 +10,13 @@
 # Nome como deve aparecer no site
 nome: "Amanda Campos"
 
-# Grupo na página Pessoas. Uma destas opções:
-#   coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
-categoria: doutorado
+# Atividades que você desenvolve ou desenvolveu no laboratório. Informe
+# TODAS, da primeira até a última, separadas por vírgula, entre colchetes.
+# Opções: graduacao (iniciação científica) | mestrado | doutorado | pos-doc |
+#         pesquisadores (pesquisa associada) | tecnico | coordenacao
+# ex.: [graduacao, mestrado, doutorado]
+# Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
+categoria: [doutorado]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -43,8 +47,10 @@ links:
 
 # ---------------- Português ----------------
 pt:
-  # Cargo ou vínculo, ex.: "Doutoranda em Ecologia (USP)"
-  cargo: "Doutoranda em Ecologia (USP)"
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
+  vinculo_atual: "Doutoranda em Ecologia (USP)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -61,13 +67,15 @@ pt:
   formacao:
     - ""
 
-  # Só para ex-integrantes: onde está agora, ex.: "Professora na UFMG"
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
-  # Cargo ou vínculo, ex.: "PhD student in Ecology (USP)"
-  cargo: "PhD student in Ecology (USP)"
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
+  vinculo_atual: "PhD student in Ecology (USP)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -84,7 +92,7 @@ en:
   formacao:
     - ""
 
-  # Só para ex-integrantes: onde está agora, ex.: "Professor at UFMG"
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
 
 # ---------------- Publicações selecionadas ----------------

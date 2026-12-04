@@ -42,6 +42,28 @@ avatar <- function(p, classe = "avatar") {
           classe, esc(iniciais(p$nome)))
 }
 
+# Vínculo atual (curso, cargo ou ocupação). Aceita o nome antigo `cargo`.
+vinculo <- function(p, lang = .site$lang) campo(p, "vinculo_atual", lang) %||% campo(p, "cargo", lang)
+
+# Categorias (atividades no laboratório). `categoria` aceita uma ou várias,
+# da primeira à última: [graduacao, mestrado, doutorado].
+ordem_categorias <- function() names(.site$i18n$categorias)
+categorias_de <- function(p) unique(as.character(unlist(p$categoria)))
+# A mais alta na ordem de i18n.yml (coordenacao ... tecnico): define o grupo
+categoria_principal <- function(p) {
+  cs <- categorias_de(p)
+  if (!length(cs)) return("")
+  cs[order(match(cs, ordem_categorias(), nomatch = 99))][1]
+}
+# Rótulos das categorias, da mais baixa para a mais alta (ordem inversa)
+rotulos_categorias <- function(p) {
+  cs <- categorias_de(p)
+  if (!length(cs)) return(character())
+  cs <- cs[order(-match(cs, ordem_categorias(), nomatch = 0))]
+  vapply(cs, function(ct) escolhe(.site$i18n$categorias_item[[ct]]) %||%
+           escolhe(.site$i18n$categorias[[ct]]) %||% ct, "", USE.NAMES = FALSE)
+}
+
 # Link para a página de uma pessoa (uso no texto: `r pessoa("ana-souza")`)
 pessoa <- function(slug) {
   p <- .site$pessoas[[slug]]
@@ -50,7 +72,7 @@ pessoa <- function(slug) {
 }
 
 cartao_pessoa <- function(p) {
-  cargo <- campo(p, "cargo")
+  cargo <- vinculo(p)
   h('<li class="pessoa">',
     sprintf('<a class="pessoa-link" href="%s">', url_pessoa(p$slug)),
     avatar(p),
@@ -77,16 +99,23 @@ resumo_pesquisa_cartao <- function(slug) {
   sprintf('<span class="pessoa-pesquisa">%s%s</span>', paste(tit, collapse = " · "), extra)
 }
 
+# "Atualmente: Professora, UNIFESP" (vínculo atual + destino)
+texto_atual <- function(p) {
+  partes <- c(esc(vinculo(p)), md(campo(p, "destino"), inline = TRUE))
+  partes <- partes[nzchar(partes)]
+  if (!length(partes)) return(NULL)
+  paste(partes, collapse = ", ")
+}
+
 linha_ex <- function(p) {
-  cargo <- campo(p, "cargo"); destino <- campo(p, "destino")
+  cats <- rotulos_categorias(p); atual <- texto_atual(p)
   per <- periodo(p)
   h(if (nzchar(per)) '<li class="ex">' else '<li class="ex sem-periodo">',
     if (nzchar(per)) sprintf('<span class="ex-periodo">%s</span>', esc(per)) else "",
     '<span class="ex-corpo">',
     sprintf('<a class="ex-nome" href="%s">%s</a>', url_pessoa(p$slug), esc(p$nome)),
-    if (!is.null(cargo)) sprintf(' <span class="ex-cargo"%s>%s</span>', attr_lang(cargo), esc(cargo)) else "",
-    if (!is.null(destino)) sprintf('<span class="ex-destino"><span class="rotulo">%s:</span> <span%s>%s</span></span>',
-                                   tr("hoje"), attr_lang(destino), md(destino, inline = TRUE)) else "",
+    if (length(cats)) sprintf(' <span class="ex-cargo">%s</span>', esc(paste(cats, collapse = ", "))) else "",
+    if (!is.null(atual)) sprintf('<span class="ex-destino"><span class="rotulo">%s:</span> %s</span>', tr("hoje"), atual) else "",
     '</span></li>')
 }
 
@@ -98,8 +127,8 @@ pessoas <- function() {
 
   cats <- names(.site$i18n$categorias)
   grupos <- ""
-  for (ct in c(cats, setdiff(unique(sapply(atuais, function(p) p$categoria %||% "")), cats))) {
-    membros <- Filter(function(p) identical(p$categoria %||% "", ct), atuais)
+  for (ct in c(cats, setdiff(unique(vapply(atuais, categoria_principal, "")), cats))) {
+    membros <- Filter(function(p) identical(categoria_principal(p), ct), atuais)
     if (!length(membros)) next
     membros <- membros[order(sapply(membros, function(p) p$ordem %||% 99), sapply(membros, function(p) p$nome))]
     rotulo <- escolhe(.site$i18n$categorias[[ct]]) %||% ct
@@ -159,7 +188,7 @@ monta_projetos <- function(base, pessoas) {
   }
   for (pr in Filter(function(pr) !is.null(pr$pt$titulo %||% pr$en$titulo %||% NULL), lapply(base, limpa))) adiciona(pr)
   if (length(pessoas)) {
-    ordem <- order(match(vapply(pessoas, function(p) p$categoria %||% "", ""), cats, nomatch = 99),
+    ordem <- order(match(vapply(pessoas, categoria_principal, ""), cats, nomatch = 99),
                    vapply(pessoas, function(p) p$nome, ""))
     for (p in pessoas[ordem]) for (pr in p$projetos) adiciona(pr, p$slug)
   }
@@ -223,7 +252,7 @@ linha_responsavel <- function(pr) {
 item_subprojeto <- function(sp) {
   titulo <- campo(sp, "titulo"); resumo <- campo(sp, "resumo")
   resp <- if (!is.null(sp$responsavel)) .site$pessoas[[sp$responsavel]] else NULL
-  cargo <- if (!is.null(resp)) campo(resp, "cargo") else NULL
+  cargo <- if (!is.null(resp)) vinculo(resp) else NULL
   meta <- c(if (!is.null(resp)) pessoa(sp$responsavel),
             if (!is.null(cargo)) esc(cargo),
             if (nzchar(periodo_projeto(sp))) esc(periodo_projeto(sp)),

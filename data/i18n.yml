@@ -21,6 +21,7 @@ sem_traducao:     {pt: "Este conteúdo ainda não está disponível em portuguê
 
 # Pessoas
 membros_atuais:   {pt: "Equipe atual",              en: "Current members"}
+ex_membro:        {pt: "Ex-integrante",             en: "Former member"}
 ex_membros:       {pt: "Ex-integrantes",            en: "Alumni"}
 ancora_atuais:    {pt: "atuais",                    en: "current"}
 ancora_ex:        {pt: "ex-integrantes",            en: "alumni"}
@@ -54,7 +55,8 @@ em_andamento:     {pt: "Em andamento",              en: "Ongoing"}
 atualizado:       {pt: "Atualizado em",             en: "Last updated"}
 feito_com:        {pt: "Feito com R Markdown",      en: "Built with R Markdown"}
 
-# Rótulos das categorias de pessoas (a ordem aqui = ordem na página)
+# Categorias = atividades no laboratório. Rótulos dos grupos da aba "Equipe atual".
+# A ordem aqui define a hierarquia: cada pessoa entra no grupo da categoria mais alta.
 categorias:
   coordenacao:     {pt: "Coordenação",                    en: "Principal investigators"}
   pesquisadores:   {pt: "Pesquisadores associados",       en: "Associate researchers"}
@@ -65,6 +67,16 @@ categorias:
   tecnico:         {pt: "Equipe técnica",                 en: "Staff"}
 
 # Rótulos dos links de perfil
+# Rótulo de cada categoria para uma pessoa (perfil e lista de ex-integrantes)
+categorias_item:
+  coordenacao:     {pt: "Coordenação",                    en: "Principal investigator"}
+  pesquisadores:   {pt: "Pesquisa associada",             en: "Associate researcher"}
+  pos-doc:         {pt: "Pós-doutorado",                  en: "Postdoc"}
+  doutorado:       {pt: "Doutorado",                      en: "PhD"}
+  mestrado:        {pt: "Mestrado",                       en: "MSc"}
+  graduacao:       {pt: "Iniciação científica",           en: "Undergraduate research"}
+  tecnico:         {pt: "Equipe técnica",                 en: "Staff"}
+
 links:
   lattes:   "Lattes"
   orcid:    "ORCID"

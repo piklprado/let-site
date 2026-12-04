@@ -1,7 +1,7 @@
 # =====================================================================
 #  Atalhos para criar conteúdo novo já no formato certo
 #
-#    nova_pessoa("Maria José Silva", categoria = "mestrado")
+#    nova_pessoa("Maria José Silva", categoria = c("graduacao", "mestrado"))
 #    novo_post("Seminário de métodos", titulo_en = "Methods seminar",
 #              autores = "ana-souza")
 # =====================================================================
@@ -14,7 +14,7 @@ nova_pessoa <- function(nome, categoria = "doutorado", inicio = format(Sys.Date(
   modelo <- gsub("Nome Sobrenome", nome, modelo, fixed = TRUE)
   modelo <- gsub("nome-sobrenome", slug, modelo, fixed = TRUE)
   modelo <- sub("^nome:.*$", sprintf('nome: "%s"', nome), modelo)
-  modelo <- sub("^categoria:.*$", sprintf("categoria: %s", categoria), modelo)
+  modelo <- sub("^categoria:.*$", sprintf("categoria: [%s]", paste(categoria, collapse = ", ")), modelo)
   modelo <- sub("^inicio:.*$", sprintf("inicio: %s", inicio), modelo)
   escreve_texto(modelo, destino)
   message("Criado: ", destino, "\nFoto (opcional): assets/img/pessoas/", slug, ".jpg")
