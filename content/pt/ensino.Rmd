@@ -6,7 +6,7 @@ lead: "Disciplinas com nossa participação."
 
 O laboratório participou da criação de disciplinas da graduação e da
 pós-graduação, além de cursos de curta duração. Nos sites das
-disciplinas você encontrar muito material para aprendizado.
+disciplinas você encontra muito material para aprendizado.
 
 ## Disciplinas atuais
 
@@ -15,6 +15,7 @@ disciplinas você encontrar muito material para aprendizado.
 [Pós-graduação USP]{.sobretitulo}
 
 ### Ecologia de Comunidades
+
 Introdução às principais teorias que propõem como a combinação de
 quatro grandes classes de processos criam e mantém as comunidades
 biológicas. 
@@ -43,12 +44,13 @@ inferência causal.
 Disciplina de introdução à ecologia, do ciclo básico do curso de graduação em
 ciências biológicas da USP.
 
-::: 
+:::
 
 ::: {.curso}
 [Curso intensivo]{.sobretitulo}
 
 ### Escola de Biomatemática da Bahia
+
 Curso intensivo sobre os fundamentos de construção de modelos
 matemáticos para descrever dinâmicas ecológicas, evolutivas e
 epidemiológicas. Salvador, Bianual.
@@ -61,10 +63,12 @@ epidemiológicas. Salvador, Bianual.
 
 ## Disciplinas e cursos anteriores
 
+::: {.curso-lista}
 ::: {.curso}
 [Curso intensivo]{.sobretitulo}
 
 ### Escolas de verão em biomatemática
+
 Cursos intensivos de construção de modelos matemáticos por grupos
 de estudantes das áreas de exatas e biológicas. São Paulo, 2011
 a 2020. [Wikisite](https://ecologia.ib.usp.br/ssmb/)
@@ -80,4 +84,5 @@ teórico-prático, para fomentar diálogos interdisciplinares para
 pesquisa e ação.  São Paulo, Julho
 de 2023. [Site](https://sites.usp.br/epischool/)
 
+:::
 :::

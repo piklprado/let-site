@@ -24,10 +24,6 @@ procedures, and tools. We seek to understand the network known as
 within it. And we want to produce scientific knowledge while keeping a
 critical eye on our own work.
 
-We study population and community ecology through models. Our questions
-concern how biodiversity varies across scales, what causes that variation,
-and how to build and test models that explain it.
-
 [Explore our research](`r url("research")`){.botao} [Join us](#colaboracao){.botao .botao-sec}
 :::
 
@@ -69,13 +65,13 @@ ultimas_postagens(3)
 ::: {.bloco-colab #colaboracao}
 [Students and collaboration]{.sobretitulo}
 
-## Work with us
+## Join LET
 
-We welcome undergraduate, master's, PhD students, postdoc researchers, as well as
-collaborations with other research groups.
+We welcome undergraduate, master's and PhD students and postdoctoral
+researchers, as well as collaborations with other research groups.
 
 1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
-2. **Meet our current team** on the [People](`r url(“people”)`) page. 
+2. **Meet our current team** on the [People](`r url("people")`) page.
 3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
 :::
 :::

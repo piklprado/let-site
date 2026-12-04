@@ -1,10 +1,10 @@
 ---
 title: "Recursos"
 key: resources
-lead: "Software e recursos para aprendizagem"
+lead: "Software e recursos para aprendizagem."
 ---
 
-Material produzido pelo LET para apoio à pesquisa e ensino
+Material produzido pelo LET para apoio à pesquisa e ao ensino.
 
 ```{r}
 recursos()

@@ -9,7 +9,7 @@ de diferentes espécies em interação para:
 
 - **Padrões de abundância e diversidade no espaço e no tempo** e suas
   causas, em estudos empíricos de diversos grupos taxonômicos.
-- **Modelos de processos geradores** deste padrões, utilizando
+- **Modelos de processos geradores** destes padrões, utilizando
   abordagens estatísticas, matemáticas e algorítmicas.
 
 

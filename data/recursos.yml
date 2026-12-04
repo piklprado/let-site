@@ -1,25 +1,23 @@
-# Recursos públicos do laboratório, em grupos.
-# Os links apontam para a wiki antiga; troque-os quando o material migrar.
+# Recursos públicos do laboratório, em grupos (ver data/README.md#recursos).
 
 - grupo: {pt: "Linguagem R", en: "R language"}
   itens:
     - tipo: {pt: "Pacote R", en: "R package"}
       titulo: {pt: "sads", en: "sads"}
-      descricao: {pt: "Ajuste e comparação de modelos de distribuição de abundância de espécies", en: "Tools to fit and compare models of species abundance distributions."}
+      descricao: {pt: "Ajuste e comparação de modelos de distribuição de abundância de espécies.", en: "Tools to fit and compare models of species abundance distributions."}
       url: "https://github.com/piLaboratory/sads"
     - tipo: {pt: "Pacote R", en: "R package"}
       titulo: {pt: "EcoVirtual", en: "EcoVirtual"}
-      descricao: {pt: "Ferramentas para ensino de modelos matemáticos em ecologia", en: "Tools for teaching of mathematical models in ecology."}
+      descricao: {pt: "Ferramentas para ensino de modelos matemáticos em ecologia.", en: "Tools for teaching mathematical models in ecology."}
       url: "https://github.com/ecovirt/EcoVirtual"
-      
 
 - grupo: {pt: "Recursos para ensino", en: "Teaching resources"}
   itens:
     - tipo: {pt: "Sítio web", en: "Website"}
-      titulo: {pt: "Portal EcoVirtual", en: "EcoVirtual"}
+      titulo: {pt: "Portal EcoVirtual", en: "EcoVirtual portal"}
       descricao: {pt: "Recursos computacionais para ensino de ecologia.", en: "Computational resources for teaching ecology."}
       url: "https://ecovirtual.ib.usp.br"
     - tipo: {pt: "Programa", en: "Software"}
       titulo: {pt: "NotaR", en: "NotaR"}
-      descricao: {pt: "Sistema para correção automática de exercícios em linguagem R.", en: "system for automatic grading of exercises in the R language."}
+      descricao: {pt: "Sistema para correção automática de exercícios em linguagem R.", en: "System for automatic grading of exercises in the R language."}
       url: "https://github.com/lageIBUSP/notaR"

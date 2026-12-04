@@ -1,35 +1,81 @@
 ---
 title: "Teaching"
 key: teaching
-lead: "Courses and teaching materials connected to the lab."
+lead: "Courses we take part in."
 ---
 
-The lab regularly contributes to undergraduate and graduate courses in
-Ecology at the University of São Paulo.
+The lab helped create undergraduate and graduate courses, as well as
+short courses. The course websites offer plenty of learning materials.
 
-## Courses
+## Current courses
 
 ::: {.curso-lista}
 ::: {.curso}
-[Graduate]{.sobretitulo}
+[Graduate · USP]{.sobretitulo}
 
-### Introduction to R (BIE5782)
+### Community Ecology
 
-The R language for ecological data analysis: data handling, graphics,
-regression, programming and simulation.
-[Course tutorials](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+An introduction to the main theories on how the combination of four
+broad classes of processes creates and maintains biological communities.
+
+[Course website](https://ecologia.ib.usp.br/bie5778)
 :::
 
 ::: {.curso}
-[Graduate]{.sobretitulo}
+[Graduate · USP]{.sobretitulo}
 
-### Statistical models in ecology
+### Introduction to Statistical Modelling
 
-Model fitting and selection by maximum likelihood.
-[Materials](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+Foundations and applications of statistical modelling in biological
+research, including linear models, maximum likelihood and Bayesian
+inference, model checking and validation, and causal inference.
+
+[Course website](https://bie5781.github.io/)
+:::
+
+::: {.curso}
+[Undergraduate · USP]{.sobretitulo}
+
+### Ecology from Individuals to Populations
+
+Introductory ecology course in the core curriculum of the
+undergraduate program in Biological Sciences at USP.
+:::
+
+::: {.curso}
+[Intensive course]{.sobretitulo}
+
+### Bahia School of Biomathematics
+
+Intensive course on the foundations of building mathematical models of
+ecological, evolutionary and epidemiological dynamics. Salvador,
+every two years. [Website](https://escolabiomat.com.br)
 :::
 :::
 
-## Materials
+<!-- Add other courses here: copy a ::: {.curso} ... ::: block -->
 
-Tutorials used in these courses are collected under [Resources](`r url("resources")`).
+## Past courses
+
+::: {.curso-lista}
+::: {.curso}
+[Intensive course]{.sobretitulo}
+
+### Summer Schools in Biomathematics
+
+Intensive courses in which mixed groups of students from the exact and
+biological sciences build mathematical models. São Paulo, 2011 to 2020.
+[Wiki](https://ecologia.ib.usp.br/ssmb/)
+:::
+
+::: {.curso}
+[Intensive course]{.sobretitulo}
+
+### Preparing for Epidemics
+
+A [São Paulo School of Advanced Science](https://espca.fapesp.br/home/)
+(ESPCA). Intensive theoretical and practical course to foster
+interdisciplinary dialogue for research and action. São Paulo, July
+2023. [Website](https://sites.usp.br/epischool/)
+:::
+:::

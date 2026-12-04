@@ -73,11 +73,11 @@ ultimas_postagens(3)
 
 ## Participe do LET
 
-Recebemos estudantes de iniciação científica, mestrado e doutorado, pesquisadores de pós-doutorado além
+Recebemos estudantes de iniciação científica, mestrado e doutorado, pesquisadores de pós-doutorado, além
 da colaboração com outros grupos de pesquisa.
 
 1. **Conheça as linhas de pesquisa** e os projetos na página de [Pesquisa](`r url("research")`).
-2. **Conheça nossa equipe atual** na página de [Pessoas](`r url("pessoas")`). 
+2. **Conheça nossa equipe atual** na página de [Pessoas](`r url("people")`). 
 3. **Converse com a coordenação** (`r pessoa("paulo-inacio-prado")`) e traga uma ideia de pergunta.
 :::
 :::
