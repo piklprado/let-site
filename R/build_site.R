@@ -179,7 +179,12 @@ renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_
   tmp <- file.path(pasta_trabalho, "index.Rmd")
   file.copy(fonte, tmp, overwrite = TRUE)
 
-  fmt <- rmarkdown::html_fragment(section_divs = FALSE, fig_width = 7, fig_height = 4.5)
+  # Fórmulas: marcadas para o MathJax (carregado só nos posts com `math: true`).
+  # O pandoc 3.11 trocou --mathjax por --math-method=mathjax; usamos a forma
+  # certa para a versão instalada, evitando o aviso "Deprecated: --mathjax".
+  arg_math <- if (rmarkdown::pandoc_available("3.11")) "--math-method=mathjax" else "--mathjax"
+  fmt <- rmarkdown::html_fragment(section_divs = FALSE, fig_width = 7, fig_height = 4.5,
+                                  mathjax = FALSE, pandoc_args = arg_math)
   fmt$knitr$opts_chunk$echo <- mostrar_codigo
   fmt$knitr$opts_chunk$message <- FALSE
   fmt$knitr$opts_chunk$warning <- FALSE
