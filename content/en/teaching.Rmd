@@ -49,7 +49,9 @@ undergraduate program in Biological Sciences at USP.
 
 Intensive course on the foundations of building mathematical models of
 ecological, evolutionary and epidemiological dynamics. Salvador,
-every two years. [Website](https://escolabiomat.com.br)
+every two years. 
+
+[Website](https://escolabiomat.com.br)
 :::
 :::
 
@@ -65,6 +67,7 @@ every two years. [Website](https://escolabiomat.com.br)
 
 Intensive courses in which mixed groups of students from the exact and
 biological sciences build mathematical models. São Paulo, 2011 to 2020.
+
 [Wiki](https://ecologia.ib.usp.br/ssmb/)
 :::
 
@@ -76,6 +79,8 @@ biological sciences build mathematical models. São Paulo, 2011 to 2020.
 A [São Paulo School of Advanced Science](https://espca.fapesp.br/home/)
 (ESPCA). Intensive theoretical and practical course to foster
 interdisciplinary dialogue for research and action. São Paulo, July
-2023. [Website](https://sites.usp.br/epischool/)
+2023. 
+
+[Website](https://sites.usp.br/epischool/)
 :::
 :::

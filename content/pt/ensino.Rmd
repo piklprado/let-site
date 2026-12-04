@@ -54,6 +54,7 @@ ciências biológicas da USP.
 Curso intensivo sobre os fundamentos de construção de modelos
 matemáticos para descrever dinâmicas ecológicas, evolutivas e
 epidemiológicas. Salvador, Bianual.
+
 [Site](https://escolabiomat.com.br)
 
 :::
@@ -71,7 +72,9 @@ epidemiológicas. Salvador, Bianual.
 
 Cursos intensivos de construção de modelos matemáticos por grupos
 de estudantes das áreas de exatas e biológicas. São Paulo, 2011
-a 2020. [Wikisite](https://ecologia.ib.usp.br/ssmb/)
+a 2020. 
+
+[Wikisite](https://ecologia.ib.usp.br/ssmb/)
 :::
 
 ::: {.curso}
@@ -82,7 +85,9 @@ a 2020. [Wikisite](https://ecologia.ib.usp.br/ssmb/)
 Uma [Escola São Paulo de Ciência Avançada](https://espca.fapesp.br/home/). Curso intensivo
 teórico-prático, para fomentar diálogos interdisciplinares para
 pesquisa e ação.  São Paulo, Julho
-de 2023. [Site](https://sites.usp.br/epischool/)
+de 2023. 
+
+[Site](https://sites.usp.br/epischool/)
 
 :::
 :::

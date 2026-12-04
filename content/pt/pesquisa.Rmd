@@ -5,7 +5,7 @@ lead: "Ecologia de populações e comunidades."
 ---
 
 Investigamos comunidades ecológicas, ou seja, sistemas de organismos
-de diferentes espécies em interação para:
+de diferentes espécies em interação com foco em:
 
 - **Padrões de abundância e diversidade no espaço e no tempo** e suas
   causas, em estudos empíricos de diversos grupos taxonômicos.
