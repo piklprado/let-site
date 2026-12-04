@@ -31,6 +31,7 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 .
 ├── _config.yml            Configurações gerais: nome, endereço, menu, cor do tema, URL
 ├── build.R                Gera o site em _site/  (source("build.R"))
+├── CONTRIBUTING.md        Guia da equipe: propor alterações, PRs, revisão, git
 ├── let-site.Rproj         Projeto do RStudio
 │
 ├── content/               PÁGINAS FIXAS, uma por idioma            → content/README.md
@@ -236,6 +237,22 @@ edita e abre um PR  ──►  gera o site, mostra  ──►  revisa e aprova  
   `previa-do-site`).
 - **A coordenação pode enviar direto para `main`**, sem PR.
 
+### Para a equipe: como propor e acompanhar alterações
+
+O passo a passo completo está no **[guia de contribuição](CONTRIBUTING.md)**:
+
+| Quero… | Guia |
+|---|---|
+| editar pelo navegador e abrir um PR | [Caminho A](CONTRIBUTING.md#caminho-a-tudo-pelo-navegador) |
+| incluir vários arquivos ou fotos no mesmo PR | [A2](CONTRIBUTING.md#a2-mais-de-um-arquivo-no-mesmo-pr) e [A3](CONTRIBUTING.md#a3-enviar-uma-foto-ou-outro-arquivo) |
+| ver se o site foi gerado e baixar a prévia | [A4](CONTRIBUTING.md#a4-acompanhar-a-verificação-e-ver-a-prévia) |
+| responder aos comentários da revisão | [A5](CONTRIBUTING.md#a5-responder-à-revisão) (navegador) ou [B3](CONTRIBUTING.md#b3-responder-à-revisão) (local) |
+| trabalhar na minha cópia local e abrir o PR | [Caminho B](CONTRIBUTING.md#caminho-b-cópia-local-no-seu-computador) |
+| revisar o PR de um colega | [Revisar o PR de outra pessoa](CONTRIBUTING.md#revisar-o-pr-de-outra-pessoa) |
+| um resumo de git e links para aprender | [Comandos](CONTRIBUTING.md#resumo-de-comandos-git) e [Para aprender mais](CONTRIBUTING.md#para-aprender-mais) |
+
+O GitHub também mostra um link para esse guia sempre que alguém abre um PR.
+
 ### Configuração (uma vez, pela conta de administrador)
 
 1. **Quem aprova:** em `.github/CODEOWNERS`, troque `@SEU-USUARIO-GITHUB` pelo
@@ -257,7 +274,7 @@ edita e abre um PR  ──►  gera o site, mostra  ──►  revisa e aprova  
 > Rulesets são gratuitos em repositórios **públicos** (o que o GitHub Pages
 > gratuito já exige). Em repositórios privados, exigem plano pago.
 
-### Revisando um PR
+### Revisando e aprovando um PR (coordenação)
 
 - **No navegador:** aba *Files changed* para ver o que mudou; aba *Checks* para
   o resultado do build e a prévia; **Review changes → Approve** e depois
