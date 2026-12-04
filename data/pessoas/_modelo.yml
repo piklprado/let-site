@@ -28,9 +28,8 @@ links:               # apague ou deixe vazio o que não usar
 # ---------------- Português ----------------
 pt:
   cargo: "Doutoranda em Ciência Política"
-  pesquisa_atual: |
-    Um ou dois parágrafos sobre a pesquisa que você desenvolve **agora**:
-    a pergunta, os dados, o método. Pode usar *markdown* e [links](https://exemplo.org).
+  pesquisa_atual: |                 # opcional: texto livre que abre a seção Pesquisa do perfil
+    Pode usar *markdown* e [links](https://exemplo.org).
   bio: |
     Breve trajetória acadêmica (opcional).
   interesses: [Tema 1, Tema 2, Tema 3]
@@ -44,13 +43,35 @@ pt:
 en:
   cargo: "PhD candidate in Political Science"
   pesquisa_atual: |
-    One or two paragraphs about your current research.
+    Optional free text.
   bio: |
   interesses: [Topic 1, Topic 2, Topic 3]
   formacao:
     - "MA in Political Science, University X (2024)"
     - "BA in Social Sciences, University Y (2021)"
   destino:
+
+# ---------------- Projetos de pesquisa ----------------
+# O projeto aparece: no seu cartão na página Pessoas (título + resumo),
+# no seu perfil e na página de Pesquisa, com você como responsável.
+# Estudantes: use `dentro_de` com o id de um projeto da orientação para
+# que o seu apareça como SUBPROJETO dele. Veja os ids na ficha da
+# coordenação (ex.: data/pessoas/paulo-inacio-prado.yml).
+# >>> Apague os "# " do início das linhas abaixo para ativar <<<
+# projetos:
+#   - id: nome-curto-do-projeto        # único no site; vira o endereço pesquisa/#nome-curto-do-projeto
+#     dentro_de: inferencia-modelos    # opcional: id do projeto "pai"
+#     inicio: 2026
+#     fim:                             # opcional; se você sair do lab, o projeto vira "encerrado"
+#     destaque: false                  # true = candidato a aparecer na página inicial
+#     equipe: []                       # opcional: outras pessoas (nomes dos arquivos)
+#     pt:
+#       titulo: "Título do projeto"
+#       resumo: "Uma ou duas frases: a pergunta e a abordagem."
+#       descricao: |                   # opcional: texto mais longo para o perfil e a página Pesquisa
+#     en:
+#       titulo: "Project title"
+#       resumo: "One or two sentences: the question and the approach."
 
 # Publicações selecionadas (iguais nos dois idiomas; use markdown)
 publicacoes:

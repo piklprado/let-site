@@ -7,7 +7,7 @@ for mudar o funcionamento do site.
 |---|---|
 | `build_site.R` | Função principal `build_site()`: lê dados, renderiza páginas, perfis, posts, gera a raiz, 404, sitemap e o relatório de traduções. Também cria o ambiente `labsite`, onde vivem todas as funções. |
 | `utils.R` | Utilitários: idiomas (`escolhe()`, `campo()`, `tr()`), links relativos (`url()`, `asset()`), markdown (`md()`), datas, preenchimento do layout (`preenche()`). |
-| `components.R` | Funções chamadas dentro dos `.Rmd`: `destaques()`, `projetos()`, `publicacoes()`, `pessoas()`, `recursos()`, `ultimas_postagens()`, `pessoa()`, `n_membros()`... |
+| `components.R` | `monta_projetos()` (junta os projetos das fichas e de `data/projetos.yml`, resolve `dentro_de`) e as funções chamadas dentro dos `.Rmd`: `destaques()`, `projetos()`, `publicacoes()`, `pessoas()`, `recursos()`, `ultimas_postagens()`, `pessoa()`, `n_membros()`... |
 | `novo.R` | Atalhos `nova_pessoa()` e `novo_post()`. |
 
 ## Dependências

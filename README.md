@@ -38,7 +38,7 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 │
 ├── data/                  DADOS ESTRUTURADOS (bilíngues)           → data/README.md
 │   ├── pessoas/           uma ficha .yml por pessoa + _modelo.yml  → data/pessoas/README.md
-│   ├── projetos.yml       projetos de pesquisa (e quais vão para a página inicial)
+│   ├── projetos.yml       projetos coletivos, sem responsável único (os demais ficam nas fichas)
 │   ├── publicacoes.yml    publicações
 │   ├── recursos.yml       tutoriais, cursos, códigos, bases de dados
 │   └── i18n.yml           textos fixos da interface ("Saiba mais", "Ex-integrantes"...)
@@ -71,7 +71,9 @@ vive em `assets/` e `layouts/`; o **motor** vive em `R/`.
 |-------------------------------------------------------|--------------------------------------------------|------|
 | Texto de apresentação da página inicial               | `content/pt/index.Rmd` e `content/en/index.Rmd`  | [content/](content/README.md#página-inicial) |
 | Quadro "Em resumo" e "Estudantes e colaboração"       | os mesmos `index.Rmd`                            | [content/](content/README.md#página-inicial) |
-| Projetos de pesquisa e os destaques da página inicial | `data/projetos.yml`                              | [data/](data/README.md#projetos) |
+| Meus projetos de pesquisa (e o resumo no meu cartão)  | `data/pessoas/meu-nome.yml` → `projetos:`        | [data/pessoas/](data/pessoas/README.md#projetos-de-pesquisa) |
+| Projeto de aluno como subprojeto de outro             | ficha do aluno → `dentro_de:`                    | [data/pessoas/](data/pessoas/README.md#subprojetos) |
+| Destaques da página inicial                           | `destaque: true` no projeto                      | [data/pessoas/](data/pessoas/README.md#projetos-de-pesquisa) |
 | Texto introdutório da página Pesquisa                 | `content/pt/pesquisa.Rmd`, `content/en/research.Rmd` | [content/](content/README.md#pesquisa) |
 | Publicações                                           | `data/publicacoes.yml`                           | [data/](data/README.md#publicações) |
 | Disciplinas (Ensino)                                  | `content/pt/ensino.Rmd`, `content/en/teaching.Rmd` | [content/](content/README.md#ensino) |

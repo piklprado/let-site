@@ -31,6 +31,11 @@ sobre:            {pt: "Sobre",                     en: "About"}
 interesses:       {pt: "Interesses",                en: "Interests"}
 formacao:         {pt: "Formação",                  en: "Education"}
 publicacoes_sel:  {pt: "Publicações selecionadas",  en: "Selected publications"}
+participa:        {pt: "Participa de",              en: "Also involved in"}
+responsavel:      {pt: "Responsável",               en: "Lead"}
+subprojetos:      {pt: "Subprojetos",               en: "Subprojects"}
+subprojeto_de:    {pt: "Subprojeto de",             en: "Part of"}
+projetos_encerrados: {pt: "Projetos encerrados",    en: "Completed projects"}
 projetos_lab:     {pt: "Projetos no laboratório",   en: "Lab projects"}
 no_lab:           {pt: "No laboratório",            en: "In the lab"}
 hoje:             {pt: "Atualmente",                en: "Now"}

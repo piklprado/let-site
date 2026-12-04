@@ -29,32 +29,26 @@ com blocos ou campos `pt` e `en` para o que muda de idioma.
 
 ## Projetos
 
-`projetos.yml` é uma lista. Cada projeto:
+**Os projetos de pesquisa ficam nas fichas pessoais**, no campo `projetos:`
+de `data/pessoas/<nome>.yml`. A pessoa da ficha é a responsável principal, e
+o projeto aparece no cartão dela na página Pessoas, no perfil e na página
+Pesquisa. Subprojetos (por exemplo, de estudantes) apontam para o projeto
+"pai" com `dentro_de:`. Tudo isso está em [pessoas/README.md](pessoas/README.md#projetos-de-pesquisa).
+
+`projetos.yml` serve só para projetos **sem um responsável único** na equipe
+(institucionais, coletivos). Os campos são os mesmos, mais `responsavel:` e
+`equipe:` opcionais:
 
 ```yaml
-- id: aves-mata-atlantica          # identificador único (vira âncora: pesquisa/#aves-mata-atlantica)
-  destaque: true                   # aparece na página inicial (máximo 4)
-  area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}  # rótulo do cartão
-  inicio: 2022                     # opcional
-  fim:                             # opcional; preenchido = "Encerrado"
-  pessoas: [paulo-inacio-prado, alan-barros]   # nomes dos arquivos em data/pessoas/
-  parceiros: {pt: "LEPAC (USP)", en: "LEPAC (USP)"}   # opcional
-  financiamento: {pt: "FAPESP", en: "FAPESP"}          # opcional
-  links:                           # opcional
-    - rotulo: {pt: "Dados", en: "Data"}
-      url: "https://..."
-  pt:
-    titulo: "Aves da Mata Atlântica"
-    resumo: "Uma frase para o cartão da página inicial."
-    descricao: |                   # opcional: texto longo da página Pesquisa
-      ...
-  en:
-    titulo: "Atlantic Forest birds"
-    resumo: "..."
+- id: rede-colaboracao
+  equipe: [paulo-inacio-prado, alan-barros]
+  pt: {titulo: "Rede de colaboração", resumo: "..."}
+  en: {titulo: "Collaboration network", resumo: "..."}
 ```
 
-- A ordem no arquivo é a ordem no site.
-- Quem está em `pessoas:` ganha o projeto listado no próprio perfil.
+Na página Pesquisa, os projetos aparecem nesta ordem: primeiro os de
+`projetos.yml`, depois os das fichas (coordenação, pós-doutorado, doutorado...).
+Projetos encerrados vão para uma lista compacta no fim.
 
 ## Publicações
 

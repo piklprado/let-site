@@ -214,6 +214,25 @@ gera_pagina_conteudo <- function(pg) {
                classe = if (eh_home) "pg-home" else paste0("pg-", pg$chave))
 }
 
+# Um projeto na página da pessoa responsável
+bloco_projeto_perfil <- function(pr) {
+  titulo <- campo(pr, "titulo"); texto <- campo(pr, "descricao") %||% campo(pr, "resumo")
+  pai <- if (!is.null(pr$dentro_de)) .site$projetos[[pr$dentro_de]] else NULL
+  subs <- subprojetos(pr$id)
+  meta <- c(if (!is.null(pai)) sprintf('%s <a href="%s">%s</a>', tr("subprojeto_de"), ancora(pai), esc(campo(pai, "titulo"))),
+            if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
+            if (pr$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
+  h('<div class="perfil-projeto">',
+    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
+    if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
+    if (!is.null(texto)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto), md(texto)) else "",
+    if (length(subs)) sprintf('<p class="perfil-subs"><span class="rotulo">%s:</span> %s</p>', tr("subprojetos"),
+                              paste(vapply(subs, function(sp) sprintf('<a href="%s">%s</a> (%s)', ancora(sp), esc(campo(sp, "titulo")),
+                                                                        esc(.site$pessoas[[sp$responsavel %||% ""]]$nome %||% "")), ""),
+                                    collapse = "; ")) else "",
+    '</div>')
+}
+
 gera_pessoa <- function(p, lang) {
   .site$lang <- lang
   cam <- caminho_pessoa(p$slug, lang)
@@ -221,10 +240,6 @@ gera_pessoa <- function(p, lang) {
 
   cargo <- campo(p, "cargo")
   ex <- eh_ex(p)
-  blocos <- list(
-    list(if (ex) "pesquisa_no_lab" else "pesquisa_atual", campo(p, "pesquisa_atual")),
-    list("sobre", campo(p, "bio"))
-  )
   links <- p$links %||% list()
   rot_links <- .site$i18n$links
   lista_links <- h(sapply(names(links), function(n) {
@@ -237,19 +252,28 @@ gera_pessoa <- function(p, lang) {
   interesses <- campo(p, "interesses")
   formacao <- campo(p, "formacao")
   destino <- campo(p, "destino")
-  meus_projetos <- Filter(function(pr) p$slug %in% unlist(pr$pessoas), .site$projetos)
+  meus_projetos <- projetos_de(p$slug)
+  participa <- participacoes_de(p$slug)
   pubs <- unlist(p$publicacoes)
 
   secao <- function(rotulo, corpo) sprintf('<section class="perfil-secao"><h2>%s</h2>%s</section>', rotulo, corpo)
 
+  # Pesquisa: texto livre (pesquisa_atual) + os projetos da ficha, com subprojetos
+  texto_pesq <- campo(p, "pesquisa_atual")
+  blocos_proj <- h(sapply(meus_projetos, bloco_projeto_perfil))
   principal <- ""
-  for (b in blocos) if (!is.null(b[[2]])) principal <- h(principal, secao(tr(b[[1]]), sprintf('<div class="prosa"%s>%s</div>', attr_lang(b[[2]]), md(b[[2]]))))
+  if (!is.null(texto_pesq) || length(meus_projetos))
+    principal <- secao(tr(if (ex) "pesquisa_no_lab" else "pesquisa_atual"),
+                       h(if (!is.null(texto_pesq)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto_pesq), md(texto_pesq)) else "",
+                         blocos_proj))
+  bio <- campo(p, "bio")
+  if (!is.null(bio)) principal <- h(principal, secao(tr("sobre"), sprintf('<div class="prosa"%s>%s</div>', attr_lang(bio), md(bio))))
   if (length(pubs)) principal <- h(principal, secao(tr("publicacoes_sel"), h('<ul class="pubs">', h(sprintf('<li>%s</li>', sapply(pubs, md, inline = TRUE))), '</ul>')))
 
   lateral <- ""
   if (length(interesses)) lateral <- h(lateral, secao(tr("interesses"), h('<ul class="etiquetas"', attr_lang(interesses), '>', h(sprintf('<li>%s</li>', esc(unlist(interesses)))), '</ul>')))
   if (length(formacao)) lateral <- h(lateral, secao(tr("formacao"), h('<ul class="lista-simples"', attr_lang(formacao), '>', h(sprintf('<li>%s</li>', sapply(unlist(formacao), md, inline = TRUE))), '</ul>')))
-  if (length(meus_projetos)) lateral <- h(lateral, secao(tr("projetos_lab"), h('<ul class="lista-simples">', h(sapply(meus_projetos, function(pr) sprintf('<li><a href="%s#%s">%s</a></li>', url("research"), pr$id, esc(campo(pr, "titulo"))))), '</ul>')))
+  if (length(participa)) lateral <- h(lateral, secao(tr("participa"), h('<ul class="lista-simples">', h(sapply(participa, function(pr) sprintf('<li><a href="%s">%s</a></li>', ancora(pr), esc(campo(pr, "titulo"))))), '</ul>')))
 
   aviso_ex <- if (ex) h('<p class="aviso-ex"><span class="selo selo-neutro">', tr("ex_membros"), '</span> ',
                         if (nzchar(periodo(p))) sprintf('%s %s', tr("no_lab"), esc(periodo(p))) else "",
@@ -414,7 +438,7 @@ build_site <- function(saida = "_site", refazer_posts = FALSE) {
   .site$gerados <- character()
 
   .site$pessoas <- carrega_pessoas()
-  .site$projetos <- le_yaml("data/projetos.yml")
+  .site$projetos <- monta_projetos(le_yaml("data/projetos.yml"), .site$pessoas)
   .site$publicacoes <- le_yaml("data/publicacoes.yml")
   .site$recursos <- le_yaml("data/recursos.yml")
   .site$posts <- carrega_posts()

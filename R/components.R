@@ -57,7 +57,24 @@ cartao_pessoa <- function(p) {
     '<span class="pessoa-texto">',
     sprintf('<span class="pessoa-nome">%s</span>', esc(p$nome)),
     if (!is.null(cargo)) sprintf('<span class="pessoa-cargo"%s>%s</span>', attr_lang(cargo), esc(cargo)) else "",
+    resumo_pesquisa_cartao(p$slug),
     '</span></a></li>')
+}
+
+# Resumo da pesquisa no cartão da equipe: vem dos projetos da própria ficha.
+# Um projeto: título + resumo. Vários: os títulos (até 3).
+resumo_pesquisa_cartao <- function(slug) {
+  prs <- projetos_de(slug)
+  prs <- Filter(function(pr) !pr$encerrado, prs)
+  if (!length(prs)) return("")
+  if (length(prs) == 1) {
+    t <- campo(prs[[1]], "titulo"); r <- campo(prs[[1]], "resumo")
+    return(h(sprintf('<span class="pessoa-pesquisa"%s>%s</span>', attr_lang(t), esc(t)),
+             if (!is.null(r)) sprintf('<span class="pessoa-resumo"%s>%s</span>', attr_lang(r), md(r, inline = TRUE)) else ""))
+  }
+  tit <- vapply(utils::head(prs, 3), function(pr) esc(campo(pr, "titulo")), "")
+  extra <- if (length(prs) > 3) sprintf(" +%d", length(prs) - 3) else ""
+  sprintf('<span class="pessoa-pesquisa">%s%s</span>', paste(tit, collapse = " · "), extra)
 }
 
 linha_ex <- function(p) {
@@ -109,53 +126,156 @@ pessoas <- function() {
 # Contagens para usar no texto: `r n_membros()`
 n_membros <- function() sum(!vapply(.site$pessoas, eh_ex, logical(1)))
 n_ex <- function() sum(vapply(.site$pessoas, eh_ex, logical(1)))
-n_projetos <- function(ativos = TRUE) {
-  if (!ativos) return(length(.site$projetos))
-  sum(vapply(.site$projetos, function(p) is.null(p$fim %||% NULL), logical(1)))
+# Projetos principais (sem contar subprojetos) em andamento
+n_projetos <- function(ativos = TRUE, subprojetos = FALSE) {
+  prs <- .site$projetos
+  if (!subprojetos) prs <- Filter(function(pr) is.null(pr$dentro_de), prs)
+  if (ativos) prs <- Filter(function(pr) !pr$encerrado, prs)
+  length(prs)
 }
 
 # ---------------------------------------------------------------------
 #  Projetos de pesquisa
+#  Vêm de duas fontes, juntadas por monta_projetos() no build:
+#   1. o campo `projetos:` de cada ficha em data/pessoas/ (a pessoa é a
+#      responsável principal);
+#   2. data/projetos.yml, para projetos sem um responsável único no lab
+#      (use `responsavel:` se houver).
+#  Um projeto com `dentro_de: <id>` é subprojeto do projeto <id>.
 # ---------------------------------------------------------------------
+monta_projetos <- function(base, pessoas) {
+  out <- list()
+  cats <- names(.site$i18n$categorias)
+  adiciona <- function(pr, resp = NULL) {
+    pr$responsavel <- pr$responsavel %||% resp
+    eq <- unique(c(unlist(pr$equipe), unlist(pr$pessoas)))
+    pr$equipe <- setdiff(eq, pr$responsavel)
+    tit <- pr$pt$titulo %||% pr$en$titulo %||% "projeto"
+    pr$id <- pr$id %||% slugify(paste(pr$responsavel %||% "", tit))
+    p_resp <- if (!is.null(pr$responsavel)) pessoas[[pr$responsavel]] else NULL
+    pr$encerrado <- !is.null(pr$fim %||% NULL) || (!is.null(p_resp) && eh_ex(p_resp))
+    if (is.null(pr$fim %||% NULL) && !is.null(p_resp) && eh_ex(p_resp)) pr$fim <- p_resp$fim
+    out[[length(out) + 1]] <<- pr
+  }
+  for (pr in base) adiciona(pr)
+  if (length(pessoas)) {
+    ordem <- order(match(vapply(pessoas, function(p) p$categoria %||% "", ""), cats, nomatch = 99),
+                   vapply(pessoas, function(p) p$nome, ""))
+    for (p in pessoas[ordem]) for (pr in p$projetos) adiciona(pr, p$slug)
+  }
+  ids <- vapply(out, `[[`, "", "id")
+  if (any(duplicated(ids))) warning("Projetos com id repetido: ", paste(unique(ids[duplicated(ids)]), collapse = ", "), call. = FALSE)
+  names(out) <- ids
+  for (i in seq_along(out)) {
+    pai <- out[[i]]$dentro_de %||% NULL
+    if (!is.null(pai) && is.null(out[[pai]])) {
+      message("  aviso: projeto '", out[[i]]$id, "' aponta para dentro_de: '", pai, "', que não existe. Mostrado como projeto principal.")
+      out[[i]]$dentro_de <- NULL
+    }
+  }
+  out
+}
+
+subprojetos <- function(id) Filter(function(pr) identical(pr$dentro_de, id), .site$projetos)
+# Projetos dos quais a pessoa é responsável principal
+projetos_de <- function(slug) Filter(function(pr) identical(pr$responsavel, slug), .site$projetos)
+# Projetos em que a pessoa participa (sem ser a responsável)
+participacoes_de <- function(slug) Filter(function(pr) slug %in% pr$equipe, .site$projetos)
+
+periodo_projeto <- function(pr) {
+  if (is.null(pr$inicio %||% NULL)) return("")
+  paste0(pr$inicio, "–", pr$fim %||% "")
+}
+
+ancora <- function(pr) paste0(url("research"), "#", pr$id)
+
 cartao_projeto <- function(pr) {
   titulo <- campo(pr, "titulo"); resumo <- campo(pr, "resumo")
   h('<article class="cartao">',
     if (!is.null(pr$area)) sprintf('<p class="cartao-sobre">%s</p>', esc(escolhe(pr$area))) else "",
-    sprintf('<h3%s><a href="%s#%s">%s</a></h3>', attr_lang(titulo), url("research"), pr$id, esc(titulo)),
+    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
     sprintf('<div class="cartao-texto"%s>%s</div>', attr_lang(resumo), md(resumo)),
-    sprintf('<a class="seta" href="%s#%s">%s</a>', url("research"), pr$id, tr("leia_mais")),
+    if (!is.null(pr$responsavel)) sprintf('<p class="cartao-resp">%s</p>', esc(.site$pessoas[[pr$responsavel]]$nome %||% "")) else "",
+    sprintf('<a class="seta" href="%s">%s</a>', ancora(pr), tr("leia_mais")),
     '</article>')
 }
 
 destaques <- function(n = 4) {
-  prs <- Filter(function(p) isTRUE(p$destaque), .site$projetos)
+  prs <- Filter(function(p) isTRUE(p$destaque) && !p$encerrado, .site$projetos)
   prs <- utils::head(prs, n)
   html_bloco('<div class="cartoes">', h(sapply(prs, cartao_projeto)), '</div>')
 }
 
-projetos <- function() {
-  itens <- sapply(.site$projetos, function(pr) {
-    titulo <- campo(pr, "titulo"); desc <- campo(pr, "descricao") %||% campo(pr, "resumo")
-    situacao <- if (!is.null(pr$fim %||% NULL)) tr("encerrado") else tr("em_andamento")
-    equipe <- unlist(pr$pessoas)
-    links <- pr$links %||% list()
-    h(sprintf('<article class="projeto" id="%s">', pr$id),
-      '<div class="projeto-meta">',
-      sprintf('<span class="selo%s">%s</span>', if (!is.null(pr$fim %||% NULL)) " selo-neutro" else "", situacao),
-      if (!is.null(pr$inicio %||% NULL)) sprintf('<span>%s</span>', esc(paste0(pr$inicio, "–", pr$fim %||% ""))) else "",
-      if (!is.null(pr$parceiros)) sprintf('<span>%s: %s</span>', tr("parceiros"), esc(escolhe(pr$parceiros))) else "",
-      if (!is.null(pr$financiamento)) sprintf('<span>%s</span>', esc(escolhe(pr$financiamento))) else "",
-      '</div>',
-      sprintf('<h3%s>%s</h3>', attr_lang(titulo), esc(titulo)),
-      sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
-      if (length(equipe)) sprintf('<p class="projeto-equipe"><span class="rotulo">%s:</span> %s</p>',
-                                  tr("equipe_projeto"), paste(sapply(equipe, pessoa), collapse = ", ")) else "",
-      if (length(links)) h('<p class="projeto-links">',
-                           h(sapply(links, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo))))),
-                           '</p>') else "",
-      '</article>')
-  })
-  html_bloco('<div class="projetos">', h(itens), '</div>')
+linha_responsavel <- function(pr) {
+  partes <- character()
+  if (!is.null(pr$responsavel))
+    partes <- c(partes, sprintf('<span class="rotulo">%s:</span> %s', tr("responsavel"), pessoa(pr$responsavel)))
+  if (length(pr$equipe))
+    partes <- c(partes, sprintf('<span class="rotulo">%s:</span> %s', tr("equipe_projeto"),
+                                paste(vapply(pr$equipe, pessoa, ""), collapse = ", ")))
+  if (!length(partes)) return("")
+  sprintf('<p class="projeto-equipe">%s</p>', paste(partes, collapse = " &nbsp;·&nbsp; "))
+}
+
+item_subprojeto <- function(sp) {
+  titulo <- campo(sp, "titulo"); resumo <- campo(sp, "resumo")
+  resp <- if (!is.null(sp$responsavel)) .site$pessoas[[sp$responsavel]] else NULL
+  cargo <- if (!is.null(resp)) campo(resp, "cargo") else NULL
+  meta <- c(if (!is.null(resp)) pessoa(sp$responsavel),
+            if (!is.null(cargo)) esc(cargo),
+            if (nzchar(periodo_projeto(sp))) esc(periodo_projeto(sp)),
+            if (sp$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
+  h(sprintf('<li class="subprojeto" id="%s">', sp$id),
+    sprintf('<p class="sub-titulo"%s>%s</p>', attr_lang(titulo), esc(titulo)),
+    if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
+    if (!is.null(resumo)) sprintf('<p class="sub-resumo"%s>%s</p>', attr_lang(resumo), md(resumo, inline = TRUE)) else "",
+    '</li>')
+}
+
+artigo_projeto <- function(pr) {
+  titulo <- campo(pr, "titulo"); desc <- campo(pr, "descricao") %||% campo(pr, "resumo")
+  links <- pr$links %||% list()
+  subs <- subprojetos(pr$id)
+  subs <- subs[order(vapply(subs, function(s) s$encerrado, logical(1)))]   # ativos primeiro
+  h(sprintf('<article class="projeto" id="%s">', pr$id),
+    '<div class="projeto-meta">',
+    sprintf('<span class="selo%s">%s</span>', if (pr$encerrado) " selo-neutro" else "",
+            if (pr$encerrado) tr("encerrado") else tr("em_andamento")),
+    if (nzchar(periodo_projeto(pr))) sprintf('<span>%s</span>', esc(periodo_projeto(pr))) else "",
+    if (!is.null(pr$parceiros)) sprintf('<span>%s: %s</span>', tr("parceiros"), esc(escolhe(pr$parceiros))) else "",
+    if (!is.null(pr$financiamento)) sprintf('<span>%s</span>', esc(escolhe(pr$financiamento))) else "",
+    '</div>',
+    sprintf('<h3%s>%s</h3>', attr_lang(titulo), esc(titulo)),
+    sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
+    linha_responsavel(pr),
+    if (length(links)) h('<p class="projeto-links">',
+                         h(sapply(links, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo))))),
+                         '</p>') else "",
+    if (length(subs)) h('<div class="subprojetos">',
+                        sprintf('<h4>%s <span class="contagem">%d</span></h4>', tr("subprojetos"), length(subs)),
+                        '<ul>', h(sapply(subs, item_subprojeto)), '</ul></div>') else "",
+    '</article>')
+}
+
+projetos <- function(encerrados = TRUE) {
+  principais <- Filter(function(pr) is.null(pr$dentro_de), .site$projetos)
+  ativos <- Filter(function(pr) !pr$encerrado, principais)
+  fechados <- Filter(function(pr) pr$encerrado, principais)
+  out <- h('<div class="projetos">', h(sapply(ativos, artigo_projeto)), '</div>')
+  if (encerrados && length(fechados)) {
+    out <- h(out, sprintf('<h3 class="projetos-encerrados-titulo">%s</h3>', tr("projetos_encerrados")),
+             '<ul class="projetos-encerrados">',
+             h(sapply(fechados, function(pr) {
+               t <- campo(pr, "titulo")
+               meta <- c(if (!is.null(pr$responsavel)) pessoa(pr$responsavel),
+                         if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)))
+               h(sprintf('<li id="%s"><span class="enc-titulo"%s>%s</span>', pr$id, attr_lang(t), esc(t)),
+                 if (length(meta)) sprintf(' <span class="enc-meta">%s</span>', paste(meta, collapse = " · ")) else "",
+                 if (length(subprojetos(pr$id))) h('<ul>', h(sapply(subprojetos(pr$id), item_subprojeto)), '</ul>') else "",
+                 '</li>')
+             })), '</ul>')
+  }
+  html_bloco(out)
 }
 
 # ---------------------------------------------------------------------

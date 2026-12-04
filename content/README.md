@@ -43,8 +43,8 @@ Em chunks ```` ```{r} ````:
 
 | Função | Mostra | Dados |
 |---|---|---|
-| `destaques()` | cartões dos projetos com `destaque: true` | `data/projetos.yml` |
-| `projetos()` | lista completa de projetos | `data/projetos.yml` |
+| `destaques()` | cartões dos projetos com `destaque: true` | `projetos:` das fichas + `data/projetos.yml` |
+| `projetos()` | projetos em andamento (com subprojetos) e lista de encerrados | idem |
 | `publicacoes()` | publicações agrupadas por ano | `data/publicacoes.yml` |
 | `pessoas()` | abas Equipe atual / Ex-integrantes | `data/pessoas/` |
 | `recursos()` | recursos agrupados | `data/recursos.yml` |
@@ -89,7 +89,7 @@ Blocos podem ser aninhados; cada `:::` fecha o último aberto.
 2. **Em resumo** (`.hero-lado`): lista curta. Os números com `` `r n_...()` ``
    se atualizam sozinhos.
 3. **Pesquisa em destaque**: `destaques()`. Para escolher os projetos,
-   use `destaque: true` em `data/projetos.yml` (até 4 aparecem).
+   use `destaque: true` no projeto, na ficha do responsável (até 4 aparecem).
 4. **Atualizações**: `ultimas_postagens(3)` mostra os últimos posts.
 5. **Estudantes e colaboração** (`.bloco-colab`): a lista numerada vira os
    passos. O botão "Faça parte" do topo leva até aqui (`#colaboracao`).
@@ -97,8 +97,9 @@ Blocos podem ser aninhados; cada `:::` fecha o último aberto.
 ## Pesquisa
 
 `pt/pesquisa.Rmd` / `en/research.Rmd`: texto sobre as linhas de pesquisa,
-seguido de `projetos()` e `publicacoes()`. Os projetos e as publicações em
-si são editados em [`data/`](../data/README.md).
+seguido de `projetos()` e `publicacoes()`. Os projetos são editados nas
+fichas pessoais ([`data/pessoas/`](../data/pessoas/README.md#projetos-de-pesquisa))
+e as publicações em [`data/publicacoes.yml`](../data/README.md#publicações).
 
 ## Ensino
 
