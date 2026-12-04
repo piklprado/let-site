@@ -14,7 +14,8 @@ Use letras minúsculas, sem acentos, com hífens. Arquivos que começam com `_`
 
 **Pelo GitHub:** abra [`_modelo.yml`](_modelo.yml), copie o conteúdo, clique
 em **Add file → Create new file** nesta pasta, dê o nome `seu-nome.yml`,
-cole, preencha e faça o commit.
+cole e preencha. Termine com **Commit changes… → Propose changes → Create
+pull request**. A coordenação revisa e aprova antes de a página ir para o ar.
 
 **Pelo R:**
 

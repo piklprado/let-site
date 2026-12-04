@@ -1,0 +1,5 @@
+# Quem precisa aprovar alterações antes da publicação.
+# TROQUE pelo seu usuário do GitHub (ex.: @fulano). Pode listar mais de uma
+# pessoa ou restringir por pasta, por exemplo:
+#   /data/pessoas/   @usuario-coordenacao @usuario-pos-doc
+*   @SEU-USUARIO-GITHUB

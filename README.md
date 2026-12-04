@@ -19,8 +19,9 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 2. [Como editar cada seção](#como-editar-cada-seção)
 3. [Como renderizar o site](#como-renderizar-o-site)
 4. [Como o bilinguismo funciona](#como-o-bilinguismo-funciona)
-5. [Publicação](#publicação)
-6. [Problemas comuns](#problemas-comuns)
+5. [Revisão e publicação](#revisão-e-publicação)
+6. [Publicação](#publicação)
+7. [Problemas comuns](#problemas-comuns)
 
 ---
 
@@ -58,7 +59,13 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 │
 ├── _freeze/               posts já renderizados (VERSIONAR — ver blog/README.md)
 ├── _site/                 site gerado (NÃO versionar; criado pelo build)
-└── .github/workflows/     publicação automática no GitHub Pages
+├── .dir-locals.el         Emacs: `C-x p c` gera o site
+└── .github/
+    ├── workflows/
+    │   ├── verificar.yml  gera o site em cada pull request (sem publicar)
+    │   └── publicar.yml   publica no GitHub Pages a cada merge em main
+    ├── CODEOWNERS         quem aprova as alterações
+    └── pull_request_template.md   checklist dos pull requests
 ```
 
 Regra geral: **conteúdo** vive em `content/`, `data/` e `blog/`; **aparência**
@@ -104,9 +111,14 @@ menu: [research, teaching, people, resources]   # itens e ordem do menu
 
 ### Editando pelo GitHub (sem instalar nada)
 
+As alterações da equipe passam por **revisão antes de ir para o ar**
+(ver [Revisão e publicação](#revisão-e-publicação)):
+
 1. Abra o arquivo no GitHub e clique no lápis (**Edit this file**).
-2. Faça a alteração e, embaixo, clique em **Commit changes**.
-3. Em 2 a 3 minutos o site está atualizado (acompanhe na aba **Actions**).
+2. Faça a alteração e clique em **Commit changes…** → **Propose changes**.
+3. Na tela seguinte, clique em **Create pull request** e descreva o que mudou.
+4. Uma verificação automática gera o site e mostra se há erros (✓ ou ✗).
+5. A coordenação revisa e aprova; o site é atualizado em 2 a 3 minutos.
 
 Isso funciona para fichas pessoais, projetos, publicações, recursos e textos
 das páginas. Posts com código R que geram gráficos precisam ser renderizados
@@ -139,7 +151,9 @@ e abra `let-site.Rproj` no RStudio.
 source("build.R")
 ```
 
-ou, no terminal, `Rscript build.R`. O resultado vai para `_site/`. No final
+ou, no terminal, `Rscript build.R`. No Emacs, `C-x p c` (`project-compile`)
+roda o build na raiz do projeto a partir de qualquer arquivo aberto
+(configurado em `.dir-locals.el`). O resultado vai para `_site/`. No final
 aparece um resumo, incluindo a lista de **traduções pendentes**:
 
 ```
@@ -206,14 +220,63 @@ build_site(saida = "outra-pasta")  # grava em outro lugar
 
 ---
 
+## Revisão e publicação
+
+```
+alguém da equipe          verificar.yml              coordenação          publicar.yml
+edita e abre um PR  ──►  gera o site, mostra  ──►  revisa e aprova  ──►  publica no
+(branch própria)          erros e uma prévia        (merge em main)      GitHub Pages
+```
+
+- **Nada vai para o ar sem aprovação.** Só `main` é publicada, e só a
+  coordenação pode juntar alterações em `main`.
+- **Cada pull request é verificado.** O site é gerado num servidor do
+  GitHub; o resumo (erros, avisos de imagem, traduções pendentes) aparece na
+  aba *Checks* do PR, com uma prévia do site para baixar (artefato
+  `previa-do-site`).
+- **A coordenação pode enviar direto para `main`**, sem PR.
+
+### Configuração (uma vez, pela conta de administrador)
+
+1. **Quem aprova:** em `.github/CODEOWNERS`, troque `@SEU-USUARIO-GITHUB` pelo
+   seu usuário do GitHub (e de quem mais puder aprovar).
+2. **Equipe:** *Settings → Collaborators → Add people*, com o papel **Write**.
+3. **Proteção da `main`:** *Settings → Rules → Rulesets → New ruleset → New
+   branch ruleset*:
+   - *Ruleset name:* `Proteger main`; *Enforcement status:* **Active**
+   - *Bypass list:* **Add bypass → Repository admin** (para você continuar
+     enviando direto)
+   - *Target branches:* **Add target → Include default branch**
+   - Marque **Restrict deletions** e **Block force pushes**
+   - Marque **Require a pull request before merging**, com
+     *Required approvals* = 1 e **Require review from Code Owners**
+   - Marque **Require status checks to pass** → *Add checks* → `verificar`
+     (o nome aparece depois do primeiro PR)
+   - **Create**
+
+> Rulesets são gratuitos em repositórios **públicos** (o que o GitHub Pages
+> gratuito já exige). Em repositórios privados, exigem plano pago.
+
+### Revisando um PR
+
+- **No navegador:** aba *Files changed* para ver o que mudou; aba *Checks* para
+  o resultado do build e a prévia; **Review changes → Approve** e depois
+  **Merge pull request**. Para pedir ajustes, use **Request changes** com
+  comentários nas linhas.
+- **No Emacs (Magit + Forge):** `N f f` busca os PRs; abra o PR, faça
+  checkout (`b y`), gere o site (`C-x p c`) e veja localmente.
+- **Pela linha de comando:** `gh pr checkout 12 && Rscript build.R`.
+
+---
+
 ## Publicação
 
 ### GitHub Pages (automático)
 
 1. Envie o repositório para o GitHub (branch `main`).
 2. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
-3. A cada `push` em `main`, o fluxo `.github/workflows/publicar.yml` instala
-   o R, roda `build.R` e publica `_site/`.
+3. A cada `push` (ou merge de PR) em `main`, o fluxo
+   `.github/workflows/publicar.yml` instala o R, roda `build.R` e publica `_site/`.
 4. Ajuste `site.url` no `_config.yml` para o endereço final.
 
 ### Endereço institucional

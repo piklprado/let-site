@@ -1,0 +1,50 @@
+# Verifica cada pull request ANTES da publicação: gera o site, mostra o
+# resultado (erros, avisos, traduções pendentes) e guarda uma prévia para
+# baixar. Nada é publicado aqui; a publicação só acontece no merge em main
+# (ver publicar.yml).
+name: Verificar alterações
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verificar-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    env:
+      LANG: C.UTF-8
+    steps:
+      - uses: actions/checkout@v6
+      - uses: r-lib/actions/setup-pandoc@v2
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Instalar pacotes R
+        run: Rscript -e 'install.packages(c("rmarkdown", "knitr", "yaml", "commonmark"))'
+      - name: Gerar site
+        shell: bash
+        run: Rscript build.R 2>&1 | tee build.log
+      - name: Resumo para revisão
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "## Resultado do build"
+            echo '```'
+            cat build.log 2>/dev/null || echo "(sem log)"
+            echo '```'
+            echo "**Prévia:** baixe o artefato \`previa-do-site\` no fim desta página,"
+            echo "descompacte e rode \`python3 -m http.server\` dentro da pasta."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: previa-do-site
+          path: _site
+          retention-days: 14
