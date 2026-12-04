@@ -1,5 +1,9 @@
 # Site do LET — Laboratório de Ecologia Teórica
 
+> Para ler esta documentação no navegador, com links entre os guias, rode
+> `source("documentacao.R")` (ou `Rscript documentacao.R`) e abra
+> `_docs/README.html`.
+
 Site do Laboratório de Ecologia Teórica (Departamento de Ecologia, IB-USP).
 É um site **estático e bilíngue** (português primeiro, inglês depois), escrito
 em **R Markdown** e publicado pelo **GitHub Pages**.
@@ -31,6 +35,7 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 .
 ├── _config.yml            Configurações gerais: nome, endereço, menu, cor do tema, URL
 ├── build.R                Gera o site em _site/  (source("build.R"))
+├── documentacao.R         Gera estes READMEs em HTML em _docs/ (para ler localmente)
 ├── CONTRIBUTING.md        Guia da equipe: propor alterações, PRs, revisão, git
 ├── let-site.Rproj         Projeto do RStudio
 │

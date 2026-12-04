@@ -16,7 +16,7 @@ outra versão também (ou anote para traduzir depois: o build avisa).
 
 ## Anatomia de uma página
 
-```markdown
+````markdown
 ---
 title: "Pesquisa"                  # título (e rótulo no menu)
 key: research                      # liga as versões pt/en
@@ -30,9 +30,9 @@ Texto em **markdown**.
 ## Um subtítulo
 
 ```{r}
-projetos()        # bloco gerado a partir de data/projetos.yml
+projetos()        # bloco gerado a partir dos projetos das fichas pessoais
 ```
-```
+````
 
 - Texto comum é markdown: `**negrito**`, `*itálico*`, `[link](https://...)`, listas com `-`.
 - Chunks de R **não mostram o código** nas páginas fixas (nos posts mostram).
