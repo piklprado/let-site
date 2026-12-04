@@ -94,7 +94,7 @@ vive em `assets/` e `layouts/`; o **motor** vive em `R/`.
 site:
   sigla: "let"                      # ao lado do símbolo no cabeçalho
   nome: {pt: "...", en: "..."}      # nome completo
-  email: "let@ib.usp.br"            # vazio = não aparece
+  email: "prado@ib.usp.br"            # vazio = não aparece
   redes: {github: "...", ...}       # links do rodapé
   url: "https://..."                # endereço público final (metadados e sitemap)
   cname: ""                         # domínio próprio no GitHub Pages

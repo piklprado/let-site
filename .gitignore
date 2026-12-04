@@ -5,3 +5,4 @@ _build/
 .RData
 .DS_Store
 # _freeze/ deve ser versionado (guarda os posts já renderizados)
+patches/
