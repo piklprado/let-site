@@ -9,6 +9,7 @@ com blocos ou campos `pt` e `en` para o que muda de idioma.
 | `projetos.yml` | projetos de pesquisa | Início (destaques), Pesquisa, perfis |
 | `publicacoes.yml` | publicações | Pesquisa |
 | `recursos.yml` | tutoriais, cursos, códigos, dados | Recursos |
+| `galeria.yml` | fotos e legendas da galeria (opcional) | Início (ou onde houver `galeria()`) |
 | `i18n.yml` | textos fixos da interface | todas as páginas |
 
 ## Dicas de YAML

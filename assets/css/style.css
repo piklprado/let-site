@@ -366,3 +366,45 @@ p { margin: 0 0 1em; }
   .topo, .rodape, .abas-lista { display: none; }
   .js .aba-painel[hidden] { display: block; }
 }
+
+/* =====================================================================
+   Imagens (todas opcionais: sem imagem, o layout continua igual)
+   ===================================================================== */
+figure { margin: 0; }
+figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-height: 1.4; }
+.credito { font-size: .78rem; opacity: .85; }
+.credito::before { content: "Foto: "; }
+:lang(en) .credito::before { content: "Photo: "; }
+
+/* Foto em faixa larga */
+.faixa-foto { margin: 0 0 0; padding: 2.5rem 0 0; }
+.faixa-foto img { display: block; width: 100%; aspect-ratio: 21 / 8; object-fit: cover; border-radius: var(--raio); }
+
+/* Cartões de destaque com imagem */
+.cartao.com-imagem { padding-top: 0; }
+.cartao-img { display: block; margin: 0 -1.4rem 1rem; }
+.cartao-img img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* Projeto com imagem (página Pesquisa) */
+.projeto-img { float: right; width: 16rem; margin: 0 0 1rem 1.75rem; }
+.projeto-img img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
+.projeto .subprojetos { clear: both; }
+.projeto::after { content: ""; display: block; clear: both; }
+
+/* Blog: miniatura na lista e capa no post */
+.post-item.com-capa { grid-template-columns: 6.5rem 1fr 8.5rem; }
+.post-capa img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
+.post-capa-grande { max-width: 48rem; margin: 0 0 2rem; }
+.post-capa-grande img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
+
+/* Galeria */
+.galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.galeria-item img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); transition: opacity .15s; }
+.galeria-item a:hover img { opacity: .85; }
+
+@media (max-width: 700px) {
+  .projeto-img { float: none; width: 100%; margin: 0 0 1rem; }
+  .post-item.com-capa { grid-template-columns: 1fr; }
+  .post-capa { order: -1; max-width: 14rem; }
+  .faixa-foto img { aspect-ratio: 3 / 2; }
+}

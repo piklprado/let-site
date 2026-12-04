@@ -1,6 +1,11 @@
 ---
 title: "Início"
 key: home
+# Foto em faixa larga abaixo da apresentação (opcional; sem ela, nada aparece).
+# Salve em assets/img/home/ e descomente:
+# foto: "img/home/campo.jpg"
+# foto_legenda: "Coleta em parcela permanente, 2025"
+# foto_credito: "Nome"
 description: "Laboratório de Ecologia Teórica do Instituto de Biociências da USP."
 ---
 
@@ -38,6 +43,10 @@ qualidade sem abrir mão da reflexão crítica sobre o que fazemos.
 :::
 :::
 
+```{r}
+faixa_foto()
+```
+
 ::: {.secao #destaques}
 [Pesquisa]{.sobretitulo}
 
@@ -72,3 +81,7 @@ de colaborações com outros grupos de pesquisa.
 3. **Converse com a coordenação** (`r pessoa("paulo-inacio-prado")`) e traga uma ideia de pergunta.
 :::
 :::
+
+```{r}
+galeria(titulo = "O laboratório em imagens", sobretitulo = "Galeria", n = 6)
+```

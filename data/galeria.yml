@@ -1,0 +1,12 @@
+# =====================================================================
+#  Galeria de fotos (opcional)
+#  Salve as fotos em assets/img/galeria/ e liste-as aqui, na ordem em que
+#  devem aparecer. Enquanto a lista estiver vazia ([]), a galeria não
+#  aparece em lugar nenhum. Use-a em qualquer página com:
+#      ```{r} galeria(titulo = "O laboratório em imagens", n = 6) ```
+#
+#  - arquivo: "img/galeria/campo-2025.jpg"
+#    legenda: {pt: "Coleta em parcela permanente", en: "Sampling a permanent plot"}
+#    credito: "Nome de quem fotografou"     # opcional
+# =====================================================================
+[]

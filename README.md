@@ -41,6 +41,7 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 │   ├── projetos.yml       projetos coletivos, sem responsável único (os demais ficam nas fichas)
 │   ├── publicacoes.yml    publicações
 │   ├── recursos.yml       tutoriais, cursos, códigos, bases de dados
+│   ├── galeria.yml        fotos da galeria (opcional)
 │   └── i18n.yml           textos fixos da interface ("Saiba mais", "Ex-integrantes"...)
 │
 ├── blog/                  POSTAGENS, uma pasta por post            → blog/README.md
@@ -49,7 +50,7 @@ em **R Markdown** e publicado pelo **GitHub Pages**.
 ├── assets/                CSS, JavaScript, logo, fotos             → assets/README.md
 │   ├── css/style.css      cores, fontes, layout
 │   ├── js/site.js         menu no celular, abas de Pessoas
-│   └── img/               logo, favicon, fotos das pessoas (img/pessoas/)
+│   └── img/               logo, favicon e fotos: pessoas/, projetos/, home/, galeria/
 │
 ├── layouts/base.html      HTML comum a todas as páginas (cabeçalho, rodapé)
 ├── R/                     MOTOR do site (raramente precisa mexer)  → R/README.md
@@ -83,7 +84,8 @@ vive em `assets/` e `layouts/`; o **motor** vive em `R/`.
 | Nova postagem no blog                                 | `blog/AAAA-MM-DD-titulo/`                        | [blog/](blog/README.md) |
 | Nome do lab, endereço, e-mail, redes, menu            | `_config.yml`                                    | [abaixo](#_configyml) |
 | Cor do site (sálvia ou manteiga)                      | `_config.yml` → `tema:`                          | [assets/](assets/README.md#cores) |
-| Logo, favicon, fotos                                  | `assets/img/`                                    | [assets/](assets/README.md#imagens) |
+| Fotos: pessoas, projetos, capa de post, faixa da página inicial, galeria | `assets/img/` + um campo no arquivo correspondente | [assets/](assets/README.md#imagens) |
+| Logo e favicon                                        | `assets/img/`                                    | [assets/](assets/README.md#logo) |
 | Rótulos fixos ("Saiba mais", "Equipe atual"...)       | `data/i18n.yml`                                  | [data/](data/README.md#textos-da-interface) |
 
 ### `_config.yml`

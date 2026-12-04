@@ -30,6 +30,7 @@ date: 2026-12-10
 autores: [paulo-inacio-prado]     # nomes dos arquivos em data/pessoas/ (viram links)
 resumo: "Uma frase que aparece nas listas de posts."
 tags: [seminário, métodos]
+# capa: "capa.jpg"                # opcional: imagem na pasta do post (3:2); aparece na lista e no topo
 # rascunho: true                  # descomente para não publicar ainda
 # math: true                      # ative para fórmulas em LaTeX ($x^2$)
 ---

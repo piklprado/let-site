@@ -92,6 +92,8 @@ projetos:
     links:                         # opcional
       - rotulo: {pt: "Dados", en: "Data"}
         url: "https://..."
+    imagem: "img/projetos/inferencia.jpg"   # opcional: foto em assets/img/projetos/ (3:2)
+    imagem_credito: "Nome"                  # opcional
     pt:
       titulo: "Inferência baseada em modelos"
       resumo: "Uma ou duas frases: aparecem no cartão da equipe e na página inicial."

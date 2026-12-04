@@ -1,6 +1,11 @@
 ---
 title: "Home"
 key: home
+# Foto em faixa larga abaixo da apresentação (opcional; sem ela, nada aparece).
+# Salve em assets/img/home/ e descomente:
+# foto: "img/home/campo.jpg"
+# foto_legenda: "Sampling a permanent plot, 2025"
+# foto_credito: "Nome"
 description: "Theoretical Ecology Lab at the University of São Paulo."
 ---
 
@@ -31,6 +36,10 @@ high-quality science while keeping a critical eye on our own work.
 - **`r n_ex()`** alumni in academia, government and industry
 :::
 :::
+
+```{r}
+faixa_foto()
+```
 
 ::: {.secao #destaques}
 [Research]{.sobretitulo}
@@ -66,3 +75,7 @@ collaborations with other research groups.
 3. **Talk to the lab director** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
 :::
 :::
+
+```{r}
+galeria(titulo = "The lab in pictures", sobretitulo = "Gallery", n = 6)
+```

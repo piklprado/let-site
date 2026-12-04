@@ -345,6 +345,8 @@ gera_post <- function(post, lang, refazer = FALSE) {
     if (length(autores)) sprintf('<p class="post-autores">%s %s</p>', tr("por"), paste(sapply(autores, pessoa), collapse = ", ")) else "",
     if (length(v$tags)) h('<ul class="etiquetas">', h(sprintf('<li>%s</li>', esc(unlist(v$tags)))), '</ul>') else "",
     '</header>',
+    if (img_existe(v$capa, base = post$dir)) figura(v$capa, "post-capa-grande", alt = v$capa_alt %||% "",
+                                                    legenda = v$capa_legenda, credito = v$capa_credito) else "",
     sprintf('<div class="prosa">%s</div>', corpo),
     '</article>')
 
@@ -435,6 +437,9 @@ build_site <- function(saida = "_site", refazer_posts = FALSE) {
   .site$i18n <- le_yaml("data/i18n.yml")
   .site$layout <- le_texto("layouts/base.html")
   .site$saida <- saida
+  .site$proj <- normalizePath(".")
+  .site$avisos_img <- character()
+  .site$galeria <- le_yaml("data/galeria.yml")
   .site$gerados <- character()
 
   .site$pessoas <- carrega_pessoas()
@@ -447,7 +452,7 @@ build_site <- function(saida = "_site", refazer_posts = FALSE) {
   unlink(saida, recursive = TRUE)
   dir.create(saida, showWarnings = FALSE)
   file.copy("assets", saida, recursive = TRUE)
-  unlink(file.path(saida, "assets", c("README.md", "img/pessoas/.gitkeep")))
+  unlink(list.files(file.path(saida, "assets"), pattern = "^(README\\.md|\\.gitkeep)$", recursive = TRUE, full.names = TRUE, all.files = TRUE))
 
   message("Páginas...")
   for (pg in .site$paginas) gera_pagina_conteudo(pg)

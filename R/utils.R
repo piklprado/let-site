@@ -108,6 +108,39 @@ url <- function(chave, lang = .site$lang) {
 # Endereço de um arquivo em assets/: asset("img/logo.svg")
 asset <- function(arquivo) paste0(.site$root, "assets/", arquivo)
 
+# ---------------------------------------------------------------------
+#  Imagens opcionais: só aparecem se o campo estiver preenchido E o
+#  arquivo existir. Caminhos relativos a assets/ (ex.: "img/projetos/aves.jpg")
+#  ou endereços completos (https://...).
+# ---------------------------------------------------------------------
+eh_url <- function(x) grepl("^https?://", x)
+img_existe <- function(x, base = "assets") {
+  x <- x %||% NULL
+  if (is.null(x)) return(FALSE)
+  if (eh_url(x)) return(TRUE)
+  ok <- file.exists(file.path(.site$proj, base, x))
+  if (!ok) {
+    aviso <- paste0(base, "/", x)
+    if (!aviso %in% .site$avisos_img) {
+      .site$avisos_img <- c(.site$avisos_img, aviso)
+      message("  aviso: imagem não encontrada (será omitida): ", aviso)
+    }
+  }
+  ok
+}
+img_src <- function(x) if (eh_url(x)) x else asset(x)
+
+# <figure> com legenda/crédito opcionais
+figura <- function(src, classe, alt = "", legenda = NULL, credito = NULL, link = NULL) {
+  cap <- c(if (!is.null(legenda)) md(legenda, inline = TRUE),
+           if (!is.null(credito)) sprintf('<span class="credito">%s</span>', esc(credito)))
+  img <- sprintf('<img src="%s" alt="%s" loading="lazy">', src, esc(alt))
+  if (!is.null(link)) img <- sprintf('<a href="%s">%s</a>', link, img)
+  h(sprintf('<figure class="%s">', classe), img,
+    if (length(cap)) sprintf('<figcaption>%s</figcaption>', paste(cap, collapse = " ")) else "",
+    '</figure>')
+}
+
 caminho_pessoa <- function(slug, lang = .site$lang) {
   paste0(caminho("people", lang) %||% paste0(lang, "/people/"), slug, "/")
 }

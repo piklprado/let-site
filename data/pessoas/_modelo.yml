@@ -65,6 +65,7 @@ en:
 #     fim:                             # opcional; se você sair do lab, o projeto vira "encerrado"
 #     destaque: false                  # true = candidato a aparecer na página inicial
 #     equipe: []                       # opcional: outras pessoas (nomes dos arquivos)
+#     imagem:                          # opcional: ex. "img/projetos/meu-projeto.jpg" (3:2)
 #     pt:
 #       titulo: "Título do projeto"
 #       resumo: "Uma ou duas frases: a pergunta e a abordagem."

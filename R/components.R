@@ -191,7 +191,10 @@ ancora <- function(pr) paste0(url("research"), "#", pr$id)
 
 cartao_projeto <- function(pr) {
   titulo <- campo(pr, "titulo"); resumo <- campo(pr, "resumo")
-  h('<article class="cartao">',
+  tem_img <- img_existe(pr$imagem)
+  h(if (tem_img) '<article class="cartao com-imagem">' else '<article class="cartao">',
+    if (tem_img) sprintf('<a class="cartao-img" href="%s" tabindex="-1" aria-hidden="true"><img src="%s" alt="" loading="lazy"></a>',
+                         ancora(pr), img_src(pr$imagem)) else "",
     if (!is.null(pr$area)) sprintf('<p class="cartao-sobre">%s</p>', esc(escolhe(pr$area))) else "",
     sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
     sprintf('<div class="cartao-texto"%s>%s</div>', attr_lang(resumo), md(resumo)),
@@ -245,6 +248,8 @@ artigo_projeto <- function(pr) {
     if (!is.null(pr$parceiros)) sprintf('<span>%s: %s</span>', tr("parceiros"), esc(escolhe(pr$parceiros))) else "",
     if (!is.null(pr$financiamento)) sprintf('<span>%s</span>', esc(escolhe(pr$financiamento))) else "",
     '</div>',
+    if (img_existe(pr$imagem)) figura(img_src(pr$imagem), "projeto-img", alt = escolhe(pr$imagem_alt) %||% "",
+                                      legenda = escolhe(pr$imagem_legenda), credito = pr$imagem_credito) else "",
     sprintf('<h3%s>%s</h3>', attr_lang(titulo), esc(titulo)),
     sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
     linha_responsavel(pr),
@@ -325,13 +330,18 @@ item_post <- function(p) {
   selo <- if (outro) sprintf(' <span class="selo selo-neutro">%s</span>',
                              tr(if (p$lang_post == "pt") "em_portugues" else "em_ingles")) else ""
   lang_attr <- if (outro) sprintf(' lang="%s"', p$lang_post) else ""
-  h('<li class="post-item">',
+  href <- paste0(.site$root, caminho_post(p$pasta, p$lang_post))
+  tem_capa <- img_existe(p$capa, base = file.path("blog", p$pasta))
+  h(if (tem_capa) '<li class="post-item com-capa">' else '<li class="post-item">',
     sprintf('<time datetime="%s">%s</time>', p$data, data_curta(p$data)),
     '<div>',
     sprintf('<a class="post-titulo" href="%s"%s>%s</a>%s', paste0(.site$root, caminho_post(p$pasta, p$lang_post)),
             lang_attr, esc(p$title), selo),
     if (!is.null(p$resumo)) sprintf('<p class="post-resumo"%s>%s</p>', lang_attr, md(p$resumo, inline = TRUE)) else "",
-    '</div></li>')
+    '</div>',
+    if (tem_capa) sprintf('<a class="post-capa" href="%s" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>',
+                          href, href, p$capa) else "",
+    '</li>')
 }
 
 lista_posts <- function(posts) {
@@ -362,4 +372,40 @@ recursos <- function() {
              h(itens), '</ul></section>')
   }
   html_bloco(out)
+}
+
+# ---------------------------------------------------------------------
+#  Foto em faixa larga (página inicial ou qualquer página)
+#  No cabeçalho do .Rmd:   foto: "img/home/campo.jpg"
+#                          foto_legenda: "Texto"   (opcional)
+#                          foto_credito: "Nome"    (opcional)
+#  No corpo:               ```{r} faixa_foto() ```
+#  Sem `foto:` (ou sem o arquivo), não aparece nada.
+# ---------------------------------------------------------------------
+faixa_foto <- function(arquivo = rmarkdown::metadata$foto,
+                       legenda = rmarkdown::metadata$foto_legenda,
+                       credito = rmarkdown::metadata$foto_credito,
+                       alt = rmarkdown::metadata$foto_alt %||% "") {
+  if (!img_existe(arquivo)) return(html_bloco(""))
+  html_bloco(figura(img_src(arquivo), "faixa-foto", alt = alt, legenda = legenda, credito = credito))
+}
+
+# ---------------------------------------------------------------------
+#  Galeria (data/galeria.yml + fotos em assets/img/galeria/)
+#  ```{r} galeria(titulo = "O laboratório em imagens", n = 6) ```
+#  Sem fotos, não aparece nada (nem o título).
+# ---------------------------------------------------------------------
+galeria <- function(titulo = NULL, n = Inf, sobretitulo = NULL) {
+  fotos <- Filter(function(f) img_existe(f$arquivo), .site$galeria %||% list())
+  if (!length(fotos)) return(html_bloco(""))
+  fotos <- utils::head(fotos, n)
+  itens <- vapply(fotos, function(f) {
+    leg <- escolhe(f$legenda)
+    figura(img_src(f$arquivo), "galeria-item", alt = escolhe(f$alt) %||% (leg %||% ""),
+           legenda = leg, credito = f$credito, link = img_src(f$arquivo))
+  }, "")
+  html_bloco('<div class="secao galeria-secao">',
+             if (!is.null(sobretitulo)) sprintf('<span class="sobretitulo">%s</span>', esc(sobretitulo)) else "",
+             if (!is.null(titulo)) sprintf('<h2>%s</h2>', esc(titulo)) else "",
+             '<div class="galeria">', h(itens), '</div></div>')
 }
