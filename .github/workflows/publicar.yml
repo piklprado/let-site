@@ -33,7 +33,7 @@ jobs:
         # localmente (pasta _freeze/), acrescente-os aqui.
       - name: Gerar site
         run: Rscript build.R
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
