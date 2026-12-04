@@ -1,0 +1,80 @@
+# Projetos e linhas de pesquisa. `destaque: true` coloca o projeto na página inicial.
+# `pessoas` usa os nomes dos arquivos em data/pessoas/ (sem .yml).
+# Campos opcionais: inicio, fim, financiamento, parceiros, links, descricao.
+
+- id: inferencia-modelos
+  destaque: true
+  area: {pt: "Teoria e métodos", en: "Theory and methods"}
+  pessoas: [paulo-inacio-prado]
+  links:
+    - rotulo: {pt: "Tutorial de máxima verossimilhança", en: "Maximum likelihood tutorial"}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+  pt:
+    titulo: "Inferência baseada em modelos"
+    resumo: "Uma abordagem quantitativa que substitui testes de significância pela comparação de modelos concorrentes."
+    descricao: |
+      Propomos que a inferência sobre processos ecológicos siga três passos:
+      identificar os enunciados teóricos relevantes, derivar deles **modelos
+      quantitativos concorrentes** e usar os dados para avaliar a plausibilidade
+      de cada um. Os modelos são ajustados e comparados por **verossimilhança**.
+  en:
+    titulo: "Model-based inference"
+    resumo: "A quantitative approach that replaces significance testing with the comparison of competing models."
+    descricao: |
+      We argue that inference about ecological processes should follow three
+      steps: identify the relevant theoretical statements, derive **competing
+      quantitative models** from them, and use data to weigh the plausibility of
+      each one. Models are fitted and compared through **likelihood**.
+
+- id: aves-mata-atlantica
+  destaque: true
+  area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}
+  parceiros: {pt: "LEPAC (USP) e Laboratório de Ecologia de Fragmentos Florestais (UNIFAL)", en: "LEPAC (USP) and Forest Fragment Ecology Lab (UNIFAL)"}
+  pt:
+    titulo: "Aves da Mata Atlântica"
+    resumo: "Diversidade de aves ao longo de gradientes de fragmentação e de produtividade."
+  en:
+    titulo: "Atlantic Forest birds"
+    resumo: "Bird diversity along fragmentation and productivity gradients."
+
+- id: arvores-florestas-sp
+  destaque: true
+  area: {pt: "Comunidades arbóreas", en: "Tree communities"}
+  parceiros: {pt: "LERF (ESALQ-USP) e LabTrop (USP)", en: "LERF (ESALQ-USP) and LabTrop (USP)"}
+  pt:
+    titulo: "Árvores das florestas paulistas"
+    resumo: "Diversidade, abundância e distribuição de espécies arbóreas em parcelas permanentes."
+  en:
+    titulo: "Trees of São Paulo's forests"
+    resumo: "Diversity, abundance and distribution of tree species in permanent plots."
+
+- id: mosquitos
+  destaque: true
+  area: {pt: "Ecologia preditiva", en: "Predictive ecology"}
+  parceiros: {pt: "LASEC (Faculdade de Saúde Pública, USP)", en: "LASEC (School of Public Health, USP)"}
+  pt:
+    titulo: "Mosquitos e variáveis ambientais"
+    resumo: "Previsão da diversidade, ocorrência e abundância de Culicidae a partir de variáveis ambientais."
+  en:
+    titulo: "Mosquitoes and environmental variables"
+    resumo: "Predicting Culicidae diversity, occurrence and abundance from environmental variables."
+
+- id: restinga
+  area: {pt: "Interações", en: "Interactions"}
+  parceiros: {pt: "LabTrop (USP)", en: "LabTrop (USP)"}
+  pt:
+    titulo: "Interações entre plantas de restinga"
+    resumo: "Interações interespecíficas em comunidades vegetais de restinga."
+  en:
+    titulo: "Plant interactions in restinga"
+    resumo: "Interspecific interactions in restinga plant communities."
+
+- id: escarabeineos
+  area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}
+  parceiros: {pt: "Departamento de Ecologia e Zoologia (UFSC)", en: "Department of Ecology and Zoology (UFSC)"}
+  pt:
+    titulo: "Besouros escarabeíneos e perturbação"
+    resumo: "Diversidade de Scarabaeidae ao longo de gradientes de perturbação ambiental."
+  en:
+    titulo: "Dung beetles and disturbance"
+    resumo: "Scarabaeidae diversity along environmental disturbance gradients."

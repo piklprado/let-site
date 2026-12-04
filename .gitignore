@@ -1,0 +1,7 @@
+_site/
+_build/
+.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+# _freeze/ deve ser versionado (guarda os posts já renderizados)

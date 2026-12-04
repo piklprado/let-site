@@ -1,0 +1,238 @@
+# Site do LET — Laboratório de Ecologia Teórica
+
+Site do Laboratório de Ecologia Teórica (Departamento de Ecologia, IB-USP).
+É um site **estático e bilíngue** (português primeiro, inglês depois), escrito
+em **R Markdown** e publicado pelo **GitHub Pages**.
+
+- Todo o conteúdo fica em arquivos de texto (`.Rmd` e `.yml`) que qualquer
+  pessoa do grupo pode editar, inclusive pela interface web do GitHub.
+- Um script em R (`build.R`) transforma esses arquivos em HTML na pasta `_site/`.
+- A cada `push` na branch `main`, o GitHub gera e publica o site sozinho.
+- Os links internos são relativos: a pasta `_site/` funciona no GitHub Pages,
+  num domínio institucional ou copiada para o servidor da USP.
+
+---
+
+## Sumário
+
+1. [Estrutura do repositório](#estrutura-do-repositório)
+2. [Como editar cada seção](#como-editar-cada-seção)
+3. [Como renderizar o site](#como-renderizar-o-site)
+4. [Como o bilinguismo funciona](#como-o-bilinguismo-funciona)
+5. [Publicação](#publicação)
+6. [Problemas comuns](#problemas-comuns)
+
+---
+
+## Estrutura do repositório
+
+```
+.
+├── _config.yml            Configurações gerais: nome, endereço, menu, cor do tema, URL
+├── build.R                Gera o site em _site/  (source("build.R"))
+├── let-site.Rproj         Projeto do RStudio
+│
+├── content/               PÁGINAS FIXAS, uma por idioma            → content/README.md
+│   ├── pt/                index.Rmd, pesquisa.Rmd, ensino.Rmd, pessoas.Rmd, recursos.Rmd
+│   └── en/                index.Rmd, research.Rmd, teaching.Rmd, people.Rmd, resources.Rmd
+│
+├── data/                  DADOS ESTRUTURADOS (bilíngues)           → data/README.md
+│   ├── pessoas/           uma ficha .yml por pessoa + _modelo.yml  → data/pessoas/README.md
+│   ├── projetos.yml       projetos de pesquisa (e quais vão para a página inicial)
+│   ├── publicacoes.yml    publicações
+│   ├── recursos.yml       tutoriais, cursos, códigos, bases de dados
+│   └── i18n.yml           textos fixos da interface ("Saiba mais", "Ex-integrantes"...)
+│
+├── blog/                  POSTAGENS, uma pasta por post            → blog/README.md
+│   └── AAAA-MM-DD-titulo/ pt.Rmd e/ou en.Rmd (+ imagens, PDFs)
+│
+├── assets/                CSS, JavaScript, logo, fotos             → assets/README.md
+│   ├── css/style.css      cores, fontes, layout
+│   ├── js/site.js         menu no celular, abas de Pessoas
+│   └── img/               logo, favicon, fotos das pessoas (img/pessoas/)
+│
+├── layouts/base.html      HTML comum a todas as páginas (cabeçalho, rodapé)
+├── R/                     MOTOR do site (raramente precisa mexer)  → R/README.md
+├── originais/             logo original do GIMP e script de recoloração
+│
+├── _freeze/               posts já renderizados (VERSIONAR — ver blog/README.md)
+├── _site/                 site gerado (NÃO versionar; criado pelo build)
+└── .github/workflows/     publicação automática no GitHub Pages
+```
+
+Regra geral: **conteúdo** vive em `content/`, `data/` e `blog/`; **aparência**
+vive em `assets/` e `layouts/`; o **motor** vive em `R/`.
+
+---
+
+## Como editar cada seção
+
+| Quero mudar…                                          | Onde                                             | Guia |
+|-------------------------------------------------------|--------------------------------------------------|------|
+| Texto de apresentação da página inicial               | `content/pt/index.Rmd` e `content/en/index.Rmd`  | [content/](content/README.md#página-inicial) |
+| Quadro "Em resumo" e "Estudantes e colaboração"       | os mesmos `index.Rmd`                            | [content/](content/README.md#página-inicial) |
+| Projetos de pesquisa e os destaques da página inicial | `data/projetos.yml`                              | [data/](data/README.md#projetos) |
+| Texto introdutório da página Pesquisa                 | `content/pt/pesquisa.Rmd`, `content/en/research.Rmd` | [content/](content/README.md#pesquisa) |
+| Publicações                                           | `data/publicacoes.yml`                           | [data/](data/README.md#publicações) |
+| Disciplinas (Ensino)                                  | `content/pt/ensino.Rmd`, `content/en/teaching.Rmd` | [content/](content/README.md#ensino) |
+| Minha ficha pessoal                                   | `data/pessoas/meu-nome.yml`                      | [data/pessoas/](data/pessoas/README.md) |
+| Entrada / saída de integrantes                        | `data/pessoas/*.yml` (campo `fim`)               | [data/pessoas/](data/pessoas/README.md#saída-do-laboratório) |
+| Tutoriais, códigos, bases de dados (Recursos)         | `data/recursos.yml`                              | [data/](data/README.md#recursos) |
+| Nova postagem no blog                                 | `blog/AAAA-MM-DD-titulo/`                        | [blog/](blog/README.md) |
+| Nome do lab, endereço, e-mail, redes, menu            | `_config.yml`                                    | [abaixo](#_configyml) |
+| Cor do site (sálvia ou manteiga)                      | `_config.yml` → `tema:`                          | [assets/](assets/README.md#cores) |
+| Logo, favicon, fotos                                  | `assets/img/`                                    | [assets/](assets/README.md#imagens) |
+| Rótulos fixos ("Saiba mais", "Equipe atual"...)       | `data/i18n.yml`                                  | [data/](data/README.md#textos-da-interface) |
+
+### `_config.yml`
+
+```yaml
+site:
+  sigla: "let"                      # ao lado do símbolo no cabeçalho
+  nome: {pt: "...", en: "..."}      # nome completo
+  email: "let@ib.usp.br"            # vazio = não aparece
+  redes: {github: "...", ...}       # links do rodapé
+  url: "https://..."                # endereço público final (metadados e sitemap)
+  cname: ""                         # domínio próprio no GitHub Pages
+tema: salvia                        # salvia | manteiga
+menu: [research, teaching, people, resources]   # itens e ordem do menu
+```
+
+### Editando pelo GitHub (sem instalar nada)
+
+1. Abra o arquivo no GitHub e clique no lápis (**Edit this file**).
+2. Faça a alteração e, embaixo, clique em **Commit changes**.
+3. Em 2 a 3 minutos o site está atualizado (acompanhe na aba **Actions**).
+
+Isso funciona para fichas pessoais, projetos, publicações, recursos e textos
+das páginas. Posts com código R que geram gráficos precisam ser renderizados
+no seu computador antes (ver [blog/README.md](blog/README.md#posts-com-código-r)).
+
+---
+
+## Como renderizar o site
+
+### 1. Instale (uma vez)
+
+- [R](https://cran.r-project.org/) ≥ 4.1 e [RStudio](https://posit.co/download/rstudio-desktop/) (o RStudio já traz o Pandoc)
+- Os pacotes:
+
+```r
+install.packages(c("rmarkdown", "knitr", "yaml", "commonmark"))
+```
+
+### 2. Clone o repositório
+
+```bash
+git clone https://github.com/SEU-USUARIO/let.git
+```
+
+e abra `let-site.Rproj` no RStudio.
+
+### 3. Gere o site
+
+```r
+source("build.R")
+```
+
+ou, no terminal, `Rscript build.R`. O resultado vai para `_site/`. No final
+aparece um resumo, incluindo a lista de **traduções pendentes**:
+
+```
+Páginas...
+Pessoas (20)...
+Blog (2 posts)...
+Traduções pendentes (1):
+  · post '2026-12-03-tutoriais' sem [en]
+Pronto: 55 páginas em _site/ (2.0s)
+```
+
+### 4. Veja no navegador
+
+Os arquivos usam links relativos, mas o navegador bloqueia algumas coisas
+quando você abre o HTML direto do disco. Use um servidor local:
+
+```r
+servr::httd("_site")                    # no R (install.packages("servr"))
+```
+```bash
+python3 -m http.server -d _site 8000    # ou no terminal → http://localhost:8000
+```
+
+### O que o build faz
+
+```
+_config.yml + data/*.yml ─┐
+content/pt|en/*.Rmd ──────┼─► R/build_site.R ─► knitr + pandoc ─► layouts/base.html ─► _site/
+blog/*/pt|en.Rmd ─────────┘        (posts já renderizados são lidos de _freeze/)
+```
+
+1. Lê a configuração e os dados (`data/`).
+2. Renderiza cada página de `content/` com R Markdown. Dentro delas, funções
+   como `destaques()` ou `pessoas()` montam blocos a partir dos dados.
+3. Gera uma página para cada pessoa a partir da ficha em `data/pessoas/`.
+4. Renderiza os posts do blog (ou reaproveita os de `_freeze/`).
+5. Envolve tudo no layout comum, copia `assets/` e grava em `_site/`.
+6. Cria o redirecionamento da raiz para `/pt/`, a página 404, o `sitemap.xml`
+   e, se configurado, o `CNAME`.
+
+Opções:
+
+```r
+source("R/build_site.R")
+build_site(refazer_posts = TRUE)   # re-renderiza todos os posts, ignorando _freeze/
+build_site(saida = "outra-pasta")  # grava em outro lugar
+```
+
+---
+
+## Como o bilinguismo funciona
+
+- **Endereços:** `/pt/...` e `/en/...`. A raiz do site leva a `/pt/` (ou ao
+  último idioma escolhido pelo visitante).
+- **Páginas fixas:** um arquivo por idioma, ligados pelo campo `key:`
+  (`pesquisa.Rmd` e `research.Rmd` têm `key: research`). O botão PT/EN leva
+  à página equivalente.
+- **Pessoas e projetos:** um único arquivo com blocos `pt:` e `en:`. Dados
+  neutros (nome, links, publicações) são escritos uma vez só.
+- **Blog:** `pt.Rmd` e `en.Rmd` na mesma pasta. Se só existir um, o post
+  aparece nos dois blogs, com o selo "em português" no blog em inglês.
+- **Faltou tradução?** O site mostra o texto em português no lugar, e o build
+  lista o que está pendente.
+
+---
+
+## Publicação
+
+### GitHub Pages (automático)
+
+1. Envie o repositório para o GitHub (branch `main`).
+2. Em **Settings → Pages → Build and deployment → Source**, escolha **GitHub Actions**.
+3. A cada `push` em `main`, o fluxo `.github/workflows/publicar.yml` instala
+   o R, roda `build.R` e publica `_site/`.
+4. Ajuste `site.url` no `_config.yml` para o endereço final.
+
+### Endereço institucional
+
+- **Domínio próprio (recomendado):** peça à TI um registro DNS `CNAME` de,
+  por exemplo, `let.ib.usp.br` para `SEU-USUARIO.github.io`. Coloque o domínio
+  em `site.cname` e em Settings → Pages → Custom domain. Atualize `site.url`.
+- **Redirecionamento:** a TI redireciona (301) o endereço institucional para
+  o endereço do GitHub Pages.
+- **Servidor da USP:** rode `source("build.R")` e copie o conteúdo de
+  `_site/` para a pasta pública do servidor. Funciona em qualquer subpasta.
+
+---
+
+## Problemas comuns
+
+| Sintoma | Solução |
+|---|---|
+| `Pacote 'xxx' não instalado` | `install.packages(c("rmarkdown","knitr","yaml","commonmark"))` |
+| `pandoc not found` | Rode pelo RStudio ou instale o [Pandoc](https://pandoc.org/installing.html) |
+| Acentos estranhos (`Ã©`) | Salve os arquivos em UTF-8 (padrão do RStudio) |
+| Erro de YAML (`mapping values are not allowed`) | Coloque entre aspas textos com `:` — ex.: `cargo: "Professor: Ecologia"` |
+| A pessoa não aparece | O nome do arquivo não pode começar com `_` e deve terminar em `.yml` |
+| O post não aparece | Verifique `date:` (AAAA-MM-DD) e se não há `rascunho: true` |
+| GitHub Actions falhou num post | O post usa um pacote que o servidor não tem: renderize localmente e faça commit de `_freeze/` |
+| Mudei o CSS e nada mudou | Recarregue sem cache (Ctrl+Shift+R) |

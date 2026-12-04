@@ -1,0 +1,12 @@
+---
+title: "Pessoas"
+key: people
+lead: "Quem faz o LET hoje e quem passou por aqui."
+---
+
+Cada pessoa tem uma página com sua pesquisa. Para ver quem já passou pelo
+laboratório e onde está agora, use a aba **Ex-integrantes**.
+
+```{r}
+pessoas()
+```

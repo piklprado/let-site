@@ -1,0 +1,75 @@
+# Textos fixos da interface, nos dois idiomas.
+# Para traduzir um rótulo, edite aqui — não é preciso mexer no código.
+
+pular_conteudo:   {pt: "Ir para o conteúdo",        en: "Skip to content"}
+menu:             {pt: "Menu",                      en: "Menu"}
+idioma_outro:     {pt: "English",                   en: "Português"}
+idioma_outro_curto: {pt: "EN",                      en: "PT"}
+leia_mais:        {pt: "Saiba mais",                en: "Learn more"}
+ver_todos:        {pt: "Ver todos",                 en: "See all"}
+todas_postagens:  {pt: "Todas as postagens",        en: "All posts"}
+blog_titulo:      {pt: "Blog e notícias",           en: "Blog & news"}
+blog_intro:       {pt: "Novidades, publicações, eventos e bastidores da pesquisa.",
+                   en: "News, publications, events and research notes."}
+blog_vazio:       {pt: "Ainda não há postagens.",   en: "No posts yet."}
+voltar_blog:      {pt: "Voltar ao blog",            en: "Back to blog"}
+por:              {pt: "Por",                       en: "By"}
+em_portugues:     {pt: "em português",              en: "in Portuguese"}
+em_ingles:        {pt: "em inglês",                 en: "in English"}
+sem_traducao:     {pt: "Este conteúdo ainda não está disponível em português.",
+                   en: "This content is not yet available in English."}
+
+# Pessoas
+membros_atuais:   {pt: "Equipe atual",              en: "Current members"}
+ex_membros:       {pt: "Ex-integrantes",            en: "Alumni"}
+ancora_atuais:    {pt: "atuais",                    en: "current"}
+ancora_ex:        {pt: "ex-integrantes",            en: "alumni"}
+voltar_pessoas:   {pt: "Todas as pessoas",          en: "All people"}
+pesquisa_atual:   {pt: "Pesquisa atual",            en: "Current research"}
+pesquisa_no_lab:  {pt: "Pesquisa no laboratório",   en: "Research in the lab"}
+sobre:            {pt: "Sobre",                     en: "About"}
+interesses:       {pt: "Interesses",                en: "Interests"}
+formacao:         {pt: "Formação",                  en: "Education"}
+publicacoes_sel:  {pt: "Publicações selecionadas",  en: "Selected publications"}
+projetos_lab:     {pt: "Projetos no laboratório",   en: "Lab projects"}
+no_lab:           {pt: "No laboratório",            en: "In the lab"}
+hoje:             {pt: "Atualmente",                en: "Now"}
+contato:          {pt: "Contato",                   en: "Contact"}
+equipe_projeto:   {pt: "Equipe",                    en: "Team"}
+
+# Pesquisa
+projetos:         {pt: "Projetos",                  en: "Projects"}
+publicacoes:      {pt: "Publicações",               en: "Publications"}
+parceiros:        {pt: "Parceria",                  en: "Partners"}
+pub_vazio:        {pt: "Lista de publicações em construção.", en: "Publication list coming soon."}
+encerrado:        {pt: "Encerrado",                 en: "Completed"}
+em_andamento:     {pt: "Em andamento",              en: "Ongoing"}
+
+# Rodapé
+atualizado:       {pt: "Atualizado em",             en: "Last updated"}
+feito_com:        {pt: "Feito com R Markdown",      en: "Built with R Markdown"}
+
+# Rótulos das categorias de pessoas (a ordem aqui = ordem na página)
+categorias:
+  coordenacao:     {pt: "Coordenação",                    en: "Principal investigators"}
+  pesquisadores:   {pt: "Pesquisadores associados",       en: "Associate researchers"}
+  pos-doc:         {pt: "Pós-doutorado",                  en: "Postdocs"}
+  doutorado:       {pt: "Doutorado",                      en: "PhD students"}
+  mestrado:        {pt: "Mestrado",                       en: "Master's students"}
+  graduacao:       {pt: "Iniciação científica",           en: "Undergraduate researchers"}
+  tecnico:         {pt: "Equipe técnica",                 en: "Staff"}
+
+# Rótulos dos links de perfil
+links:
+  lattes:   "Lattes"
+  orcid:    "ORCID"
+  scholar:  "Google Scholar"
+  github:   "GitHub"
+  bluesky:  "Bluesky"
+  linkedin: "LinkedIn"
+  site:     {pt: "Site pessoal", en: "Website"}
+  cv:       {pt: "Currículo (PDF)", en: "CV (PDF)"}
+
+meses:
+  pt: [janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro, dezembro]
+  en: [January, February, March, April, May, June, July, August, September, October, November, December]

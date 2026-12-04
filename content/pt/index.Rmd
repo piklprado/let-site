@@ -1,0 +1,74 @@
+---
+title: "Início"
+key: home
+description: "Laboratório de Ecologia Teórica do Instituto de Biociências da USP."
+---
+
+<!--
+  Página inicial. O texto é markdown comum; os blocos ::: {.classe} definem
+  a disposição (veja o CSS). Os chunks de R inserem conteúdo gerado a partir
+  dos arquivos em data/ e blog/.
+-->
+
+::: {.hero}
+::: {.hero-texto}
+[Departamento de Ecologia · Instituto de Biociências · USP]{.sobretitulo}
+
+# Laboratório de Ecologia Teórica
+
+Trabalhamos com ecologia de populações e comunidades a partir de modelos.
+Nossas perguntas tratam de como a biodiversidade varia entre escalas, do
+que causa essa variação e de como construir e testar modelos que a expliquem.
+
+Para nós, uma teoria é uma rede: ideias, pessoas, instituições, procedimentos
+e instrumentos. Queremos mapear essa rede, chamada **ecologia teórica**, para
+que cada pessoa encontre nela o seu lugar. E queremos fazer ciência de
+qualidade sem abrir mão da reflexão crítica sobre o que fazemos.
+
+[Conheça a pesquisa](`r url("research")`){.botao} [Faça parte](#colaboracao){.botao .botao-sec}
+:::
+
+::: {.hero-lado}
+### Em resumo
+
+- **2** linhas de pesquisa: biodiversidade entre escalas e modelos em ecologia
+- **`r n_projetos()`** projetos com parceiros na USP e fora dela
+- **`r n_membros()`** pessoas na equipe atual
+- **`r n_ex()`** ex-integrantes na academia, no governo e no setor privado
+:::
+:::
+
+::: {.secao #destaques}
+[Pesquisa]{.sobretitulo}
+
+## Pesquisa em destaque
+
+```{r}
+destaques()
+```
+:::
+
+::: {.secao .secao-dupla}
+::: {.bloco-blog}
+[Blog]{.sobretitulo}
+
+## Atualizações
+
+```{r}
+ultimas_postagens(3)
+```
+:::
+
+::: {.bloco-colab #colaboracao}
+[Estudantes e colaboração]{.sobretitulo}
+
+## Venha trabalhar com a gente
+
+Recebemos estudantes de iniciação científica, mestrado e doutorado, além
+de colaborações com outros grupos de pesquisa.
+
+1. **Conheça as linhas de pesquisa** e os projetos na página de [Pesquisa](`r url("research")`).
+2. **Faça os tutoriais** de R e de ajuste de modelos em [Recursos](`r url("resources")`). É assim que trabalhamos.
+3. **Converse com a coordenação** (`r pessoa("paulo-inacio-prado")`) e traga uma ideia de pergunta.
+:::
+:::

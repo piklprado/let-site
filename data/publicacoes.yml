@@ -1,0 +1,11 @@
+# Publicações do laboratório. Enquanto esta lista estiver vazia, a página
+# de Pesquisa mostra "Lista de publicações em construção".
+#
+# Formato de cada item (`ref` aceita markdown):
+# - ano: 2025
+#   ref: "Sobrenome, A. & Sobrenome, B. Título do artigo. *Revista*, 10, 1–20."
+#   doi: "10.0000/xxxx"          # opcional
+#   link: "https://..."          # opcional
+#   pdf: "https://..."           # opcional
+#   pessoas: [paulo-inacio-prado] # opcional: liga às fichas em data/pessoas/
+[]

@@ -1,0 +1,30 @@
+---
+title: "Research"
+key: research
+lead: "Biodiversity across scales and model building in population and community ecology."
+---
+
+Our work in community ecology follows two lines:
+
+- **Variation in biodiversity across scales** and its causes, through
+  empirical studies run with partner groups on birds, trees, restinga plants,
+  beetles and mosquitoes.
+- **Model building** in population and community ecology, using a
+  quantitative approach based on competing models that are fitted and
+  compared through likelihood.
+
+We also collaborate with the Quantitative Methods Center (CMQ-ESALQ), the
+Theory and Ecological Synthesis lab (UFG) and the Insect-Plant Interactions
+lab (Unicamp).
+
+## Projects
+
+```{r}
+projetos()
+```
+
+## Publications
+
+```{r}
+publicacoes()
+```

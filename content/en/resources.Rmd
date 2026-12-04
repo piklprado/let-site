@@ -1,0 +1,12 @@
+---
+title: "Resources"
+key: resources
+lead: "Tutorials, courses and code from the lab, free to use."
+---
+
+Material produced by LET for its courses and for the group itself. Links
+still point to the lab's former wiki, most of it in Portuguese.
+
+```{r}
+recursos()
+```

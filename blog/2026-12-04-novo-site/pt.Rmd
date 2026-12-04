@@ -1,0 +1,31 @@
+---
+title: "O LET tem um site novo"
+date: 2026-12-04
+resumo: "Bilíngue, escrito em R Markdown e versionado no GitHub: qualquer pessoa do grupo pode publicar com código e gráficos."
+tags: [laboratório, R]
+---
+
+O site do laboratório agora é gerado a partir de arquivos **R Markdown**.
+Cada postagem pode trazer código e gráficos. Um exemplo, retomado de um dos
+nossos tutoriais: se a taxa de crescimento de uma população varia ao acaso a
+cada geração, o tamanho populacional final tende a seguir uma distribuição
+**log-normal**.
+
+```{r lognormal, fig.height=3.6}
+set.seed(42)
+geracoes <- 50
+populacoes <- 2000
+# N_t = N_0 * produto das taxas de crescimento (lambda) de cada geração
+lambda <- matrix(runif(geracoes * populacoes, 0.8, 1.25), nrow = geracoes)
+N <- 100 * apply(lambda, 2, prod)
+par(mar = c(4, 4, 1, 1))
+hist(log10(N), breaks = 40, col = "#a9cba4", border = "white",
+     main = "", xlab = "log10(tamanho populacional)", ylab = "Frequência")
+```
+
+O logaritmo de um produto é uma soma, e somas de muitos termos aleatórios
+tendem à normal. Por isso o tamanho populacional, na escala logarítmica,
+tem cara de sino.
+
+Veja os tutoriais completos em [Recursos](`r url("resources")`) e conheça a
+equipe em [Pessoas](`r url("people")`).

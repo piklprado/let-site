@@ -1,0 +1,30 @@
+---
+title: "LET has a new website"
+date: 2026-12-04
+resumo: "Bilingual, written in R Markdown and versioned on GitHub: anyone in the group can publish posts with code and plots."
+tags: [lab, R]
+---
+
+The lab website is now generated from **R Markdown** files, so every post
+can include code and plots. An example taken from one of our tutorials: if
+a population's growth rate varies at random from one generation to the
+next, final population size tends to follow a **log-normal** distribution.
+
+```{r lognormal, fig.height=3.6}
+set.seed(42)
+generations <- 50
+populations <- 2000
+# N_t = N_0 * product of each generation's growth rate (lambda)
+lambda <- matrix(runif(generations * populations, 0.8, 1.25), nrow = generations)
+N <- 100 * apply(lambda, 2, prod)
+par(mar = c(4, 4, 1, 1))
+hist(log10(N), breaks = 40, col = "#a9cba4", border = "white",
+     main = "", xlab = "log10(population size)", ylab = "Frequency")
+```
+
+The log of a product is a sum, and sums of many random terms tend towards
+the normal distribution. That is why population size looks bell-shaped on
+a log scale.
+
+See the full tutorials under [Resources](`r url("resources")`) and meet the
+team on the [People](`r url("people")`) page.

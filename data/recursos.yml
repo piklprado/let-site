@@ -1,0 +1,35 @@
+# Recursos públicos do laboratório, em grupos.
+# Os links apontam para a wiki antiga; troque-os quando o material migrar.
+
+- grupo: {pt: "Linguagem R", en: "R language"}
+  itens:
+    - tipo: {pt: "Tutorial", en: "Tutorial"}
+      titulo: {pt: "Introdução ao R", en: "Introduction to R"}
+      descricao: {pt: "Do primeiro contato à programação: dados, gráficos, regressão e simulações de Monte Carlo. Material da disciplina BIE5782.", en: "From first steps to programming: data, graphics, regression and Monte Carlo simulations. Material from course BIE5782."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+    - tipo: {pt: "Código", en: "Code"}
+      titulo: {pt: "Códigos em R do laboratório", en: "Lab R code"}
+      descricao: {pt: "Funções e scripts usados nas análises do grupo.", en: "Functions and scripts used in the group's analyses."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=engl:tutorials:rcode"
+
+- grupo: {pt: "Ajuste e seleção de modelos", en: "Model fitting and selection"}
+  itens:
+    - tipo: {pt: "Tutorial", en: "Tutorial"}
+      titulo: {pt: "Distribuições de probabilidade", en: "Probability distributions"}
+      descricao: {pt: "Panorama das distribuições discretas e contínuas usadas em ecologia.", en: "Overview of discrete and continuous distributions used in ecology."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+    - tipo: {pt: "Curso", en: "Course"}
+      titulo: {pt: "Modelagem com máxima verossimilhança", en: "Maximum likelihood modelling"}
+      descricao: {pt: "Função de verossimilhança, modelos binomiais, Poisson e gaussianos, seleção de modelos e inferência.", en: "The likelihood function, binomial, Poisson and Gaussian models, model selection and inference."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+
+- grupo: {pt: "Teoria ecológica", en: "Ecological theory"}
+  itens:
+    - tipo: {pt: "Tutorial", en: "Tutorial"}
+      titulo: {pt: "Distribuições de abundância de espécies (SADs)", en: "Species abundance distributions (SADs)"}
+      descricao: {pt: "Simulações de amostragem de SADs e a relação entre dinâmica populacional e a log-normal.", en: "SAD sampling simulations and the link between population dynamics and the log-normal."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+    - tipo: {pt: "Tutorial", en: "Tutorial"}
+      titulo: {pt: "Estabilidade em sistemas dinâmicos", en: "Stability in dynamical systems"}
+      descricao: {pt: "Análise de estabilidade em modelos matemáticos de populações.", en: "Stability analysis of mathematical population models."}
+      url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"

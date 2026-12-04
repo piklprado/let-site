@@ -1,0 +1,37 @@
+---
+title: "Ensino"
+key: teaching
+lead: "Disciplinas e materiais de ensino ligados ao laboratório."
+---
+
+O laboratório colabora regularmente com disciplinas da graduação e da
+pós-graduação em Ecologia da USP.
+
+## Disciplinas
+
+::: {.curso-lista}
+::: {.curso}
+[Pós-graduação]{.sobretitulo}
+
+### Introdução ao R (BIE5782)
+
+Linguagem R para análise de dados ecológicos: manipulação de dados,
+gráficos, regressão, programação e simulações.
+[Tutoriais da disciplina](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+:::
+
+::: {.curso}
+[Pós-graduação]{.sobretitulo}
+
+### Modelos estatísticos em ecologia
+
+Ajuste e seleção de modelos por máxima verossimilhança.
+[Materiais](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+:::
+:::
+
+<!-- Acrescente aqui outras disciplinas: copie um bloco ::: {.curso} ... ::: -->
+
+## Materiais
+
+Os tutoriais usados nas disciplinas estão reunidos em [Recursos](`r url("resources")`).

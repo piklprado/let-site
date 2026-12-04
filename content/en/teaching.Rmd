@@ -1,0 +1,35 @@
+---
+title: "Teaching"
+key: teaching
+lead: "Courses and teaching materials connected to the lab."
+---
+
+The lab regularly contributes to undergraduate and graduate courses in
+Ecology at the University of São Paulo.
+
+## Courses
+
+::: {.curso-lista}
+::: {.curso}
+[Graduate]{.sobretitulo}
+
+### Introduction to R (BIE5782)
+
+The R language for ecological data analysis: data handling, graphics,
+regression, programming and simulation.
+[Course tutorials](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+:::
+
+::: {.curso}
+[Graduate]{.sobretitulo}
+
+### Statistical models in ecology
+
+Model fitting and selection by maximum likelihood.
+[Materials](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+:::
+:::
+
+## Materials
+
+Tutorials used in these courses are collected under [Resources](`r url("resources")`).

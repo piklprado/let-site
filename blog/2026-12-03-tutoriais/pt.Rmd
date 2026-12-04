@@ -1,0 +1,11 @@
+---
+title: "Tutoriais de R e de verossimilhança"
+date: 2026-12-03
+resumo: "Os tutoriais da wiki do laboratório estão reunidos na página de Recursos."
+tags: [ensino, métodos]
+---
+
+Os tutoriais de introdução ao R, de ajuste de modelos por máxima
+verossimilhança e de distribuições de abundância de espécies estão reunidos
+na página de [Recursos](`r url("resources")`). Por enquanto, os links
+apontam para a wiki antiga.

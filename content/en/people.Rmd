@@ -1,0 +1,12 @@
+---
+title: "People"
+key: people
+lead: "Who makes LET today, and who has been part of it."
+---
+
+Each person has a page describing their research. To see who has been part
+of the lab and where they are now, use the **Alumni** tab.
+
+```{r}
+pessoas()
+```

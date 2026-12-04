@@ -1,0 +1,57 @@
+# =====================================================================
+#  MODELO DE FICHA PESSOAL — copie este arquivo para
+#  data/pessoas/nome-sobrenome.yml  (ou rode nova_pessoa("Nome Sobrenome"))
+#  O nome do arquivo vira o endereço da página: .../pessoas/nome-sobrenome/
+#  Campos vazios simplesmente não aparecem.
+# =====================================================================
+
+nome: "Nome Sobrenome"
+
+# coordenacao | pesquisadores | pos-doc | doutorado | mestrado | graduacao | tecnico
+categoria: doutorado
+ordem: 99            # opcional: ordem dentro da categoria (menor aparece antes)
+
+inicio: 2026         # ano de entrada no laboratório
+fim:                 # PREENCHA o ano de saída para mover a pessoa para "Ex-integrantes"
+
+foto:                # ex.: nome-sobrenome.jpg (salve em assets/img/pessoas/, quadrada, ~600px)
+email:
+
+links:               # apague ou deixe vazio o que não usar
+  lattes:
+  orcid:
+  scholar:
+  github:
+  site:
+  cv:
+
+# ---------------- Português ----------------
+pt:
+  cargo: "Doutoranda em Ciência Política"
+  pesquisa_atual: |
+    Um ou dois parágrafos sobre a pesquisa que você desenvolve **agora**:
+    a pergunta, os dados, o método. Pode usar *markdown* e [links](https://exemplo.org).
+  bio: |
+    Breve trajetória acadêmica (opcional).
+  interesses: [Tema 1, Tema 2, Tema 3]
+  formacao:
+    - "Mestrado em Ciência Política, Universidade X (2024)"
+    - "Bacharelado em Ciências Sociais, Universidade Y (2021)"
+  destino:           # só para ex-integrantes: "Professora na Universidade Z"
+
+# ---------------- English ----------------
+# Se algum campo ficar vazio, o site mostra a versão em português.
+en:
+  cargo: "PhD candidate in Political Science"
+  pesquisa_atual: |
+    One or two paragraphs about your current research.
+  bio: |
+  interesses: [Topic 1, Topic 2, Topic 3]
+  formacao:
+    - "MA in Political Science, University X (2024)"
+    - "BA in Social Sciences, University Y (2021)"
+  destino:
+
+# Publicações selecionadas (iguais nos dois idiomas; use markdown)
+publicacoes:
+  - "Sobrenome, N. (2025). Título do artigo. *Revista*, 10(2), 1–20."

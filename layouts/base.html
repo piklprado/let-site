@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{titulo}}</title>
+  <meta name="description" content="{{descricao}}">
+  <meta property="og:title" content="{{titulo}}">
+  <meta property="og:description" content="{{descricao}}">
+  <meta name="color-scheme" content="light">
+  <script>document.documentElement.className += " js";</script>
+  {{alternates}}
+  <link rel="icon" href="{{raiz}}assets/img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Courier+Prime:wght@700&display=swap">
+  <link rel="stylesheet" href="{{raiz}}assets/css/style.css">
+  {{extra_head}}
+</head>
+<body class="tema-{{tema}} {{classe}}">
+  <a class="pular" href="#conteudo">{{pular}}</a>
+
+  <header class="topo">
+    <div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="topo-interno">
+      <a class="marca" href="{{home}}" aria-label="{{nome_lab}}">
+        <img class="marca-simbolo" src="{{raiz}}assets/img/logo-simbolo.png" alt="" width="46" height="40">
+        <span class="marca-sigla">{{sigla}}</span>
+        <span class="marca-nome">{{nome_lab}}</span>
+      </a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">{{menu_rotulo}}</button>
+      <nav class="navegacao" id="menu-principal" aria-label="{{menu_rotulo}}">
+        <ul>{{menu}}</ul>
+        {{troca_idioma}}
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="conteudo">
+{{conteudo}}
+  </main>
+
+  <footer class="rodape">
+    <div class="faixa" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="rodape-interno">{{rodape}}</div>
+  </footer>
+
+  <script src="{{raiz}}assets/js/site.js" defer></script>
+</body>
+</html>

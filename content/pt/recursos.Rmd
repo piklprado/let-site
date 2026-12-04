@@ -1,0 +1,12 @@
+---
+title: "Recursos"
+key: resources
+lead: "Tutoriais, cursos e códigos do laboratório, de uso livre."
+---
+
+Material produzido pelo LET para as disciplinas e para o próprio grupo.
+Os links ainda apontam para a wiki antiga do laboratório.
+
+```{r}
+recursos()
+```

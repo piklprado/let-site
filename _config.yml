@@ -1,0 +1,52 @@
+# =====================================================================
+#  Configuração geral do site
+#  Tudo o que tem versão em dois idiomas usa as chaves `pt` e `en`.
+# =====================================================================
+
+site:
+  sigla: "let"                       # aparece ao lado do símbolo no cabeçalho
+  nome:
+    pt: "Laboratório de Ecologia Teórica"
+    en: "Theoretical Ecology Lab"
+  descricao:
+    pt: "Laboratório de Ecologia Teórica do Instituto de Biociências da USP: modelos, dados e teoria em ecologia de populações e comunidades."
+    en: "Theoretical Ecology Lab at the University of São Paulo: models, data and theory in population and community ecology."
+  instituicao:
+    pt: "Departamento de Ecologia · Instituto de Biociências · USP"
+    en: "Department of Ecology · Institute of Biosciences · University of São Paulo"
+  instituicao_url: "https://ecologia.ib.usp.br"
+  endereco: "Instituto de Biociências, Universidade de São Paulo · São Paulo, SP"
+  email: ""                          # ex.: let@ib.usp.br (vazio = não aparece)
+
+  # Links que aparecem no rodapé (deixe vazio para ocultar)
+  redes:
+    github: ""
+    bluesky: ""
+    youtube: ""
+    instagram: ""
+
+  # URL pública definitiva, SEM barra no final. Usada só em metadados
+  # (link canônico, hreflang, sitemap). Os links internos são relativos,
+  # então o site funciona em qualquer endereço ou servidor.
+  url: "https://SEU-USUARIO.github.io/let"
+
+  # Domínio próprio para o GitHub Pages (gera o arquivo CNAME).
+  # Ex.: "let.ib.usp.br". Deixe vazio se não usar.
+  cname: ""
+
+# Cor de destaque do site: salvia (nó verde) ou manteiga (nó amarelo).
+# As quatro cores do logo aparecem sempre na faixa do topo e do rodapé.
+tema: salvia
+
+# Idiomas: o primeiro é o padrão (para onde a raiz do site redireciona)
+idiomas: [pt, en]
+
+# Itens do menu principal, na ordem. Cada item é a `chave` de uma página
+# em content/<idioma>/ — o rótulo vem do título da página em cada idioma.
+menu: [research, teaching, people, resources]
+
+blog:
+  # Mostrar no blog em inglês os posts que só existem em português
+  # (com o selo "em português") e vice-versa?
+  mostrar_sem_traducao: true
+  posts_na_home: 3

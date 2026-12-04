@@ -1,0 +1,13 @@
+nome: "Camila de Toledo Castanho"
+categoria: doutorado
+status: ex
+pt:
+  cargo: "Doutorado em Ecologia (LET-USP)"
+  pesquisa_atual: |
+    Facilitação e competição ao longo de gradientes ambientais.
+  destino: "Professora na UNIFESP, campus Diadema"
+en:
+  cargo: "PhD in Ecology (LET-USP)"
+  pesquisa_atual: |
+    Facilitation and competition along environmental gradients.
+  destino: "Professor at UNIFESP, Diadema campus"

@@ -1,0 +1,68 @@
+---
+title: "Home"
+key: home
+description: "Theoretical Ecology Lab at the University of São Paulo."
+---
+
+::: {.hero}
+::: {.hero-texto}
+[Department of Ecology · Institute of Biosciences · University of São Paulo]{.sobretitulo}
+
+# Theoretical Ecology Lab
+
+We study population and community ecology through models. Our questions
+concern how biodiversity varies across scales, what causes that variation,
+and how to build and test models that explain it.
+
+We see a theory as a network of ideas, people, institutions, procedures and
+instruments. We want to map that network, which we call **theoretical
+ecology**, so that everyone can find their place in it. And we want to do
+high-quality science while keeping a critical eye on our own work.
+
+[Explore our research](`r url("research")`){.botao} [Join us](#colaboracao){.botao .botao-sec}
+:::
+
+::: {.hero-lado}
+### At a glance
+
+- **2** research lines: biodiversity across scales and models in ecology
+- **`r n_projetos()`** projects with partners at USP and beyond
+- **`r n_membros()`** current members
+- **`r n_ex()`** alumni in academia, government and industry
+:::
+:::
+
+::: {.secao #destaques}
+[Research]{.sobretitulo}
+
+## Featured research
+
+```{r}
+destaques()
+```
+:::
+
+::: {.secao .secao-dupla}
+::: {.bloco-blog}
+[Blog]{.sobretitulo}
+
+## Updates
+
+```{r}
+ultimas_postagens(3)
+```
+:::
+
+::: {.bloco-colab #colaboracao}
+[Students and collaboration]{.sobretitulo}
+
+## Work with us
+
+We welcome undergraduate, master's and PhD students, as well as
+collaborations with other research groups.
+
+1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
+2. **Work through the tutorials** on R and model fitting under [Resources](`r url("resources")`). That is how we work.
+3. **Talk to the lab director** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
+:::
+:::
