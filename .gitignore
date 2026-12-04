@@ -1,8 +1,47 @@
+# Site gerado e arquivos temporários do build
 _site/
 _build/
-.Rproj.user/
-.Rhistory
-.RData
-.DS_Store
+
 # _freeze/ deve ser versionado (guarda os posts já renderizados)
+
 patches/
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.RDataTmp
+
+# User-specific files
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+2026.Rproj
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables (podem conter senhas e tokens)
+.Renviron
+
+# RStudio Connect folder
+rsconnect/
+
+# Editores e sistema
+.vscode/
+.DS_Store
+*~
+\#*\#
+.#*
+
