@@ -28,7 +28,7 @@ site:
   # URL pública definitiva, SEM barra no final. Usada só em metadados
   # (link canônico, hreflang, sitemap). Os links internos são relativos,
   # então o site funciona em qualquer endereço ou servidor.
-  url: "https://SEU-USUARIO.github.io/let"
+  url: "https://piklprado.github.io/let-site"
 
   # Domínio próprio para o GitHub Pages (gera o arquivo CNAME).
   # Ex.: "let.ib.usp.br". Deixe vazio se não usar.
