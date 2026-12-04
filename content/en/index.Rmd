@@ -15,14 +15,18 @@ description: "Theoretical Ecology Lab at the University of São Paulo."
 
 # Theoretical Ecology Lab
 
+We investigate how patterns of diversity in space and time result
+from interactions between organisms.
+
+For us, a theory is a network: ideas, people, institutions,
+procedures, and tools. We seek to understand the network known as
+**theoretical ecology**, so that each person can find their place
+within it. And we want to produce scientific knowledge while keeping a
+critical eye on our own work.
+
 We study population and community ecology through models. Our questions
 concern how biodiversity varies across scales, what causes that variation,
 and how to build and test models that explain it.
-
-We see a theory as a network of ideas, people, institutions, procedures and
-instruments. We want to map that network, which we call **theoretical
-ecology**, so that everyone can find their place in it. And we want to do
-high-quality science while keeping a critical eye on our own work.
 
 [Explore our research](`r url("research")`){.botao} [Join us](#colaboracao){.botao .botao-sec}
 :::
@@ -30,7 +34,7 @@ high-quality science while keeping a critical eye on our own work.
 ::: {.hero-lado}
 ### At a glance
 
-- **2** research lines: biodiversity across scales and models in ecology
+- **2** research lines: dynamics of ecological interactions and patterns of diversity
 - **`r n_projetos()`** projects with partners at USP and beyond
 - **`r n_membros()`** current members
 - **`r n_ex()`** alumni in academia, government and industry
@@ -67,12 +71,12 @@ ultimas_postagens(3)
 
 ## Work with us
 
-We welcome undergraduate, master's and PhD students, as well as
+We welcome undergraduate, master's, PhD students, postdoc researchers, as well as
 collaborations with other research groups.
 
 1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
-2. **Work through the tutorials** on R and model fitting under [Resources](`r url("resources")`). That is how we work.
-3. **Talk to the lab director** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
+2. **Meet our current team** on the [People](`r url(“people”)`) page. 
+3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
 :::
 :::
 

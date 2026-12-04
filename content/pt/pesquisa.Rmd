@@ -1,21 +1,17 @@
 ---
 title: "Pesquisa"
 key: research
-lead: "Biodiversidade entre escalas e construção de modelos em ecologia de populações e comunidades."
+lead: "Ecologia de populações e comunidades."
 ---
 
-Nossa pesquisa em ecologia de comunidades segue duas linhas:
+Investigamos comunidades ecológicas, ou seja, sistemas de organismos
+de diferentes espécies em interação para:
 
-- **Variação da biodiversidade entre escalas** e suas causas, em estudos
-  empíricos feitos com grupos parceiros sobre aves, árvores, plantas de
-  restinga, besouros e mosquitos.
-- **Construção de modelos** em ecologia de populações e comunidades, com uma
-  abordagem quantitativa baseada em modelos concorrentes, ajustados e
-  comparados por verossimilhança.
+- **Padrões de abundância e diversidade no espaço e no tempo** e suas
+  causas, em estudos empíricos de diversos grupos taxonômicos.
+- **Modelos de processos geradores** deste padrões, utilizando
+  abordagens estatísticas, matemáticas e algorítmicas.
 
-Também colaboramos com o Centro de Métodos Quantitativos (CMQ-ESALQ), o
-laboratório de Teoria e Síntese Ecológica (UFG) e o laboratório de Interações
-Inseto-Planta (Unicamp).
 
 ## Projetos
 

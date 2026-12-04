@@ -1,37 +1,83 @@
 ---
 title: "Ensino"
 key: teaching
-lead: "Disciplinas e materiais de ensino ligados ao laboratório."
+lead: "Disciplinas com nossa participação."
 ---
 
-O laboratório colabora regularmente com disciplinas da graduação e da
-pós-graduação em Ecologia da USP.
+O laboratório participou da criação de disciplinas da graduação e da
+pós-graduação, além de cursos de curta duração. Nos sites das
+disciplinas você encontrar muito material para aprendizado.
 
-## Disciplinas
+## Disciplinas atuais
 
 ::: {.curso-lista}
 ::: {.curso}
-[Pós-graduação]{.sobretitulo}
+[Pós-graduação USP]{.sobretitulo}
 
-### Introdução ao R (BIE5782)
+### Ecologia de Comunidades
+Introdução às principais teorias que propõem como a combinação de
+quatro grandes classes de processos criam e mantém as comunidades
+biológicas. 
 
-Linguagem R para análise de dados ecológicos: manipulação de dados,
-gráficos, regressão, programação e simulações.
-[Tutoriais da disciplina](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+[Site da disciplina](https://ecologia.ib.usp.br/bie5778)
 :::
 
 ::: {.curso}
-[Pós-graduação]{.sobretitulo}
+[Pós-graduação USP]{.sobretitulo}
 
-### Modelos estatísticos em ecologia
+### Introdução à modelagem estatística
 
-Ajuste e seleção de modelos por máxima verossimilhança.
-[Materiais](https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start)
+Fundamentos e aplicações da modelagem estatística em pesquisas
+biológicas, incluindo modelos lineares, inferência por máxima
+verossimilhança e Bayesiana, diagnóstico e validação de modelos e
+inferência causal. 
+
+[Site da disciplina](https://bie5781.github.io/)
+:::
+
+::: {.curso}
+[Graduação USP]{.sobretitulo}
+
+### Ecologia de indivíduos a populações
+
+Disciplina de introdução à ecologia, do ciclo básico do curso de graduação em
+ciências biológicas da USP.
+
+::: 
+
+::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Escola de Biomatemática da Bahia
+Curso intensivo sobre os fundamentos de construção de modelos
+matemáticos para descrever dinâmicas ecológicas, evolutivas e
+epidemiológicas. Salvador, Bianual.
+[Site](https://escolabiomat.com.br)
+
 :::
 :::
 
 <!-- Acrescente aqui outras disciplinas: copie um bloco ::: {.curso} ... ::: -->
 
-## Materiais
+## Disciplinas e cursos anteriores
 
-Os tutoriais usados nas disciplinas estão reunidos em [Recursos](`r url("resources")`).
+::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Escolas de verão em biomatemática
+Cursos intensivos de construção de modelos matemáticos por grupos
+de estudantes das áreas de exatas e biológicas. São Paulo, 2011
+a 2020. [Wikisite](https://ecologia.ib.usp.br/ssmb/)
+:::
+
+::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Preparação para enfrentamento de epidemias
+
+Uma [Escola São Paulo de Ciência Avançada](https://espca.fapesp.br/home/). Curso intensivo
+teórico-prático, para fomentar diálogos interdisciplinares para
+pesquisa e ação.  São Paulo, Julho
+de 2023. [Site](https://sites.usp.br/epischool/)
+
+:::

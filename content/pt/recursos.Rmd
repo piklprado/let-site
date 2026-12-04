@@ -1,11 +1,10 @@
 ---
 title: "Recursos"
 key: resources
-lead: "Tutoriais, cursos e códigos do laboratório, de uso livre."
+lead: "Software e recursos para aprendizagem"
 ---
 
-Material produzido pelo LET para as disciplinas e para o próprio grupo.
-Os links ainda apontam para a wiki antiga do laboratório.
+Material produzido pelo LET para apoio à pesquisa e ensino
 
 ```{r}
 recursos()

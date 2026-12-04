@@ -4,18 +4,13 @@ key: research
 lead: "Biodiversity across scales and model building in population and community ecology."
 ---
 
-Our work in community ecology follows two lines:
+We investigate ecological communities as systems of organisms
+of different species interacting with one another to examine:
 
-- **Variation in biodiversity across scales** and its causes, through
-  empirical studies run with partner groups on birds, trees, restinga plants,
-  beetles and mosquitoes.
-- **Model building** in population and community ecology, using a
-  quantitative approach based on competing models that are fitted and
-  compared through likelihood.
-
-We also collaborate with the Quantitative Methods Center (CMQ-ESALQ), the
-Theory and Ecological Synthesis lab (UFG) and the Insect-Plant Interactions
-lab (Unicamp).
+- **Patterns of abundance and diversity across space and time** and their
+  causes, in empirical studies of various taxonomic groups.
+- **Models of the processes that generate** these patterns, using
+  statistical, mathematical, and algorithmic approaches.
 
 ## Projects
 
