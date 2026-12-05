@@ -22,10 +22,10 @@ categoria: [pos-doc]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio: 2014
+inicio: 2013
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim: 2016
+fim: 2015
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status:
@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: leonardo-wedekin-pos-doutorado
+    dentro_de: detetive-ecologico
+    inicio: 2013
+    fim: 2015
+    area: {pt: "Pós-doutorado", en: "Postdoc"}
+    financiamento: {pt: "CAPES (PNPD)", en: "CAPES (PNPD)"}
+    pt:
+      titulo: "Modelos demográficos e suas aplicações: dinâmica populacional de baleias-jubarte e sua resposta a mudanças globais"
+      resumo: "Usa 22 anos de foto-identificação de baleias-jubarte (*Megaptera novaeangliae*) no Banco dos Abrolhos, com modelos de marcação-recaptura e de contagem de filhotes, para testar efeitos do El Niño e do Modo Anular Sul na demografia; sobrevivência e reprodução respondem ao El Niño com três anos de atraso, provavelmente via krill."
+    en:
+      titulo: "Demographic models and their applications: population dynamics of humpback whales and their response to global change"
+      resumo: "Uses 22 years of photo-identification of humpback whales (*Megaptera novaeangliae*) on the Abrolhos Bank, with mark-recapture and calf-count models, to test effects of El Niño and the Southern Annular Mode on demography; survival and reproduction respond to El Niño with a three-year lag, probably through krill."
