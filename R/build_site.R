@@ -257,6 +257,7 @@ bloco_projeto_perfil <- function(pr) {
     sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
     if (!is.null(texto)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto), md(texto)) else "",
+    links_projeto(pr),
     if (length(subs)) sprintf('<p class="perfil-subs"><span class="rotulo">%s:</span> %s</p>', tr("subprojetos"),
                               paste(vapply(subs, function(sp) sprintf('<a href="%s">%s</a> (%s)', ancora(sp), esc(campo(sp, "titulo")),
                                                                         esc(.site$pessoas[[sp$responsavel %||% ""]]$nome %||% "")), ""),

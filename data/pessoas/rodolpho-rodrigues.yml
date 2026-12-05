@@ -126,3 +126,27 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: rodolpho-rodrigues-mestrado
+    fim: 2011           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-20012012-160435/"
+    pt:
+      titulo: "Uso de modelos de distribuição de abundância na análise da relação entre diversidade de aves e variáveis ambientais e antrópicas"
+      resumo: "Usa modelos de distribuição de abundância para avaliar a importância relativa de produtividade, biogeografia e perda e fragmentação de habitat na diversidade de aves de sub-bosque do Sudeste."
+    en:
+      titulo: "Species abundance distribution models on analysis of relation between bird diversity and environmental and anthropic variables"
+      resumo: "Uses species abundance distribution models to assess the relative importance of productivity, biogeography, and habitat loss and fragmentation for understorey bird diversity in southeastern Brazil."
+  - id: rodolpho-rodrigues-doutorado
+    fim: 2016           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-11012017-102836/"
+    pt:
+      titulo: "Influência da estrutura da vegetação sobre a diversidade e detectabilidade das espécies de aves do Cerrado"
+      resumo: "Testa a hipótese da heterogeneidade de habitats, avaliando como a estrutura da vegetação afeta a diversidade e a detectabilidade de aves do Cerrado."
+    en:
+      titulo: "Influence of vegetation structure on the diversity and detectability of Cerrado birds"
+      resumo: "Tests the habitat heterogeneity hypothesis by assessing how vegetation structure affects the diversity and detectability of Cerrado birds."

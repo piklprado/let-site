@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: melina-leite-doutorado
+    fim: 2022           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22032023-120555/"
+    pt:
+      titulo: "Incorporando a variabilidade: o uso de modelos de efeitos mistos em ecologia"
+      resumo: "Usa a partição de variabilidade em modelos de efeitos mistos para responder a perguntas ecológicas distintas, quantificando quanto cada processo explica de um padrão."
+    en:
+      titulo: "Embracing variability: the use of mixed effects models in Ecology"
+      resumo: "Applies variance partitioning in mixed-effects models to diverse ecological questions, quantifying how much each process explains of a pattern."

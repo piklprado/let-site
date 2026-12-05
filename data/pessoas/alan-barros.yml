@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: alan-barros-doutorado
+    fim: 2025           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-08042025-113800/"
+    pt:
+      titulo: "Variabilidade na seleção de habitat por onças-pintadas em um cenário de retração da distribuição, perda de habitat e mudanças climáticas"
+      resumo: "Investiga a variação na seleção de habitat por onças-pintadas ao longo de sua distribuição e os efeitos de distúrbios como o fogo, com modelos de seleção integrados ao movimento e meta-análise."
+    en:
+      titulo: "Heterogeneity in jaguar habitat selection across a shrinking range amidst habitat loss and climate change"
+      resumo: "Investigates variation in jaguar habitat selection across the species' range and the effects of disturbances such as fire, using integrated step-selection models and meta-analysis."

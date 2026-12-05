@@ -212,11 +212,22 @@ projetos_de <- function(slug) Filter(function(pr) identical(pr$responsavel, slug
 participacoes_de <- function(slug) Filter(function(pr) slug %in% pr$equipe, .site$projetos)
 
 periodo_projeto <- function(pr) {
-  if (is.null(pr$inicio %||% NULL)) return("")
-  paste0(pr$inicio, "–", pr$fim %||% "")
+  ini <- pr$inicio %||% NULL; fim <- pr$fim %||% NULL
+  if (is.null(ini) && is.null(fim)) return("")
+  if (is.null(ini)) return(as.character(fim))      # só o ano de conclusão (ex.: defesa)
+  paste0(ini, "–", fim %||% "")
 }
 
 ancora <- function(pr) paste0(url("research"), "#", pr$id)
+
+# Links do projeto (ex.: texto completo da tese), como setas
+links_projeto <- function(pr, classe = "projeto-links") {
+  links <- pr$links %||% list()
+  if (!length(links)) return("")
+  h(sprintf('<p class="%s">', classe),
+    h(sapply(links, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo))))),
+    '</p>')
+}
 
 cartao_projeto <- function(pr) {
   titulo <- campo(pr, "titulo"); resumo <- campo(pr, "resumo")
@@ -282,9 +293,7 @@ artigo_projeto <- function(pr) {
     sprintf('<h3%s>%s</h3>', attr_lang(titulo), esc(titulo)),
     sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
     linha_responsavel(pr),
-    if (length(links)) h('<p class="projeto-links">',
-                         h(sapply(links, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo))))),
-                         '</p>') else "",
+    links_projeto(pr),
     if (length(subs)) h('<div class="subprojetos">',
                         sprintf('<h4>%s <span class="contagem">%d</span></h4>', tr("subprojetos"), length(subs)),
                         '<ul>', h(sapply(subs, item_subprojeto)), '</ul></div>') else "",
@@ -295,14 +304,19 @@ projetos <- function(encerrados = TRUE) {
   principais <- Filter(function(pr) is.null(pr$dentro_de), .site$projetos)
   ativos <- Filter(function(pr) !pr$encerrado, principais)
   fechados <- Filter(function(pr) pr$encerrado, principais)
+  # encerrados: do mais recente para o mais antigo (sem ano vão para o fim)
+  ano_fim <- vapply(fechados, function(pr) suppressWarnings(as.numeric(pr$fim %||% NA)), numeric(1))
+  fechados <- fechados[order(-ano_fim, na.last = TRUE)]
   out <- h('<div class="projetos">', h(sapply(ativos, artigo_projeto)), '</div>')
   if (encerrados && length(fechados)) {
     out <- h(out, sprintf('<h3 class="projetos-encerrados-titulo">%s</h3>', tr("projetos_encerrados")),
              '<ul class="projetos-encerrados">',
              h(sapply(fechados, function(pr) {
                t <- campo(pr, "titulo")
-               meta <- c(if (!is.null(pr$responsavel)) pessoa(pr$responsavel),
-                         if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)))
+               meta <- c(if (!is.null(pr$area)) esc(escolhe(pr$area)),
+                         if (!is.null(pr$responsavel)) pessoa(pr$responsavel),
+                         if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
+                         if (length(pr$links)) sprintf('<a href="%s">%s</a>', esc(pr$links[[1]]$url), esc(tolower(escolhe(pr$links[[1]]$rotulo)))))
                h(sprintf('<li id="%s"><span class="enc-titulo"%s>%s</span>', pr$id, attr_lang(t), esc(t)),
                  if (length(meta)) sprintf(' <span class="enc-meta">%s</span>', paste(meta, collapse = " · ")) else "",
                  if (length(subprojetos(pr$id))) h('<ul>', h(sapply(subprojetos(pr$id), item_subprojeto)), '</ul>') else "",

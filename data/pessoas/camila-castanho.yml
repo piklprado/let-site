@@ -132,3 +132,15 @@ projetos:
     en:
       titulo: "Plant interactions in restinga"
       resumo: "Interspecific interactions in restinga plant communities."
+  - id: camila-castanho-doutorado
+    fim: 2012           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-24082012-151906/"
+    pt:
+      titulo: "Facilitação entre plantas e suas implicações para a dinâmica e restauração de restingas"
+      resumo: "Estuda a facilitação entre plantas de restinga e testa a hipótese do gradiente de estresse, com implicações para a dinâmica e a restauração desse ecossistema."
+    en:
+      titulo: "Plant facilitation and its implications for the dynamics and restoration of coastal dunes"
+      resumo: "Studies plant facilitation in restinga coastal dunes and tests the stress-gradient hypothesis, with implications for their dynamics and restoration."

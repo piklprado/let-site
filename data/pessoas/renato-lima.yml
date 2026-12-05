@@ -135,3 +135,15 @@ projetos:
     en:
       titulo: "Trees of São Paulo's forests"
       resumo: "Diversity, abundance and distribution of tree species in permanent plots."
+  - id: renato-lima-doutorado
+    fim: 2013           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22102013-150112/"
+    pt:
+      titulo: "Ajuste e seleção de modelos na descrição de comunidades arbóreas: estrutura, diversidade e padrões espaciais"
+      resumo: "Descreve e compara padrões de estrutura, diversidade e distribuição espacial de comunidades arbóreas neotropicais por ajuste e seleção de modelos com máxima verossimilhança."
+    en:
+      titulo: "Model fit and selection in the description of tree communities: structure, diversity and spatial patterns"
+      resumo: "Describes and compares the structure, diversity and spatial patterns of Neotropical tree communities through model fitting and selection by maximum likelihood."

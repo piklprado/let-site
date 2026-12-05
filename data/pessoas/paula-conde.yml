@@ -132,3 +132,15 @@ projetos:
     en:
       titulo: "Dung beetles and disturbance"
       resumo: "Scarabaeidae diversity along environmental disturbance gradients."
+  - id: paula-conde-mestrado
+    fim: 2012           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-17122012-145930/"
+    pt:
+      titulo: "Modelos teóricos de distribuição de abundância das espécies para caracterização da diversidade biológica e a utilização de diferentes medidas de abundância"
+      resumo: "Avalia como o tamanho amostral e diferentes medidas de abundância afetam o ajuste de modelos teóricos de distribuição de abundância das espécies."
+    en:
+      titulo: "Theoretical models of species abundance distribution to characterize the biological diversity and the use of different measures of abundance"
+      resumo: "Assesses how sample size and different abundance measures affect the fit of theoretical species abundance distribution models."

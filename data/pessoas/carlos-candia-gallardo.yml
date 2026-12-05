@@ -16,7 +16,7 @@ nome: "Carlos Candia-Gallardo"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [pos-doc]
+categoria: [doutorado, pos-doc]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: carlos-candia-gallardo-doutorado
+    fim: 2017           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-12072017-084936/"
+    pt:
+      titulo: "Dinâmica de populações e comunidades de borboletas e aves ao longo do tempo"
+      resumo: "Investiga a dinâmica temporal de populações e comunidades de borboletas e aves e o papel de diferentes processos na sua regulação."
+    en:
+      titulo: "Population and community dynamics of butterflies and birds over time"
+      resumo: "Investigates the temporal dynamics of butterfly and bird populations and communities and the processes that regulate them."

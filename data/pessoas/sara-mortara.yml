@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: sara-mortara-doutorado
+    fim: 2016           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-17082016-141523/"
+    pt:
+      titulo: "Abundância de samambaias em metacomunidades: relacionando padrões e processos com modelos estatísticos"
+      resumo: "Usa modelos estatísticos hierárquicos para representar processos neutros e de nicho e avaliar sua importância relativa na estrutura de metacomunidades de samambaias."
+    en:
+      titulo: "Fern abundance in metacommunities: linking patterns and processes with statistical models"
+      resumo: "Uses hierarchical statistical models to represent neutral and niche processes and assess their relative importance in structuring fern metacommunities."

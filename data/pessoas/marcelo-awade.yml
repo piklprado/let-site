@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: marcelo-awade-doutorado
+    fim: 2016           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-19072016-154651/"
+    pt:
+      titulo: "Pluralismo epistemológico e sincretismo cultural: uma resposta às controvérsias da ecologia teórica"
+      resumo: "Analisa as controvérsias da ecologia teórica e propõe o pluralismo epistemológico como resposta."
+    en:
+      titulo: "Epistemological pluralism and cultural syncretism: a response to the controversies of theoretical ecology"
+      resumo: "Analyses the controversies of theoretical ecology and proposes epistemological pluralism as a response."

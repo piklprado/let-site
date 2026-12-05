@@ -16,7 +16,7 @@ nome: "Camila Yumi Mandai"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [mestrado, doutorado]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -133,3 +133,27 @@ projetos:
     en:
       titulo: "Atlantic Forest birds"
       resumo: "Bird diversity along fragmentation and productivity gradients."
+  - id: camila-mandai-mestrado
+    fim: 2010           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-15122010-164250/"
+    pt:
+      titulo: "Aplicação de modelos teóricos de distribuição de abundância das espécies na avaliação de efeitos de fragmentação sobre as comunidades de aves da Mata Atlântica"
+      resumo: "Usa o α de Fisher, parâmetro da série logarítmica, como medida de diversidade para comparar comunidades de aves ao longo de um gradiente de fragmentação na Mata Atlântica."
+    en:
+      titulo: "Use of species abundance distributions to evaluate the effects of fragmentation on bird communities of the Atlantic Forest"
+      resumo: "Uses Fisher's α, the log-series parameter, as a diversity measure to compare bird communities along a fragmentation gradient in the Atlantic Forest."
+  - id: camila-mandai-doutorado
+    fim: 2015           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-01022016-085828/"
+    pt:
+      titulo: "Simulações Computacionais em Ecologia de Comunidades: uma Interface Intuitiva entre Modelos Verbais e Matemáticos"
+      resumo: "Propõe simulações computacionais como interface intuitiva entre modelos verbais e matemáticos em ecologia de comunidades."
+    en:
+      titulo: "Computer simulation in community ecology: an intuitive interface between verbal and mathematical models"
+      resumo: "Proposes computer simulations as an intuitive interface between verbal and mathematical models in community ecology."

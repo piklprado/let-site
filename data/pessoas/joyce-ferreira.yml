@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: joyce-ferreira-mestrado
+    fim: 2025           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-12082025-162447/"
+    pt:
+      titulo: "Efeitos de vizinhança sobre o crescimento de espécies pioneiras e não-pioneiras em plantio de restauração ecológica"
+      resumo: "Avalia como o grupo sucessional das vizinhas e o tempo desde o plantio afetam o crescimento de árvores pioneiras e não pioneiras num plantio de restauração de restinga."
+    en:
+      titulo: "Neighborhood effects on the growth of pioneer and non-pioneer species in ecological restoration planting"
+      resumo: "Assesses how neighbours' successional group and time since planting affect the growth of pioneer and non-pioneer trees in a restinga restoration planting."

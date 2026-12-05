@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: rafael-menezes-doutorado
+    fim: 2025           # ano da defesa
+    area: {pt: "Doutorado", en: "PhD"}
+    links:
+      - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-16042025-162541/"
+    pt:
+      titulo: "Nem tão bem misturado: modelo logístico com áreas de vida e índices de aglomeração baseados em movimento"
+      resumo: "Desenvolve um modelo logístico com áreas de vida e índices de aglomeração baseados em movimento para conectar padrões de uso do espaço à dinâmica populacional."
+    en:
+      titulo: "Not so well-mixed: Range-resident logistic model and movement-based crowding indexes"
+      resumo: "Develops a range-resident logistic model and movement-based crowding indexes to link space-use patterns to population dynamics."

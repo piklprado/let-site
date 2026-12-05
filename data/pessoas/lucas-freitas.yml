@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: lucas-freitas-mestrado
+    fim: 2023           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-04062024-141914/"
+    pt:
+      titulo: "Quantidades iniciais de variação intraespecífica influenciam na persistência de populações em paisagens degradadas e/ou fragmentadas?"
+      resumo: "Usa simulações para avaliar como a variação intraespecífica inicial afeta a persistência de populações sob diferentes níveis de perda e fragmentação de habitat."
+    en:
+      titulo: "Do initial amounts of adaptive intraspecific variation matter for the persistence of populations in fragmented landscapes?"
+      resumo: "Uses simulations to assess how initial intraspecific variation affects population persistence under different levels of habitat loss and fragmentation."

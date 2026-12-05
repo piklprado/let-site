@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: andre-chalom-mestrado
+    fim: 2015           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/95/95131/tde-31102015-124527/"
+    pt:
+      titulo: "Exploração de espaços de parâmetros de modelos biológicos sob diferentes paradigmas estatísticos"
+      resumo: "Investiga métodos de exploração de espaços de parâmetros de modelos biológicos, com ênfase no Hipercubo Latino, e propõe uma alternativa baseada em verossimilhança."
+    en:
+      titulo: "Parameter space exploration of biological models under different statistical paradigms"
+      resumo: "Investigates methods for exploring the parameter spaces of biological models, focusing on Latin Hypercube sampling, and proposes a likelihood-based alternative."
