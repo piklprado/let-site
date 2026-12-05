@@ -16,13 +16,13 @@ nome: "Gabriel Silva"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [graduacao]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2025
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
 fim:

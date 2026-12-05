@@ -57,15 +57,26 @@ pt:
   pesquisa_atual: "Autoorganização e autonomia em comunidade e redes de interações ecológicas"
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
-  bio:
+  bio: "Sou
+  graduado em Biologia, com mestrado e doutorado em Ecologia. Me vejo
+  mais como um educador que também faz pesquisa do que como um
+  pesquisador que dá aulas na universidade. Busco experiências de
+  aprendizado que cultivem a autonomia, o pensamento crítico e o
+  engajamento social, de todas as pessoas envolvidas. Me interesso em
+  entender processos que organizam a diversidade biológica, com
+  pesquisa empírica e de modelagem. Também me interesso pelo papel que
+  os modelos desempenham na teoria ecológica."
+
 
   # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
-  interesses: [Ecologia de comunidades, Modelos estatísticos, Epistemologia da Ecologia]
+  interesses: [Ecologia de comunidades, Modelos estatísticos, Epistemologia da Ecologia, Autonomia Biológica]
 
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - ""
+    - "Doutorado em Ecologia, Unicamp (1999)"
+    - "Mestrado em Ecologia, Unicamp (1994)"
+    - "Bacharelado em Ciências Biológicas, UFMG (1990)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
@@ -82,15 +93,25 @@ en:
   pesquisa_atual: "Self-organization and autonomy in ecological communities and interaction networks."
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
-  bio:
+  bio: "I have
+  a bachelor’s degree in Biology, with a master’s and a Ph.D. in Ecology. I see myself
+  more as an educator who also conducts research than as a
+  researcher who teaches at the university. I seek learning experiences
+  that foster autonomy, critical thinking, and
+  social engagement among everyone involved. I am interested in
+  understanding the processes that organize biological diversity through
+  empirical research and modeling. I am also interested in the role that
+  models play in ecological theory."
 
   # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
-  interesses: [Community ecology, Statistical models, Epistemology of Ecology]
+  interesses: [Community ecology, Statistical models, Epistemology of Ecology, Biological Autonomy]
 
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - ""
+    - "PhD Ecology, state University of Campinas (1999)"
+    - "MSc Ecology, state University of Campinas (1994)"
+    - "BSc Biology, Federal University of Minas Gerais (1990)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
