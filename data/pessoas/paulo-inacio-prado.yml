@@ -31,17 +31,17 @@ fim:
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: paulo-inacio-prado.jpg
-foto:
+foto: paulo_inacio.jpg
 
 # E-mail de contato (aparece no perfil)
-email:
+email: prado@ib.usp.br
 
 # Links do perfil (deixe vazio o que não usar)
 links:
   lattes:      # http://lattes.cnpq.br/...
-  orcid:       # https://orcid.org/0000-0000-0000-0000
-  scholar:     # https://scholar.google.com/citations?user=...
-  github:      # https://github.com/seu-usuario
+  orcid:  "https://orcid.org/0000-0002-7174-5005"     # https://orcid.org/0000-0000-0000-0000
+  scholar: "https://scholar.google.com/citations?user=Q8PN0rAAAAAJ&hl"    # https://scholar.google.com/citations?user=...
+  github:  "https://github.com/piklprado"    # https://github.com/seu-usuario
   site:        # página pessoal
   cv:          # link para o currículo em PDF
 
@@ -54,13 +54,13 @@ pt:
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
-  pesquisa_atual: "Ecologia de comunidades."
+  pesquisa_atual: "Autoorganização e autonomia em comunidade e redes de interações ecológicas"
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
   bio:
 
   # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
-  interesses: []
+  interesses: [Ecologia de comunidades, Modelos estatísticos, Epistemologia da Ecologia]
 
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
@@ -79,13 +79,13 @@ en:
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
-  pesquisa_atual: "Community ecology."
+  pesquisa_atual: "Sel-organization and autonomy in ecological communities and interaction networks."
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
   bio:
 
   # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
-  interesses: []
+  interesses: [Community ecology, Statistical models, Epistemology of Ecology]
 
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
@@ -106,79 +106,69 @@ publicacoes:
 # como responsável, no cartão da equipe e neste perfil.
 # Projetos de estudantes podem entrar como SUBPROJETOS destes, usando
 # `dentro_de: <id>` na ficha do estudante.
+# O projeto aparece no seu cartão da página Pessoas (título + resumo), no seu
+# perfil e na página Pesquisa, com você como responsável. Enquanto o título
+# estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
+# a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
 projetos:
-  - id: inferencia-modelos
-    destaque: true
-    area: {pt: "Teoria e métodos", en: "Theory and methods"}
-    links:
-      - rotulo: {pt: "Tutorial de máxima verossimilhança", en: "Maximum likelihood tutorial"}
-        url: "https://ecologia.ib.usp.br/let/doku.php?id=tutoriais:start"
+  - id: ATecology               # nome curto, único, sem espaços (ex.: coexistencia-arvores)
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    inicio: 2023           # ano de início
+    fim:               # ano de término (vazio = em andamento)
+    destaque: true    # true = pode aparecer na página inicial
+    area: {pt: "Teoria", en: "Theory"}    
+    equipe: [oceane, gabriel_silva]         # outras pessoas do lab no projeto, ex.: [alan-barros]
+    parceiros: {pt: "Univ. Paris I, UFBA", en: "Univ. Paris I, UFBA"}       # opcional
+    financiamento: {pt: "FAPESP, ANR, CNPq", en: "FAPESP, ANR, CNPq"}                 # opcional
+    imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
+    imagem_credito:    # quem fez a foto
     pt:
-      titulo: "Inferência baseada em modelos"
-      resumo: "Uma abordagem quantitativa que substitui testes de significância pela comparação de modelos concorrentes."
+      titulo: "Autonomia das redes de interações ecológicas"       # título do projeto
+      resumo: "Redes de interação podem reproduzir as condições para sua manutenção?"       # uma ou duas frases: a pergunta e a abordagem
       descricao: |
-        Propomos que a inferência sobre processos ecológicos siga três passos:
-        identificar os enunciados teóricos relevantes, derivar deles **modelos
-        quantitativos concorrentes** e usar os dados para avaliar a plausibilidade
-        de cada um. Os modelos são ajustados e comparados por **verossimilhança**.
+        Apesar de seu sucesso na filosofia da biologia, a moderna teoria da
+	autonomia e da organização biológica é ainda pouco usada em
+	ecologia. Este projeto investiga se a aplicação desta teoria para explicar a persistência
+	e estabilidade de redes de interação provoca avanços na
+	pesquisa em ecologia. Propomos elaborar um arcabouço teórico
+	justificável, tanto em termos de filosofia da biologia
+	quanto de ciência ecológica. Os objetivos específicos são (i)
+	desenvolver uma descrição teórica geral da organização de redes de interação
+	em termos de fechamento de restrições, e demonstrar
+	como essa descrição pode fornecer uma base para uma teoria de
+	funções ecológicas; (ii) propor, a partir dessa descrição
+	teórica, critério operacionais para identificar o fechamento de
+	restrições em ecossistemas e redes de interações ecológicas;
+	(iii) desenvolver aplicar os critérios operacionais
+	testar a hipótese de que o fechamento de restrições aumenta a
+	persistência e estabilidade de ecossistemas, por meio de modelos
+	matemáticos e computacionais, e por meio de análises estatísticas.
+	Propomos alcançar os objetivos com uma
+	combinação de abordagens conceituais, de modelagem, e estudos
+	empíricos, com um equipe interdisciplinar.
     en:
-      titulo: "Model-based inference"
-      resumo: "A quantitative approach that replaces significance testing with the comparison of competing models."
-      descricao: |
-        We argue that inference about ecological processes should follow three
-        steps: identify the relevant theoretical statements, derive **competing
-        quantitative models** from them, and use data to weigh the plausibility of
-        each one. Models are fitted and compared through **likelihood**.
+      titulo: "Autonomy of ecological interaction networks"
+      resumo: "Can interaction networks reproduce the condtions for their own persistence ?"
+      descricao:|
+         Despite its success in the philosophy of biology, the modern theory of
+	 autonomy and biological organization is still rarely used in
+	 ecology. This project investigates whether applying this theory to explain the persistence
+	 and stability of interaction networks leads to advances in
+	 ecological research. We propose to develop a theoretical framework
+	 that is justifiable both in terms of the philosophy of biology
+	 and ecological science. The specific objectives are (i)
+	 to develop a general theoretical description of the organization of interaction networks
+	 in terms of constraint closure, and to demonstrate
+	 how this description can provide a basis for a theory of
+	 ecological functions; (ii) to propose, based on this
+	 , operational criteria for identifying the closure of
+	 constraints in ecosystems and ecological interaction networks;
+	 (iii) to develop and apply the operational criteria
+	 to test the hypothesis that the closure of constraints increases the
+	 persistence and stability of ecosystems, using
+	 mathematical and computational models, as well as statistical analyses.
+	 We propose to achieve these objectives through a
+	 combination of conceptual and modeling approaches, as well as
+	 empirical studies, with an interdisciplinary team.
 
-  - id: aves-mata-atlantica
-    destaque: true
-    area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}
-    parceiros: {pt: "LEPAC (USP) e Laboratório de Ecologia de Fragmentos Florestais (UNIFAL)", en: "LEPAC (USP) and Forest Fragment Ecology Lab (UNIFAL)"}
-    pt:
-      titulo: "Aves da Mata Atlântica"
-      resumo: "Diversidade de aves ao longo de gradientes de fragmentação e de produtividade."
-    en:
-      titulo: "Atlantic Forest birds"
-      resumo: "Bird diversity along fragmentation and productivity gradients."
 
-  - id: arvores-florestas-sp
-    destaque: true
-    area: {pt: "Comunidades arbóreas", en: "Tree communities"}
-    parceiros: {pt: "LERF (ESALQ-USP) e LabTrop (USP)", en: "LERF (ESALQ-USP) and LabTrop (USP)"}
-    pt:
-      titulo: "Árvores das florestas paulistas"
-      resumo: "Diversidade, abundância e distribuição de espécies arbóreas em parcelas permanentes."
-    en:
-      titulo: "Trees of São Paulo's forests"
-      resumo: "Diversity, abundance and distribution of tree species in permanent plots."
-
-  - id: mosquitos
-    destaque: true
-    area: {pt: "Ecologia preditiva", en: "Predictive ecology"}
-    parceiros: {pt: "LASEC (Faculdade de Saúde Pública, USP)", en: "LASEC (School of Public Health, USP)"}
-    pt:
-      titulo: "Mosquitos e variáveis ambientais"
-      resumo: "Previsão da diversidade, ocorrência e abundância de Culicidae a partir de variáveis ambientais."
-    en:
-      titulo: "Mosquitoes and environmental variables"
-      resumo: "Predicting Culicidae diversity, occurrence and abundance from environmental variables."
-
-  - id: restinga
-    area: {pt: "Interações", en: "Interactions"}
-    parceiros: {pt: "LabTrop (USP)", en: "LabTrop (USP)"}
-    pt:
-      titulo: "Interações entre plantas de restinga"
-      resumo: "Interações interespecíficas em comunidades vegetais de restinga."
-    en:
-      titulo: "Plant interactions in restinga"
-      resumo: "Interspecific interactions in restinga plant communities."
-
-  - id: escarabeineos
-    area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}
-    parceiros: {pt: "Departamento de Ecologia e Zoologia (UFSC)", en: "Department of Ecology and Zoology (UFSC)"}
-    pt:
-      titulo: "Besouros escarabeíneos e perturbação"
-      resumo: "Diversidade de Scarabaeidae ao longo de gradientes de perturbação ambiental."
-    en:
-      titulo: "Dung beetles and disturbance"
-      resumo: "Scarabaeidae diversity along environmental disturbance gradients."

@@ -123,3 +123,12 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: restinga
+    area: {pt: "Interações", en: "Interactions"}
+    parceiros: {pt: "LabTrop (USP)", en: "LabTrop (USP)"}
+    pt:
+      titulo: "Interações entre plantas de restinga"
+      resumo: "Interações interespecíficas em comunidades vegetais de restinga."
+    en:
+      titulo: "Plant interactions in restinga"
+      resumo: "Interspecific interactions in restinga plant communities."

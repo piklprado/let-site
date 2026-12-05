@@ -16,19 +16,19 @@ nome: "Rodolpho C. Rodrigues"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [mestrado, doutorado]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2009
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2016
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: "ex"
+status: 
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: rodolpho-rodrigues.jpg
 foto:
@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes:      # http://lattes.cnpq.br/...
+  lattes: https://busca-cv-lattes.cnpq.br/curriculo/6341878788796141     # http://lattes.cnpq.br/...
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Consultor independente"
+  vinculo_atual: "Bolsista CNPq SET-A"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -65,17 +65,18 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Doutorado em Ecologia (PPG Ecologia-USP)"
+    - "Doutorado em Ecologia, USP (2016)"
+    - "Mestrado em Ecologia, USP (2011)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: "Centro Nacional de Pesquisa e Conservação de Aves Silvestres - ICMBIO"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "Independent consultant"
+  vinculo_atual: "Fellow CNPq SET-A"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -90,10 +91,11 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Ecology (USP)"
+    - "PhD in Ecology USP (2016)"
+    - "Msc in Ecology USP (2011)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: "Centro Nacional de Pesquisa e Conservação de Aves Silvestres - ICMBIO"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)
@@ -106,6 +108,7 @@ publicacoes:
 # perfil e na página Pesquisa, com você como responsável. Enquanto o título
 # estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
 # a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
+
 projetos:
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)

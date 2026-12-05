@@ -123,3 +123,14 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+projetos:
+    - id: aves-mata-atlantica
+    destaque: false
+    area: 
+    parceiros: {pt: "LEPAC (USP) e Laboratório de Ecologia de Fragmentos Florestais (UNIFAL)", en: "LEPAC (USP) and Forest Fragment Ecology Lab (UNIFAL)"}
+    pt:
+      titulo: "Aves da Mata Atlântica"
+      resumo: "Diversidade de aves ao longo de gradientes de fragmentação e de produtividade."
+    en:
+      titulo: "Atlantic Forest birds"
+      resumo: "Bird diversity along fragmentation and productivity gradients."
