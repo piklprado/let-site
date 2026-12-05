@@ -144,7 +144,7 @@ projetos:
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-01022016-085828/"
     pt:
       titulo: "Simulações Computacionais em Ecologia de Comunidades: uma Interface Intuitiva entre Modelos Verbais e Matemáticos"
-      resumo: "Propõe simulações computacionais como interface intuitiva entre modelos verbais e matemáticos em ecologia de comunidades."
+      resumo: "Desenvolve um modelo baseado em indivíduos (IBM) de comunidades com estocasticidade demográfica, interações intra e interespecíficas e dispersão, para simular combinações de deriva, seleção e dispersão na estruturação de comunidades."
     en:
       titulo: "Computer simulation in community ecology: an intuitive interface between verbal and mathematical models"
-      resumo: "Proposes computer simulations as an intuitive interface between verbal and mathematical models in community ecology."
+      resumo: "Develops an individual-based model (IBM) of communities with demographic stochasticity, intra- and interspecific interactions, and dispersal, to simulate the combined effects of drift, selection, and dispersal on community structure."
