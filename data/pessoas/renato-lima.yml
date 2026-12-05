@@ -16,7 +16,7 @@ nome: "Renato A. Ferreira de Lima"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [doutorado, pos-doc]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -25,7 +25,7 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim: 2013
+fim: 2017
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status:
@@ -148,3 +148,17 @@ projetos:
     en:
       titulo: "Model fit and selection in the description of tree communities: structure, diversity and spatial patterns"
       resumo: "Describes and compares the structure, diversity and spatial patterns of Neotropical tree communities through model fitting and selection by maximum likelihood."
+  - id: renato-lima-pos-doutorado
+    inicio: 2013
+    fim: 2017
+    area: {pt: "Pós-doutorado", en: "Postdoc"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    links:
+      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
+        url: "https://bv.fapesp.br/pt/bolsas/145695/o-papel-da-diversidade-funcional-na-estruturacao-de-comunidades-arboreas-tropicais-uma-abordagem-ba/"
+    pt:
+      titulo: "O papel da diversidade funcional na estruturação de comunidades arbóreas tropicais: uma abordagem baseada em modelos"
+      resumo: "Testa a hipótese da equivalência funcional da teoria neutra, avaliando se atributos das espécies explicam sua abundância e distribuição em comunidades arbóreas do Sul e Sudeste do Brasil."
+    en:
+      titulo: "The role of functional diversity in structuring tropical tree communities: a model-based approach"
+      resumo: "Tests the functional equivalence hypothesis of neutral theory by assessing whether species traits explain abundance and distribution in tree communities of southern and southeastern Brazil."

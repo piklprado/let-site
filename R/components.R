@@ -23,6 +23,7 @@ periodo <- function(p) {
   ini <- p$inicio %||% ""
   fim <- p$fim %||% ""
   if (!nzchar(ini) && !nzchar(fim)) return("")
+  if (!nzchar(ini)) return(as.character(fim))   # só o ano de saída
   paste0(ini, "–", fim)
 }
 

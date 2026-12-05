@@ -16,19 +16,19 @@ nome: "Leonardo Liberali Wedekin"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [pos-doc]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2014
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2016
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: "ex"
+status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: leonardo-wedekin.jpg
 foto:

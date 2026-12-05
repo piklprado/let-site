@@ -16,7 +16,7 @@ nome: "Camila de Toledo Castanho"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [doutorado]
+categoria: [doutorado, pos-doc]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -25,7 +25,7 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim: 2012
+fim: 2013
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status:
@@ -144,3 +144,17 @@ projetos:
     en:
       titulo: "Plant facilitation and its implications for the dynamics and restoration of coastal dunes"
       resumo: "Studies plant facilitation in restinga coastal dunes and tests the stress-gradient hypothesis, with implications for their dynamics and restoration."
+  - id: camila-castanho-pos-doutorado
+    inicio: 2013
+    fim: 2013
+    area: {pt: "Pós-doutorado", en: "Postdoc"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    links:
+      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
+        url: "https://bv.fapesp.br/pt/bolsas/140193/facilitacao-ou-competicao-meta-analise-dos-fatores-determinantes-para-as-interacoes-entre-plantas-d/"
+    pt:
+      titulo: "Facilitação ou competição? Meta-análise dos fatores determinantes para as interações entre plantas de restinga"
+      resumo: "Usa meta-análise para identificar a interação predominante entre plantas de restinga e os fatores que definem o saldo entre facilitação e competição."
+    en:
+      titulo: "Facilitation or competition? A meta-analysis of the drivers of plant interactions in restinga"
+      resumo: "Uses meta-analysis to identify the prevailing interaction among restinga plants and the factors that set the balance between facilitation and competition."
