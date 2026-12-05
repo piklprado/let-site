@@ -408,3 +408,8 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
   .post-capa { order: -1; max-width: 14rem; }
   .faixa-foto img { aspect-ratio: 3 / 2; }
 }
+
+/* Lista de teses dentro do cartão de Publicações */
+.curso ul { padding-left: 1.1rem; margin: .4rem 0 0; font-size: .93rem; }
+.curso li { margin-bottom: .55rem; }
+.curso-largo { grid-column: 1 / -1; }

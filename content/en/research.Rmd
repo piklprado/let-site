@@ -20,6 +20,33 @@ projetos()
 
 ## Publications
 
-```{r}
-publicacoes()
-```
+<!-- To list publications here instead, fill data/publicacoes.yml and use publicacoes() -->
+
+::: {.curso-lista}
+::: {.curso .curso-largo}
+[Papers and books]{.sobretitulo}
+
+### Scientific publications
+
+The group's full publication list is on Google Scholar.
+
+[See on Google Scholar](https://scholar.google.com/citations?user=Q8PN0rAAAAAJ&hl){.seta}
+:::
+
+::: {.curso .curso-largo}
+[Master's and PhD]{.sobretitulo}
+
+### Theses and dissertations
+
+**At USP:** [search the Digital Library](https://teses.usp.br/?lang=pt-br&operadores%5B%5D=AND&campos%5B%5D=orientador&termos%5B%5D=Knegt&termos_exatos%5B%5D=0){.seta}
+
+**At Unicamp:**
+
+- Paise, G. (2010). Efeitos da fragmentação de habitat sobre a comunidade de pequenos mamíferos de Mata Atlântica no Estado de São Paulo. PhD. [full text](https://hdl.handle.net/20.500.12733/1612210)
+- Torres, P. C. (2008). Ocorrência de cães domésticos (*Canis familiaris*) em fragmentos de Mata Atlântica em zona rural e urbana e sua relação com a ocupação humana do entorno. MSc. [full text](https://hdl.handle.net/20.500.12733/1606803)
+- Becker, C. G. (2007). Desconexão de habitats e o declínio global dos anfíbios. MSc. [full text](https://hdl.handle.net/20.500.12733/1604638)
+- Diniz, S. (2003). Diversidade de Asteraceae e de insetos associados e padrões de uso de hospedeiro por Tephritidae (Diptera) em diferentes componentes da paisagem do Estado de São Paulo. PhD. [full text](https://hdl.handle.net/20.500.12733/1597064)
+- Prado, P. I. (1999). Determinantes de ampla escala das associações entre insetos e plantas: tefritídeos (Diptera) endófagos de capítulos de asteráceas. PhD. [full text](https://hdl.handle.net/20.500.12733/1588018)
+- Prado, P. I. (1994). Diferenciação morfológica em função da planta hospedeira em *Tomoplagia tripunctata* e *Tomoplagia incompleta* (Diptera: Tephritidae). MSc. [full text](https://hdl.handle.net/20.500.12733/1581231)
+:::
+:::
