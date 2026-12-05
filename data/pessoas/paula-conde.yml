@@ -123,16 +123,8 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
-  - id: escarabeineos
-    area: {pt: "Biodiversidade em escalas", en: "Biodiversity across scales"}
-    parceiros: {pt: "Departamento de Ecologia e Zoologia (UFSC)", en: "Department of Ecology and Zoology (UFSC)"}
-    pt:
-      titulo: "Besouros escarabeíneos e perturbação"
-      resumo: "Diversidade de Scarabaeidae ao longo de gradientes de perturbação ambiental."
-    en:
-      titulo: "Dung beetles and disturbance"
-      resumo: "Scarabaeidae diversity along environmental disturbance gradients."
   - id: paula-conde-mestrado
+    dentro_de: protocolo-modelos-abundancia
     fim: 2012           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:
