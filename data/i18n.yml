@@ -29,6 +29,8 @@ voltar_pessoas:   {pt: "Todas as pessoas",          en: "All people"}
 pesquisa_atual:   {pt: "Pesquisa atual",            en: "Current research"}
 pesquisa_no_lab:  {pt: "Pesquisa no laboratório",   en: "Research in the lab"}
 sobre:            {pt: "Sobre",                     en: "About"}
+projetos_atuais:  {pt: "Projetos atuais",           en: "Current projects"}
+projetos_realizados: {pt: "Projetos realizados",     en: "Completed projects"}
 interesses:       {pt: "Interesses",                en: "Interests"}
 formacao:         {pt: "Formação",                  en: "Education"}
 publicacoes_sel:  {pt: "Publicações selecionadas",  en: "Selected publications"}

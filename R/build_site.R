@@ -290,16 +290,30 @@ gera_pessoa <- function(p, lang) {
 
   secao <- function(rotulo, corpo) sprintf('<section class="perfil-secao"><h2>%s</h2>%s</section>', rotulo, corpo)
 
-  # Pesquisa: texto livre (pesquisa_atual) + os projetos da ficha, com subprojetos
-  texto_pesq <- campo(p, "pesquisa_atual")
-  blocos_proj <- h(sapply(meus_projetos, bloco_projeto_perfil))
+  # Ordem da coluna principal: Sobre; Projetos atuais (se houver); Projetos
+  # realizados (encerrados, do mais recente para o mais antigo); Publicações.
+  # O texto livre pesquisa_atual abre "Projetos atuais" (ou, para ex-integrantes,
+  # "Projetos realizados").
   principal <- ""
-  if (!is.null(texto_pesq) || length(meus_projetos))
-    principal <- secao(tr(if (ex) "pesquisa_no_lab" else "pesquisa_atual"),
-                       h(if (!is.null(texto_pesq)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto_pesq), md(texto_pesq)) else "",
-                         blocos_proj))
   bio <- campo(p, "bio")
-  if (!is.null(bio)) principal <- h(principal, secao(tr("sobre"), sprintf('<div class="prosa"%s>%s</div>', attr_lang(bio), md(bio))))
+  if (!is.null(bio)) principal <- secao(tr("sobre"), sprintf('<div class="prosa"%s>%s</div>', attr_lang(bio), md(bio)))
+  texto_pesq <- campo(p, "pesquisa_atual")
+  bloco_texto <- if (!is.null(texto_pesq)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto_pesq), md(texto_pesq)) else ""
+  atuais <- Filter(function(pr) !pr$encerrado, meus_projetos)
+  realizados <- Filter(function(pr) pr$encerrado, meus_projetos)
+  if (length(realizados)) {
+    ano_fim <- vapply(realizados, function(pr) suppressWarnings(as.numeric(pr$fim %||% NA)), numeric(1))
+    realizados <- realizados[order(-ano_fim, na.last = TRUE)]
+  }
+  texto_em_atuais <- !ex && nzchar(bloco_texto)
+  if (length(atuais) || texto_em_atuais)
+    principal <- h(principal, secao(tr("projetos_atuais"),
+                                    h(if (texto_em_atuais) bloco_texto else "",
+                                      h(sapply(atuais, bloco_projeto_perfil)))))
+  if (length(realizados) || (ex && nzchar(bloco_texto)))
+    principal <- h(principal, secao(tr("projetos_realizados"),
+                                    h(if (ex) bloco_texto else "",
+                                      h(sapply(realizados, bloco_projeto_perfil)))))
   if (length(pubs)) principal <- h(principal, secao(tr("publicacoes_sel"), h('<ul class="pubs">', h(sprintf('<li>%s</li>', sapply(pubs, md, inline = TRUE))), '</ul>')))
 
   lateral <- ""

@@ -25,7 +25,7 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2022
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status:
@@ -123,3 +123,15 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: rafael-pelleti-mestrado
+    fim: 2022           # ano da defesa
+    area: {pt: "Mestrado", en: "MSc"}
+    links:
+      - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
+        url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-23032023-170205/"
+    pt:
+      titulo: "Padrões de raridade entre escalas espaciais"
+      resumo: "Trata a relação entre raridade e escala espacial como uma alometria entre os números de espécies raras e comuns, com dados empíricos e simulações (hipótese núcleo-ocasional e teoria neutra); a proporção de espécies raras depende da escala, e o padrão de hiperdominância explica as relações alométricas."
+    en:
+      titulo: "Rarity patterns across spatial scales"
+      resumo: "Treats the relation between rarity and spatial scale as an allometry between the numbers of rare and common species, using empirical data and simulations (core-occasional hypothesis and neutral theory); the share of rare species depends on scale, and the hyperdominance pattern explains the allometric relations."
