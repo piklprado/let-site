@@ -183,7 +183,11 @@ cabecalho_pagina <- function(titulo, lead = NULL, sobre = NULL) {
 # ---------------------------------------------------------------------
 #  Renderização de R Markdown
 # ---------------------------------------------------------------------
-renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_pasta = FALSE) {
+# embutir = TRUE (posts): figuras embutidas no HTML, para o _freeze/ guardar tudo.
+# embutir = FALSE (páginas): figuras vão para index_files/ e são copiadas
+# para _site/; assim o pandoc não tenta embutir as fotos do site.
+renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_pasta = FALSE,
+                          embutir = TRUE, destino = NULL) {
   unlink(pasta_trabalho, recursive = TRUE)
   dir.create(pasta_trabalho, recursive = TRUE, showWarnings = FALSE)
   if (copiar_pasta) {
@@ -198,7 +202,8 @@ renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_
   # certa para a versão instalada, evitando o aviso "Deprecated: --mathjax".
   arg_math <- if (rmarkdown::pandoc_available("3.11")) "--math-method=mathjax" else "--mathjax"
   fmt <- rmarkdown::html_fragment(section_divs = FALSE, fig_width = 7, fig_height = 4.5,
-                                  mathjax = FALSE, pandoc_args = arg_math)
+                                  mathjax = FALSE, pandoc_args = arg_math,
+                                  self_contained = embutir)
   fmt$knitr$opts_chunk$echo <- mostrar_codigo
   fmt$knitr$opts_chunk$message <- FALSE
   fmt$knitr$opts_chunk$warning <- FALSE
@@ -207,6 +212,12 @@ renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_
   env <- new.env(parent = labsite)
   out <- rmarkdown::render(tmp, output_format = fmt, output_file = "index.html",
                            envir = env, quiet = TRUE, knit_root_dir = normalizePath(pasta_trabalho))
+  figs <- file.path(pasta_trabalho, "index_files", "figure-html")
+  if (!embutir && !is.null(destino) && dir.exists(figs)) {
+    dest <- file.path(destino, "index_files")
+    dir.create(dest, recursive = TRUE, showWarnings = FALSE)
+    file.copy(figs, dest, recursive = TRUE, overwrite = TRUE)
+  }
   le_texto(out)
 }
 
@@ -216,7 +227,8 @@ renderiza_rmd <- function(fonte, pasta_trabalho, mostrar_codigo = FALSE, copiar_
 gera_pagina_conteudo <- function(pg) {
   .site$lang <- pg$lang
   .site$root <- prefixo_raiz(pg$caminho)
-  corpo <- renderiza_rmd(pg$fonte, file.path("_build", pg$caminho))
+  corpo <- renderiza_rmd(pg$fonte, file.path("_build", pg$caminho), embutir = FALSE,
+                         destino = file.path(.site$saida, pg$caminho))
   eh_home <- pg$chave == "home"
 
   alternativo <- list()

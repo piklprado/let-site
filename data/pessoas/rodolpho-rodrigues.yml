@@ -28,7 +28,7 @@ inicio: 2009
 fim: 2016
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: 
+status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: rodolpho-rodrigues.jpg
 foto:

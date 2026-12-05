@@ -116,7 +116,7 @@ projetos:
     imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
     imagem_credito:    # quem fez a foto
     pt:
-      titulo: "Estabilidade do ecosistema através da individuação"       # título do projeto
+      titulo: "Estabilidade do ecossistema através da individuação"       # título do projeto
       resumo: "Esta pesquisa explora a relevância do quadro teórico da concepção organizacional para a ecologia."       # uma ou duas frases: a pergunta e a abordagem
       descricao:       # texto mais longo (opcional; use | e linhas recuadas)
     en:

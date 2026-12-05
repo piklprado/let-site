@@ -79,7 +79,7 @@ en:
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
-  pesquisa_atual: "Sel-organization and autonomy in ecological communities and interaction networks."
+  pesquisa_atual: "Self-organization and autonomy in ecological communities and interaction networks."
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
   bio:
@@ -116,7 +116,7 @@ projetos:
     inicio: 2023           # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: true    # true = pode aparecer na página inicial
-    area: {pt: "Teoria", en: "Theory"}    
+    area: {pt: "Teoria", en: "Theory"}
     equipe: [oceane, gabriel_silva]         # outras pessoas do lab no projeto, ex.: [alan-barros]
     parceiros: {pt: "Univ. Paris I, UFBA", en: "Univ. Paris I, UFBA"}       # opcional
     financiamento: {pt: "FAPESP, ANR, CNPq", en: "FAPESP, ANR, CNPq"}                 # opcional
@@ -127,48 +127,47 @@ projetos:
       resumo: "Redes de interação podem reproduzir as condições para sua manutenção?"       # uma ou duas frases: a pergunta e a abordagem
       descricao: |
         Apesar de seu sucesso na filosofia da biologia, a moderna teoria da
-	autonomia e da organização biológica é ainda pouco usada em
-	ecologia. Este projeto investiga se a aplicação desta teoria para explicar a persistência
-	e estabilidade de redes de interação provoca avanços na
-	pesquisa em ecologia. Propomos elaborar um arcabouço teórico
-	justificável, tanto em termos de filosofia da biologia
-	quanto de ciência ecológica. Os objetivos específicos são (i)
-	desenvolver uma descrição teórica geral da organização de redes de interação
-	em termos de fechamento de restrições, e demonstrar
-	como essa descrição pode fornecer uma base para uma teoria de
-	funções ecológicas; (ii) propor, a partir dessa descrição
-	teórica, critério operacionais para identificar o fechamento de
-	restrições em ecossistemas e redes de interações ecológicas;
-	(iii) desenvolver aplicar os critérios operacionais
-	testar a hipótese de que o fechamento de restrições aumenta a
-	persistência e estabilidade de ecossistemas, por meio de modelos
-	matemáticos e computacionais, e por meio de análises estatísticas.
-	Propomos alcançar os objetivos com uma
-	combinação de abordagens conceituais, de modelagem, e estudos
-	empíricos, com um equipe interdisciplinar.
+        autonomia e da organização biológica é ainda pouco usada em
+        ecologia. Este projeto investiga se a aplicação desta teoria para explicar a persistência
+        e estabilidade de redes de interação provoca avanços na
+        pesquisa em ecologia. Propomos elaborar um arcabouço teórico
+        justificável, tanto em termos de filosofia da biologia
+        quanto de ciência ecológica. Os objetivos específicos são (i)
+        desenvolver uma descrição teórica geral da organização de redes de interação
+        em termos de fechamento de restrições, e demonstrar
+        como essa descrição pode fornecer uma base para uma teoria de
+        funções ecológicas; (ii) propor, a partir dessa descrição
+        teórica, critérios operacionais para identificar o fechamento de
+        restrições em ecossistemas e redes de interações ecológicas;
+        (iii) desenvolver e aplicar os critérios operacionais para
+        testar a hipótese de que o fechamento de restrições aumenta a
+        persistência e estabilidade de ecossistemas, por meio de modelos
+        matemáticos e computacionais, e por meio de análises estatísticas.
+        Propomos alcançar os objetivos com uma
+        combinação de abordagens conceituais, de modelagem, e estudos
+        empíricos, com uma equipe interdisciplinar.
     en:
       titulo: "Autonomy of ecological interaction networks"
-      resumo: "Can interaction networks reproduce the condtions for their own persistence ?"
-      descricao:|
+      resumo: "Can interaction networks reproduce the conditions for their own persistence?"
+      descricao: |
          Despite its success in the philosophy of biology, the modern theory of
-	 autonomy and biological organization is still rarely used in
-	 ecology. This project investigates whether applying this theory to explain the persistence
-	 and stability of interaction networks leads to advances in
-	 ecological research. We propose to develop a theoretical framework
-	 that is justifiable both in terms of the philosophy of biology
-	 and ecological science. The specific objectives are (i)
-	 to develop a general theoretical description of the organization of interaction networks
-	 in terms of constraint closure, and to demonstrate
-	 how this description can provide a basis for a theory of
-	 ecological functions; (ii) to propose, based on this
-	 , operational criteria for identifying the closure of
-	 constraints in ecosystems and ecological interaction networks;
-	 (iii) to develop and apply the operational criteria
-	 to test the hypothesis that the closure of constraints increases the
-	 persistence and stability of ecosystems, using
-	 mathematical and computational models, as well as statistical analyses.
-	 We propose to achieve these objectives through a
-	 combination of conceptual and modeling approaches, as well as
-	 empirical studies, with an interdisciplinary team.
+         autonomy and biological organization is still rarely used in
+         ecology. This project investigates whether applying this theory to explain the persistence
+         and stability of interaction networks leads to advances in
+         ecological research. We propose to develop a theoretical framework
+         that is justifiable both in terms of the philosophy of biology
+         and ecological science. The specific objectives are (i)
+         to develop a general theoretical description of the organization of interaction networks
+         in terms of constraint closure, and to demonstrate
+         how this description can provide a basis for a theory of
+         ecological functions; (ii) to propose, based on this description, operational criteria for identifying the closure of
+         constraints in ecosystems and ecological interaction networks;
+         (iii) to develop and apply the operational criteria
+         to test the hypothesis that the closure of constraints increases the
+         persistence and stability of ecosystems, using
+         mathematical and computational models, as well as statistical analyses.
+         We propose to achieve these objectives through a
+         combination of conceptual and modeling approaches, as well as
+         empirical studies, with an interdisciplinary team.
 
 
