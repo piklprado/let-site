@@ -190,5 +190,158 @@ projetos:
          We propose to achieve these objectives through a
          combination of conceptual and modeling approaches, as well as
          empirical studies, with an interdisciplinary team.
-
-
+  - id: sao-luiz-do-paraitinga
+    inicio: 2003
+    fim: 2006
+    equipe: [carlos-becker, gabriela-paise, tatiana-mello, patricia-torres]
+    financiamento: {pt: "FAPESP, Programa BIOTA", en: "FAPESP, BIOTA Program"}
+    links:
+      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
+        url: "https://bv.fapesp.br/pt/auxilios/2965/biodiversidade-e-processos-sociais-em-sao-luiz-do-paraitinga-sp/"
+    pt:
+      titulo: "Biodiversidade e processos sociais em São Luiz do Paraitinga, SP"
+      resumo: "Integra ecologia e ciências sociais, usando a paisagem como elo, para relacionar processos sociais e padrões de biodiversidade em São Luiz do Paraitinga (SP)."
+      descricao: |
+        Um caminho possível na construção do conhecimento interdisciplinar é a
+        integração de abordagens disciplinares já constituídas. Este projeto
+        procura conjugar abordagens de ecologia e ciências sociais usando como
+        elo a paisagem no estudo da relação entre processos sociais e padrões de
+        diversidade biológica no município de São Luiz do Paraitinga, SP,
+        apoiando-se na hipótese de que a paisagem é um dos principais mediadores
+        entre a ação humana e diversidade. Serão feitos inventários padronizados
+        de diversidade biológica (riqueza e abundância de espécies) e
+        levantamento do histórico de ocupação e de organização social em quatro
+        paisagens (mosaico de unidades): quatro bairros rurais. Dados biológicos
+        e sociais estarão georreferenciados, para inferir sua correlação com a
+        configuração da paisagem. Pretende-se, com isto, construir modelos
+        explanatórios de biodiversidade em função da modificação da paisagem
+        pelas sociedades humanas.
+    en:
+      titulo: "Biodiversity and social processes in São Luiz do Paraitinga, SP"
+      resumo: "Brings together ecology and the social sciences, using the landscape as the link, to relate social processes to biodiversity patterns in São Luiz do Paraitinga, Brazil."
+      descricao: |
+        One way to build interdisciplinary knowledge is to integrate established
+        disciplinary approaches. This project combines approaches from ecology
+        and the social sciences, using the landscape as the link, to study the
+        relationship between social processes and patterns of biological
+        diversity in the municipality of São Luiz do Paraitinga, SP, based on
+        the hypothesis that the landscape is one of the main mediators between
+        human action and diversity. Standardized biodiversity inventories
+        (species richness and abundance) and surveys of the history of land
+        occupation and social organization will be carried out in four
+        landscapes (mosaics of units): four rural districts. Biological and
+        social data will be georeferenced to infer their correlation with
+        landscape configuration. The aim is to build explanatory models of
+        biodiversity as a function of landscape modification by human societies.
+  - id: protocolo-modelos-abundancia
+    inicio: 2010
+    fim: 2012
+    equipe: [renato-lima, camila-mandai, rodolpho-rodrigues, sara-mortara]
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    links:
+      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
+        url: "https://bv.fapesp.br/pt/auxilios/26060/um-protocolo-para-ajuste-e-selecao-de-modelos-de-abundancia-de-especies/"
+    pt:
+      titulo: "Um protocolo para ajuste e seleção de modelos de abundância de espécies"
+      resumo: "Desenvolve e aplica um protocolo baseado em verossimilhança para ajustar e comparar modelos de distribuição de abundância de espécies ao longo de gradientes ambientais."
+      descricao: |
+        Este projeto faz parte da linha de pesquisa que iniciei ao ingressar no
+        Departamento de Ecologia da USP, em 2006, e que já está em andamento.
+        Seu foco é o desenvolvimento e aplicação de um protocolo analítico
+        inédito no Brasil, para descrever um padrão básico em ecologia, que é a
+        predominância de espécies raras em comunidades naturais. Diversas
+        distribuições teóricas de probabilidade foram propostas para descrever
+        este padrão, o que permite a construção de modelos para estimar a
+        probabilidade de ocorrência de uma espécie com uma certa abundância, em
+        função de variáveis preditoras. Por meio de parceria com outros grupos
+        de pesquisa, serão analisados dados de inventários padronizados de
+        diferentes táxons ao longo de diferentes gradientes ambientais.
+        Abordagens baseadas no conceito de verossimilhança estatística serão
+        usadas para estimar os parâmetros de modelos que relacionem as
+        distribuições de abundância com gradientes ambientais, bem como para
+        compará-los. A expectativa é que tal refinamento analítico resulte em
+        protocolos que possam ser usados por outros grupos de pesquisa, mas
+        também que o conjunto de estudos de casos permita construir descrições
+        gerais e realistas das mudanças da diversidade biológica em resposta aos
+        fatores investigados.
+    en:
+      titulo: "A protocol for fitting and selecting species abundance models"
+      resumo: "Develops and applies a likelihood-based protocol to fit and compare species abundance distribution models along environmental gradients."
+      descricao: |
+        This project is part of the research line I started when I joined the
+        Department of Ecology at USP in 2006. It focuses on developing and
+        applying an analytical protocol, new in Brazil, to describe a basic
+        pattern in ecology: the predominance of rare species in natural
+        communities. Several theoretical probability distributions have been
+        proposed to describe this pattern, which makes it possible to build
+        models that estimate the probability of a species occurring at a given
+        abundance as a function of predictor variables. In partnership with
+        other research groups, we will analyse standardized inventory data for
+        different taxa along different environmental gradients. Approaches based
+        on statistical likelihood will be used to estimate the parameters of
+        models relating abundance distributions to environmental gradients, and
+        to compare these models. We expect this analytical refinement to yield
+        protocols that other research groups can use, and the set of case
+        studies to allow general and realistic descriptions of how biological
+        diversity changes in response to the factors investigated.
+  - id: detetive-ecologico
+    inicio: 2014
+    fim: 2016
+    equipe: [carlos-candia-gallardo, rodolpho-rodrigues, leonardo-wedekin]
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    links:
+      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
+        url: "https://bv.fapesp.br/pt/auxilios/84105/ferramentas-do-detetive-ecologico-uso-de-modelos-com-deteccao-imperfeita-para-investigacao-de-questo/"
+    pt:
+      titulo: "Ferramentas do detetive ecológico: uso de modelos com detecção imperfeita para investigação de questões em ecologia"
+      resumo: "Avalia, em três estudos de caso sobre populações e comunidades, os ganhos de usar modelos hierárquicos com detecção imperfeita para estimar ocorrência, abundância e taxas vitais."
+      descricao: |
+        A construção e aplicação de teoria ecológica depende de estimativas não
+        enviesadas e precisas da ocorrência, tamanho e taxas vitais de
+        populações em sistemas ecológicos. Há uma percepção crescente de que
+        tais estimativas são fortemente afetadas por erros de observação, dos
+        quais as falsas ausências são o exemplo mais óbvio. Assim, o pressuposto
+        de detecção perfeita ou invariável de espécies e indivíduos tem sido
+        fortemente questionado, bem como os resultados que dele derivam. Em
+        resposta a esse problema desenvolveu-se um formalismo de modelos
+        estatísticos hierárquicos, que separam dois níveis de variação dos
+        dados: a camada de observação e a camada do processo biológico.
+        Conhecidos como modelos hierárquicos com detecção imperfeita, aplicações
+        computacionais desse formalismo já estão disponíveis em diversas
+        plataformas e podem ser aplicadas em muito mais casos do que têm sido.
+        Por outro lado, essa nova abordagem envolve procedimentos estatísticos
+        mais complexos e um maior esforço de amostragem. Assim, é necessário
+        avaliar os ganhos efetivos dos modelos com detecção imperfeita em
+        diferentes tipos de pesquisas ecológicas. O objetivo desta proposta é
+        usar estimativas de ocorrência, abundância e taxas vitais de espécies
+        obtidos com modelos de detecção imperfeita em três estudos de casos que
+        juntos abrangem testes sobre estrutura e dinâmicas de populações e
+        comunidades, em aspectos teóricos e aplicados. Além da importância
+        teórica e aplicada dos estudos de caso em si, vamos avaliar a
+        sensibilidade dos resultados e conclusões à adoção da abordagem de
+        modelos com detecção imperfeita.
+    en:
+      titulo: "Tools for the ecological detective: using imperfect-detection models to investigate ecological questions"
+      resumo: "Assesses, in three case studies on populations and communities, the gains from using hierarchical imperfect-detection models to estimate occurrence, abundance and vital rates."
+      descricao: |
+        Building and applying ecological theory depends on unbiased and precise
+        estimates of the occurrence, size and vital rates of populations. There
+        is a growing perception that such estimates are strongly affected by
+        observation errors, false absences being the most obvious example. The
+        assumption of perfect or constant detection of species and individuals
+        has therefore been strongly questioned, along with the results derived
+        from it. In response, a formalism of hierarchical statistical models was
+        developed that separates two levels of variation in the data: the
+        observation layer and the biological-process layer. Known as
+        hierarchical models with imperfect detection, computational
+        implementations of this formalism are available on several platforms and
+        could be applied far more widely than they have been. On the other hand,
+        this approach involves more complex statistical procedures and greater
+        sampling effort. It is therefore necessary to assess the actual gains of
+        imperfect-detection models in different kinds of ecological research.
+        This proposal uses estimates of occurrence, abundance and vital rates
+        obtained with imperfect-detection models in three case studies that
+        together test the structure and dynamics of populations and communities,
+        in theoretical and applied settings. Beyond the importance of the case
+        studies themselves, we will assess how sensitive the results and
+        conclusions are to adopting imperfect-detection models.

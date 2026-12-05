@@ -25,10 +25,10 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2010
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: "ex"
+status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: tatiana-mello.jpg
 foto:
@@ -124,6 +124,7 @@ projetos:
       resumo: ""
       descricao:
   - id: tatiana-mello-mestrado
+    dentro_de: sao-luiz-do-paraitinga
     fim: 2010           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

@@ -25,10 +25,10 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2016
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: "ex"
+status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: marcelo-awade.jpg
 foto:

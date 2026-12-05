@@ -91,10 +91,10 @@ resumo_pesquisa_cartao <- function(slug) {
   if (!length(prs)) return("")
   if (length(prs) == 1) {
     t <- campo(prs[[1]], "titulo"); r <- campo(prs[[1]], "resumo")
-    return(h(sprintf('<span class="pessoa-pesquisa"%s>%s</span>', attr_lang(t), esc(t)),
+    return(h(sprintf('<span class="pessoa-pesquisa"%s>%s</span>', attr_lang(t), tit_md(t)),
              if (!is.null(r)) sprintf('<span class="pessoa-resumo"%s>%s</span>', attr_lang(r), md(r, inline = TRUE)) else ""))
   }
-  tit <- vapply(utils::head(prs, 3), function(pr) esc(campo(pr, "titulo")), "")
+  tit <- vapply(utils::head(prs, 3), function(pr) tit_md(campo(pr, "titulo")), "")
   extra <- if (length(prs) > 3) sprintf(" +%d", length(prs) - 3) else ""
   sprintf('<span class="pessoa-pesquisa">%s%s</span>', paste(tit, collapse = " · "), extra)
 }
@@ -220,6 +220,9 @@ periodo_projeto <- function(pr) {
 
 ancora <- function(pr) paste0(url("research"), "#", pr$id)
 
+# Título de projeto: aceita markdown simples (nomes científicos em *itálico*)
+tit_md <- function(x) md(x, inline = TRUE)
+
 # Links do projeto (ex.: texto completo da tese), como setas
 links_projeto <- function(pr, classe = "projeto-links") {
   links <- pr$links %||% list()
@@ -236,7 +239,7 @@ cartao_projeto <- function(pr) {
     if (tem_img) sprintf('<a class="cartao-img" href="%s" tabindex="-1" aria-hidden="true"><img src="%s" alt="" loading="lazy"></a>',
                          ancora(pr), img_src(pr$imagem)) else "",
     if (!is.null(pr$area)) sprintf('<p class="cartao-sobre">%s</p>', esc(escolhe(pr$area))) else "",
-    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
+    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), tit_md(titulo)),
     sprintf('<div class="cartao-texto"%s>%s</div>', attr_lang(resumo), md(resumo)),
     if (!is.null(pr$responsavel)) sprintf('<p class="cartao-resp">%s</p>', esc(.site$pessoas[[pr$responsavel]]$nome %||% "")) else "",
     sprintf('<a class="seta" href="%s">%s</a>', ancora(pr), tr("leia_mais")),
@@ -263,13 +266,14 @@ linha_responsavel <- function(pr) {
 item_subprojeto <- function(sp) {
   titulo <- campo(sp, "titulo"); resumo <- campo(sp, "resumo")
   resp <- if (!is.null(sp$responsavel)) .site$pessoas[[sp$responsavel]] else NULL
-  cargo <- if (!is.null(resp)) vinculo(resp) else NULL
+  # nível do trabalho (ex.: Mestrado) se houver; senão, o vínculo atual da pessoa
+  cargo <- escolhe(sp$area) %||% (if (!is.null(resp)) vinculo(resp) else NULL)
   meta <- c(if (!is.null(resp)) pessoa(sp$responsavel),
             if (!is.null(cargo)) esc(cargo),
             if (nzchar(periodo_projeto(sp))) esc(periodo_projeto(sp)),
             if (sp$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
   h(sprintf('<li class="subprojeto" id="%s">', sp$id),
-    sprintf('<p class="sub-titulo"%s>%s</p>', attr_lang(titulo), esc(titulo)),
+    sprintf('<p class="sub-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
     if (!is.null(resumo)) sprintf('<p class="sub-resumo"%s>%s</p>', attr_lang(resumo), md(resumo, inline = TRUE)) else "",
     '</li>')
@@ -290,7 +294,7 @@ artigo_projeto <- function(pr) {
     '</div>',
     if (img_existe(pr$imagem)) figura(img_src(pr$imagem), "projeto-img", alt = escolhe(pr$imagem_alt) %||% "",
                                       legenda = escolhe(pr$imagem_legenda), credito = pr$imagem_credito) else "",
-    sprintf('<h3%s>%s</h3>', attr_lang(titulo), esc(titulo)),
+    sprintf('<h3%s>%s</h3>', attr_lang(titulo), tit_md(titulo)),
     sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
     linha_responsavel(pr),
     links_projeto(pr),
@@ -316,8 +320,8 @@ projetos <- function(encerrados = TRUE) {
                meta <- c(if (!is.null(pr$area)) esc(escolhe(pr$area)),
                          if (!is.null(pr$responsavel)) pessoa(pr$responsavel),
                          if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
-                         if (length(pr$links)) sprintf('<a href="%s">%s</a>', esc(pr$links[[1]]$url), esc(tolower(escolhe(pr$links[[1]]$rotulo)))))
-               h(sprintf('<li id="%s"><span class="enc-titulo"%s>%s</span>', pr$id, attr_lang(t), esc(t)),
+                         if (length(pr$links)) sprintf('<a href="%s">%s</a>', esc(pr$links[[1]]$url), esc(escolhe(pr$links[[1]]$rotulo))))
+               h(sprintf('<li id="%s"><span class="enc-titulo"%s>%s</span>', pr$id, attr_lang(t), tit_md(t)),
                  if (length(meta)) sprintf(' <span class="enc-meta">%s</span>', paste(meta, collapse = " · ")) else "",
                  if (length(subprojetos(pr$id))) h('<ul>', h(sapply(subprojetos(pr$id), item_subprojeto)), '</ul>') else "",
                  '</li>')

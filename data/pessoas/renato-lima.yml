@@ -25,10 +25,10 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2013
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
-status: "ex"
+status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: renato-lima.jpg
 foto:
@@ -136,6 +136,7 @@ projetos:
       titulo: "Trees of São Paulo's forests"
       resumo: "Diversity, abundance and distribution of tree species in permanent plots."
   - id: renato-lima-doutorado
+    dentro_de: protocolo-modelos-abundancia
     fim: 2013           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

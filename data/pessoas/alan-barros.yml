@@ -25,7 +25,7 @@ ordem:
 inicio:
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2025
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status:

@@ -250,16 +250,16 @@ bloco_projeto_perfil <- function(pr) {
   titulo <- campo(pr, "titulo"); texto <- campo(pr, "descricao") %||% campo(pr, "resumo")
   pai <- if (!is.null(pr$dentro_de)) .site$projetos[[pr$dentro_de]] else NULL
   subs <- subprojetos(pr$id)
-  meta <- c(if (!is.null(pai)) sprintf('%s <a href="%s">%s</a>', tr("subprojeto_de"), ancora(pai), esc(campo(pai, "titulo"))),
+  meta <- c(if (!is.null(pai)) sprintf('%s <a href="%s">%s</a>', tr("subprojeto_de"), ancora(pai), tit_md(campo(pai, "titulo"))),
             if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
             if (pr$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
   h('<div class="perfil-projeto">',
-    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), esc(titulo)),
+    sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), tit_md(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
     if (!is.null(texto)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto), md(texto)) else "",
     links_projeto(pr),
     if (length(subs)) sprintf('<p class="perfil-subs"><span class="rotulo">%s:</span> %s</p>', tr("subprojetos"),
-                              paste(vapply(subs, function(sp) sprintf('<a href="%s">%s</a> (%s)', ancora(sp), esc(campo(sp, "titulo")),
+                              paste(vapply(subs, function(sp) sprintf('<a href="%s">%s</a> (%s)', ancora(sp), tit_md(campo(sp, "titulo")),
                                                                         esc(.site$pessoas[[sp$responsavel %||% ""]]$nome %||% "")), ""),
                                     collapse = "; ")) else "",
     '</div>')
@@ -305,7 +305,7 @@ gera_pessoa <- function(p, lang) {
   lateral <- ""
   if (length(interesses)) lateral <- h(lateral, secao(tr("interesses"), h('<ul class="etiquetas"', attr_lang(interesses), '>', h(sprintf('<li>%s</li>', esc(unlist(interesses)))), '</ul>')))
   if (length(formacao)) lateral <- h(lateral, secao(tr("formacao"), h('<ul class="lista-simples"', attr_lang(formacao), '>', h(sprintf('<li>%s</li>', sapply(unlist(formacao), md, inline = TRUE))), '</ul>')))
-  if (length(participa)) lateral <- h(lateral, secao(tr("participa"), h('<ul class="lista-simples">', h(sapply(participa, function(pr) sprintf('<li><a href="%s">%s</a></li>', ancora(pr), esc(campo(pr, "titulo"))))), '</ul>')))
+  if (length(participa)) lateral <- h(lateral, secao(tr("participa"), h('<ul class="lista-simples">', h(sapply(participa, function(pr) sprintf('<li><a href="%s">%s</a></li>', ancora(pr), tit_md(campo(pr, "titulo"))))), '</ul>')))
 
   aviso_ex <- if (ex) h('<p class="aviso-ex"><span class="selo selo-neutro">', tr("ex_membro"), '</span> ',
                         if (nzchar(periodo(p))) sprintf('%s %s', tr("no_lab"), esc(periodo(p))) else "",

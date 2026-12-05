@@ -124,6 +124,7 @@ projetos:
       resumo: ""
       descricao:
   - id: carlos-candia-gallardo-doutorado
+    dentro_de: detetive-ecologico
     fim: 2017           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

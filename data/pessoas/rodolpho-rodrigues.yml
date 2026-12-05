@@ -127,6 +127,7 @@ projetos:
       resumo: ""
       descricao:
   - id: rodolpho-rodrigues-mestrado
+    dentro_de: protocolo-modelos-abundancia
     fim: 2011           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:
@@ -139,6 +140,7 @@ projetos:
       titulo: "Species abundance distribution models on analysis of relation between bird diversity and environmental and anthropic variables"
       resumo: "Uses species abundance distribution models to assess the relative importance of productivity, biogeography, and habitat loss and fragmentation for understorey bird diversity in southeastern Brazil."
   - id: rodolpho-rodrigues-doutorado
+    dentro_de: detetive-ecologico
     fim: 2016           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:
