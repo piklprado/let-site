@@ -63,7 +63,7 @@ categorias:
   pos-doc:         {pt: "Pós-doutorado",                  en: "Postdocs"}
   doutorado:       {pt: "Doutorado",                      en: "PhD students"}
   mestrado:        {pt: "Mestrado",                       en: "Master's students"}
-  graduacao:       {pt: "Iniciação científica",           en: "Undergraduate researchers"}
+  graduacao:       {pt: "Graduação",                      en: "Undergraduate students"}
   tecnico:         {pt: "Equipe técnica",                 en: "Staff"}
 
 # Rótulos dos links de perfil
@@ -74,7 +74,7 @@ categorias_item:
   pos-doc:         {pt: "Pós-doutorado",                  en: "Postdoc"}
   doutorado:       {pt: "Doutorado",                      en: "PhD"}
   mestrado:        {pt: "Mestrado",                       en: "MSc"}
-  graduacao:       {pt: "Iniciação científica",           en: "Undergraduate research"}
+  graduacao:       {pt: "Graduação",                      en: "Undergraduate"}
   tecnico:         {pt: "Equipe técnica",                 en: "Staff"}
 
 links:

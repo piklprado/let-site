@@ -159,7 +159,7 @@ categoria: [graduacao, mestrado, doutorado]
 
 | Categoria | Atividade |
 |---|---|
-| `graduacao` | iniciação científica |
+| `graduacao` | graduação (iniciação científica) |
 | `mestrado` | mestrado |
 | `doutorado` | doutorado |
 | `pos-doc` | pós-doutorado |
@@ -171,7 +171,7 @@ categoria: [graduacao, mestrado, doutorado]
   alta**, na ordem coordenação → pesquisadores → pós-doc → doutorado →
   mestrado → graduação → técnico.
 - Na aba **Ex-integrantes** e no perfil, as categorias aparecem da primeira à
-  última: "Iniciação científica, Mestrado, Doutorado".
+  última: "Graduação, Mestrado, Doutorado".
 - A ordem e os rótulos ficam em `data/i18n.yml` (`categorias` e `categorias_item`).
 
 ### Vínculo atual e destino
