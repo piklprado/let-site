@@ -62,9 +62,36 @@ epidemiológicas. Salvador, Bianual.
 
 <!-- Acrescente aqui outras disciplinas: copie um bloco ::: {.curso} ... ::: -->
 
-## Disciplinas e cursos anteriores
+## Cursos anteriores
+
 
 ::: {.curso-lista}
+::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Ajustes de distribuciones de abundancia de especies
+
+Introdução ao pacote *sads* para ajuste e avaliação de modelos de
+distribuição de abundância de espécies. Instituto de Ecologia da UNAM,
+Cidade do México, Setembro de 2026.
+
+[Site](https://piklprado.github.io/sads_UNAM/)
+:::
+
+
+::: {.curso}
+[Pós-Graduação - UNMSM]{.sobretitulo}
+
+### Análisis y visualización de datos biológicos con R
+
+Introdução ao uso da linguagem R por pesquisadores nas ciências
+biológicas. Universidad Nacional Mayor de San Marcos, Doutorado em
+Ciências Biológicas, Lima, Peru, Janeiro de 2025.
+
+
+[Site](https://piklprado.github.io/sads_UNAM/)
+:::
+
 ::: {.curso}
 [Curso intensivo]{.sobretitulo}
 

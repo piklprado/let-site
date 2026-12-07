@@ -61,6 +61,33 @@ every two years.
 
 ::: {.curso-lista}
 ::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Fitting models of species abundance distributions
+
+Introduction to the *sads* package for fitting and evaluating species
+abundance distribution models. Ecology Institute at UNAM, Mexico
+City, September 2026.
+
+[Site](https://piklprado.github.io/sads_UNAM/)
+:::
+
+
+::: {.curso}
+[Graduate - UNMSM]{.sobretitulo}
+
+### Analysis and Visualization of Biological Data with R
+
+Introduction to the use of the R language by researchers in the Biological
+Sciences. Ph.D. Course in Biological Sciences, Universidad Nacional
+Mayor de San Marcos, Lima, Peru, January 2025.
+
+
+[Site](https://piklprado.github.io/sads_UNAM/)
+:::
+
+
+::: {.curso}
 [Intensive course]{.sobretitulo}
 
 ### Summer Schools in Biomathematics
