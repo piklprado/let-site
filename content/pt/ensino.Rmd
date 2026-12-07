@@ -16,14 +16,12 @@ disciplinas você encontra muito material para aprendizado.
 
 ### Ecologia de Comunidades
 
-Disciplina dos programas de pós-graduação em Ecologia e em Zoologia
-(BIE5778). Estuda os padrões de riqueza, abundância e composição de
-espécies e os mecanismos que os produzem. Por analogia com a teoria
-evolutiva moderna, agrupa esses mecanismos em quatro classes
-(especiação, dispersão, deriva e seleção) e discute as principais
-teorias sobre como suas combinações criam e mantêm as comunidades
-biológicas. Combina discussões de artigos mediadas pelos estudantes,
-exercícios em computador e aulas teóricas.
+Introdução às principais teorias sobre padrões de riqueza, abundância
+e composição de espécies e os mecanismos que os produzem. Agrupando
+esses mecanismos em quatro classes (especiação, dispersão, deriva e
+seleção), discute as como suas combinações criam e mantêm as
+comunidades biológicas. Combina discussões de artigos mediadas pelos
+estudantes, exercícios em computador e aulas teóricas.
 
 [Site da disciplina](https://ecologia.ib.usp.br/bie5778)
 :::
@@ -33,13 +31,11 @@ exercícios em computador e aulas teóricas.
 
 ### Introdução à modelagem estatística
 
-Disciplina de pós-graduação do Instituto de Biociências (BIE5781).
-Ensina a formular perguntas biológicas como modelos estatísticos, para
-dados de estudos experimentais e observacionais: escolha da classe de
-modelo, ajuste por máxima verossimilhança e por inferência Bayesiana,
-diagnóstico de pressupostos, avaliação do ajuste e da capacidade
-preditiva, e fundamentos de inferência causal. Requer noções de
-programação em R.
+Fundamentos e aplicações da modelagem estatística em pesquisas
+biológicas, incluindo modelos lineares, inferência por máxima
+verossimilhança e Bayesiana, diagnóstico e validação de modelos e
+inferência causal. Aulas téoricas, tutoriais e exercícios de análises
+de dados.
 
 [Site da disciplina](https://bie5781.github.io/)
 :::
@@ -49,16 +45,12 @@ programação em R.
 
 ### Ecologia de indivíduos e populações
 
-Disciplina de introdução à ecologia do ciclo básico do curso de
-Ciências Biológicas da USP (BIE0213). Apresenta os temas fundamentais
-da ecologia de indivíduos e populações em seu contexto evolutivo:
-história de vida, condições e recursos, nicho ecológico, interações
-(competição, mutualismo, predação e parasitismo) e dinâmica de
-populações, com modelos de crescimento exponencial e logístico, de
-competição, de predação e de metapopulações. Combina abordagens
-observacionais, experimentais e de modelagem matemática, estimula o
-pensamento crítico e discute a aplicação de conceitos ecológicos na
-sociedade.
+Disciplina de introdução à ecologia do do núcleo básico da graduação em Ciências
+Biológicas da USP. Apresenta os temas fundamentais da
+ecologia de indivíduos e populações em seu contexto evolutivo. Combina
+abordagens observacionais, experimentais e de modelagem matemática,
+estimula o pensamento crítico e discute a aplicação de conceitos
+ecológicos na sociedade.
 
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::
@@ -68,13 +60,11 @@ sociedade.
 
 ### Filosofia para Ciências Biológicas
 
-Disciplina interdepartamental do Instituto de Biociências
-(0410117, a partir de 2027). Discute os pressupostos e limites do
-conhecimento científico nas ciências biológicas, a relação entre
-teorias e observações, explicações mecanicistas e teleológicas, e o
-uso de raciocínios indutivo e dedutivo. Introduz também ética,
-bioética e a relação entre ciência, valores e sociedade na atuação de
-biólogos e professores.
+Disciplina interdepartamental, do núcleo básico da graduação em Ciências
+Biológicas da USP. Discute os
+pressupostos e limites do conhecimento científico nas ciências
+biológicas, e também ética, bioética e a relação entre ciência,
+valores e sociedade na atuação de biólogos e professores.
 
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
@@ -130,16 +120,11 @@ Ciências Biológicas, Lima, Peru, Janeiro de 2025.
 
 ### Ecologia de populações e comunidades vegetais
 
-Disciplina de graduação do Instituto de Biociências
-(BIE0320). Explica os fatores e processos que determinam onde as
-plantas ocorrem e quão abundantes são: dinâmica de populações (modelos
-de crescimento e matriciais, análises de sensibilidade e elasticidade,
-estocasticidade ambiental e demográfica), estrutura espacial de
-populações, dinâmica de comunidades (teoria neutra, biogeografia de
-ilhas, processos de nicho e metacomunidades) e estrutura de
-comunidades (diversidade alfa, beta e gama, métodos multivariados e
-relações filogenéticas). Inclui uma excursão de campo para coleta de
-dados e a leitura crítica de artigos científicos. Oferecida de 2013 a 2023.
+Disciplina do núcleo avançado da graduação em Ciências
+Biológicas da USP. Apresenta os fatores e processos que determinam onde as
+plantas ocorrem e quão abundantes são. Inclui uma excursão de campo
+para coleta de dados e a leitura crítica de artigos
+científicos. Oferecida de 2013 a 2023.
 
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
