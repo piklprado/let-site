@@ -149,4 +149,17 @@ interdisciplinary dialogue for research and action. São Paulo, July
 
 [Website](https://sites.usp.br/epischool/)
 :::
+
+::: {.curso}
+[Graduate · USP]{.sobretitulo}
+
+### Field Ecology
+
+Theoretical and practical field course of the Graduate Program in
+Ecology at USP, with lectures, group and individual projects in which
+students propose hypotheses and empirical tests, and reports written
+as scientific papers. Offered from 2007 to 2016.
+
+[Course website](https://ecologia.ib.usp.br/curso/)
+:::
 :::

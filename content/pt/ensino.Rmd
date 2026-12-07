@@ -154,4 +154,17 @@ de 2023.
 [Site](https://sites.usp.br/epischool/)
 
 :::
+
+::: {.curso}
+[Pós-graduação USP]{.sobretitulo}
+
+### Ecologia de Campo
+
+Curso de campo teórico-prático da Pós-Graduação em Ecologia da USP,
+com aulas teóricas, trabalhos práticos em grupo e individuais de
+proposição de hipóteses e de testes empíricos, e redação de relatórios
+em formato de artigo. Oferecido de 2007 a 2016.
+
+[Site da disciplina](https://ecologia.ib.usp.br/curso/)
+:::
 :::
