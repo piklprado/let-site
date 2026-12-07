@@ -40,6 +40,24 @@ inference, model checking and validation, and causal inference.
 
 Introductory ecology course in the core curriculum of the
 undergraduate program in Biological Sciences at USP.
+
+[Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
+:::
+
+::: {.curso}
+[Undergraduate · USP]{.sobretitulo}
+
+### Philosophy of Biological Sciences
+
+Interdepartmental course of the Institute of Biosciences (0410117,
+from 2027). It discusses the assumptions and limits of scientific
+knowledge in the biological sciences, how theories relate to
+observations, mechanistic and teleological explanations, and the use
+of inductive and deductive reasoning. It also introduces ethics,
+bioethics and the relations between science, values and society in
+the work of biologists and teachers.
+
+[Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
 
 ::: {.curso}

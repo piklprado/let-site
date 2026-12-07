@@ -44,6 +44,23 @@ inferência causal.
 Disciplina de introdução à ecologia, do ciclo básico do curso de graduação em
 ciências biológicas da USP.
 
+[Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
+:::
+
+::: {.curso}
+[Graduação USP]{.sobretitulo}
+
+### Filosofia para Ciências Biológicas
+
+Disciplina interdepartamental do Instituto de Biociências
+(0410117, a partir de 2027). Discute os pressupostos e limites do
+conhecimento científico nas ciências biológicas, a relação entre
+teorias e observações, explicações mecanicistas e teleológicas, e o
+uso de raciocínios indutivo e dedutivo. Introduz também ética,
+bioética e a relação entre ciência, valores e sociedade na atuação de
+biólogos e professores.
+
+[Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
 
 ::: {.curso}
