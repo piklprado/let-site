@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: lucas-freitas-mestrado
-    linha: teoria-comunidades
+    linha: interacoes
     fim: 2023           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

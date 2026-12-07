@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: rafael-menezes-doutorado
-    linha: teoria-comunidades
+    linha: interacoes
     fim: 2025           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

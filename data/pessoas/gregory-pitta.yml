@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: gregory-pitta-mestrado
-    linha: paisagens
+    linha: abundancia-diversidade
     fim: 2019           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

@@ -125,7 +125,8 @@ projetos:
       resumo: ""
       descricao:
   - id: paula-conde-mestrado
-    dentro_de: protocolo-modelos-abundancia
+    linha: abundancia-diversidade
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2012           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: alan-barros-doutorado
-    linha: inferencia-estatistica
+    linha: abundancia-diversidade
     fim: 2025           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

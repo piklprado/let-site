@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: gabriel-laporta-doutorado
-    linha: paisagens
+    linha: interacoes
     fim: 2012           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

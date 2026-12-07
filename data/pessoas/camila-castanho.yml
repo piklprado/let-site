@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: camila-castanho-doutorado
-    linha: teoria-comunidades
+    linha: interacoes
     fim: 2012           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:
@@ -138,7 +138,7 @@ projetos:
       titulo: "Plant facilitation and its implications for the dynamics and restoration of coastal dunes"
       resumo: "Studies plant facilitation in restinga coastal dunes and tests the stress-gradient hypothesis, with implications for their dynamics and restoration."
   - id: camila-castanho-pos-doutorado
-    linha: teoria-comunidades
+    linha: abundancia-diversidade
     inicio: 2013
     fim: 2013
     area: {pt: "Pós-doutorado", en: "Postdoc"}

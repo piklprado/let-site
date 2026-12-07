@@ -297,6 +297,14 @@ gera_pessoa <- function(p, lang) {
   principal <- ""
   bio <- campo(p, "bio")
   if (!is.null(bio)) principal <- secao(tr("sobre"), sprintf('<div class="prosa"%s>%s</div>', attr_lang(bio), md(bio)))
+  # coordenação: linhas de pesquisa (data/linhas.yml), com link para a página Pesquisa
+  if ("coordenacao" %in% unlist(p$categoria) && length(.site$linhas))
+    principal <- h(principal, secao(tr("linhas_pesquisa"), h('<ul class="perfil-linhas">', h(sapply(.site$linhas, function(l) {
+      t <- campo(l, "titulo"); r <- campo(l, "resumo")
+      h(sprintf('<li><a href="%s#linha-%s"%s>%s</a>', url("research"), l$id, attr_lang(t), tit_md(t)),
+        if (isTRUE(l$aceita_estudantes)) sprintf(' <span class="selo selo-aceita">%s</span>', tr("aceita_estudantes")) else "",
+        if (!is.null(r)) sprintf('<p%s>%s</p>', attr_lang(r), md(r, inline = TRUE)) else "", '</li>')
+    })), '</ul>')))
   texto_pesq <- campo(p, "pesquisa_atual")
   bloco_texto <- if (!is.null(texto_pesq)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto_pesq), md(texto_pesq)) else ""
   atuais <- Filter(function(pr) !pr$encerrado, meus_projetos)

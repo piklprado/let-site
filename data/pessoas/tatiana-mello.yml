@@ -125,7 +125,8 @@ projetos:
       resumo: ""
       descricao:
   - id: tatiana-mello-mestrado
-    dentro_de: sao-luiz-do-paraitinga
+    linha: abundancia-diversidade
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2010           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

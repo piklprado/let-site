@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: joyce-ferreira-mestrado
-    linha: teoria-comunidades
+    linha: abundancia-diversidade
     fim: 2025           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

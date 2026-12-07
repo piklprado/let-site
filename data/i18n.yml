@@ -55,6 +55,7 @@ em_andamento:     {pt: "Em andamento",              en: "Ongoing"}
 aceita_estudantes: {pt: "Aberta a novos orientandos", en: "Open to new students"}
 ver_projetos:     {pt: "Ver projetos",              en: "Show projects"}
 ocultar_projetos: {pt: "Ocultar projetos",          en: "Hide projects"}
+linhas_pesquisa:  {pt: "Linhas de pesquisa",        en: "Research lines"}
 outros_projetos:  {pt: "Outros projetos",           en: "Other projects"}
 
 # Rodapé

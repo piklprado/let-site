@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: danilo-mori-mestrado
-    linha: paisagens
+    linha: interacoes
     fim: 2025           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

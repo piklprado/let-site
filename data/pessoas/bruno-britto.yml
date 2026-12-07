@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: bruno-britto-doutorado
-    linha: teoria-comunidades
+    linha: epistemicos
     fim: 2017           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

@@ -30,8 +30,8 @@ critical eye on our own work.
 ::: {.hero-lado}
 ### At a glance
 
-- **2** research lines: dynamics of ecological interactions and patterns of diversity
-- **`r n_projetos()`** projects with partners at USP and beyond
+- **`r n_linhas()`** research lines
+- **`r n_projetos(ativos = FALSE, subprojetos = TRUE)`** supervised projects
 - **`r n_membros()`** current members
 - **`r n_ex()`** alumni in academia, government and industry
 :::

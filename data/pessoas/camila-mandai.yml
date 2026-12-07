@@ -125,7 +125,8 @@ projetos:
       resumo: ""
       descricao:
   - id: camila-mandai-mestrado
-    dentro_de: protocolo-modelos-abundancia
+    linha: abundancia-diversidade
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2010           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:
@@ -138,7 +139,7 @@ projetos:
       titulo: "Use of species abundance distributions to evaluate the effects of fragmentation on bird communities of the Atlantic Forest"
       resumo: "Uses Fisher's α, the log-series parameter, as a diversity measure to compare bird communities along a fragmentation gradient in the Atlantic Forest."
   - id: camila-mandai-doutorado
-    linha: teoria-comunidades
+    linha: interacoes
     fim: 2015           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

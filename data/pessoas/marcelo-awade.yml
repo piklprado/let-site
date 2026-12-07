@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: marcelo-awade-doutorado
-    linha: teoria-comunidades
+    linha: epistemicos
     fim: 2016           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

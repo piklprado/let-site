@@ -337,6 +337,7 @@ projetos <- function(encerrados = TRUE) {
 #  subprojetos aparecem dentro do projeto pai.
 # ---------------------------------------------------------------------
 linhas_do_projeto <- function(pr) unlist(pr$linha)
+n_linhas <- function() length(.site$linhas)
 
 # ordem: em andamento primeiro; depois encerrados, do mais recente ao mais antigo
 ordena_projetos <- function(prs) {

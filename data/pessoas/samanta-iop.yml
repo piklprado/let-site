@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: samanta-iop-pos-doutorado
-    linha: paisagens
+    linha: abundancia-diversidade
     inicio: 2017
     fim: 2021
     area: {pt: "Pós-doutorado", en: "Postdoc"}

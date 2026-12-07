@@ -36,8 +36,8 @@ crítica sobre o que fazemos.
 ::: {.hero-lado}
 ### Em resumo
 
-- **2** linhas de pesquisa: dinâmicas de interações ecológicas e padrões de diversidade
-- **`r n_projetos()`** projetos com parceiros na USP e fora dela
+- **`r n_linhas()`** linhas de pesquisa
+- **`r n_projetos(ativos = FALSE, subprojetos = TRUE)`** projetos orientados
 - **`r n_membros()`** pessoas na equipe atual
 - **`r n_ex()`** ex-integrantes na academia, no governo e no setor privado
 :::

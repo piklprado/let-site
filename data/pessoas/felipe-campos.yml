@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: felipe-campos-mestrado
-    linha: paisagens
+    linha: interacoes
     fim: 2022           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

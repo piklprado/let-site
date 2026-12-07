@@ -107,8 +107,9 @@ publicacoes:
 # estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
 # a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
 projetos:
-  - id:  ecosisteme-indiv              # nome curto, único, sem espaços (ex.: coexistencia-arvores)
-    dentro_de: ATecology        # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+  - id: ecosisteme-indiv
+    linha: [autonomia, epistemicos]
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     inicio: 2024           # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: true    # true = pode aparecer na página inicial

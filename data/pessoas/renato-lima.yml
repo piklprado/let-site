@@ -138,7 +138,8 @@ projetos:
       titulo: "Trees of São Paulo's forests"
       resumo: "Diversity, abundance and distribution of tree species in permanent plots."
   - id: renato-lima-doutorado
-    dentro_de: protocolo-modelos-abundancia
+    linha: abundancia-diversidade
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2013           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

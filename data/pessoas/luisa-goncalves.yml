@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: luisa-goncalves-mestrado
-    linha: teoria-comunidades
+    linha: interacoes
     fim: 2017           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:

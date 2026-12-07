@@ -125,7 +125,8 @@ projetos:
       resumo: ""
       descricao:
   - id: leonardo-wedekin-pos-doutorado
-    dentro_de: detetive-ecologico
+    linha: interacoes
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     inicio: 2013
     fim: 2015
     area: {pt: "Pós-doutorado", en: "Postdoc"}

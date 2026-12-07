@@ -59,7 +59,7 @@ No meio do texto, com `` `r ...` ``:
 |---|---|
 | `` `r url("people")` `` | endereço de uma página pela `key` (`home`, `research`, `teaching`, `people`, `resources`, `blog`) |
 | `` `r pessoa("paulo-inacio-prado")` `` | link com o nome da pessoa |
-| `` `r n_membros()` `` / `` `r n_ex()` `` / `` `r n_projetos()` `` | contagens automáticas |
+| `` `r n_membros()` `` / `` `r n_ex()` `` / `` `r n_projetos()` `` / `` `r n_linhas()` `` | contagens automáticas |
 | `` `r asset("img/foto.jpg")` `` | endereço de um arquivo em `assets/` |
 
 Exemplo de link interno: `[veja a equipe](`r url("people")`)`.

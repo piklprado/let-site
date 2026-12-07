@@ -125,7 +125,8 @@ projetos:
       resumo: ""
       descricao:
   - id: gabriela-paise-doutorado
-    dentro_de: sao-luiz-do-paraitinga
+    linha: abundancia-diversidade
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2010           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

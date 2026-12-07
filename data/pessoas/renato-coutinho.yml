@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: renato-coutinho-pos-doutorado
-    linha: teoria-comunidades
+    linha: interacoes
     inicio: 2015
     fim: 2017
     area: {pt: "Pós-doutorado", en: "Postdoc"}

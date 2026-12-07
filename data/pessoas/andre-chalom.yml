@@ -125,7 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: andre-chalom-mestrado
-    linha: inferencia-estatistica
+    linha: epistemicos
     fim: 2015           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
     links:
