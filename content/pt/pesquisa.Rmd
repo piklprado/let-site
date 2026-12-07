@@ -1,11 +1,9 @@
 ---
 title: "Pesquisa"
 key: research
-lead: "Ecologia de populações e comunidades."
+lead: "Nossas linhas de investigação"
 ---
 
-
-## Linhas de pesquisa
 
 ```{r}
 linhas()

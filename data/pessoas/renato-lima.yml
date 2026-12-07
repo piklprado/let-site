@@ -126,17 +126,6 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
-  - id: arvores-florestas-sp
-    linha: abundancia-diversidade
-    destaque: false
-    area: {pt: "Comunidades arbóreas", en: "Tree communities"}
-    parceiros: {pt: "LERF (ESALQ-USP) e LabTrop (USP)", en: "LERF (ESALQ-USP) and LabTrop (USP)"}
-    pt:
-      titulo: "Árvores das florestas paulistas"
-      resumo: "Diversidade, abundância e distribuição de espécies arbóreas em parcelas permanentes."
-    en:
-      titulo: "Trees of São Paulo's forests"
-      resumo: "Diversity, abundance and distribution of tree species in permanent plots."
   - id: renato-lima-doutorado
     linha: abundancia-diversidade
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)

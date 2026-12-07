@@ -1,11 +1,10 @@
 ---
 title: "Research"
 key: research
-lead: "Population and community ecology."
+lead: "Our lines of inquiry"
 ---
 
 
-## Research lines
 
 ```{r}
 linhas()
