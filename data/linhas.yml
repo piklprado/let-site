@@ -36,33 +36,33 @@
     descricao:
 
 - id: abundancia-diversidade
-  aceita_estudantes: true
+  aceita_estudantes: false
   imagem:
   imagem_credito:
   pt:
     titulo: "Padrões de abundância e diversidade biológica"
-    resumo: "Como abundância, raridade e diversidade de espécies variam no espaço e no tempo, e como respondem a perda de habitat, fragmentação e outras mudanças, com dados de campo e modelos estatísticos."
+    resumo: "Como abundância, raridade e diversidade de espécies variam no espaço e no tempo, e como respondem a perda de habitat, fragmentação e outras mudanças, com estudos empíricos próprios e análises de dados secundários."
     descricao:
   en:
     titulo: "Patterns of abundance and biological diversity"
-    resumo: "How species abundance, rarity and diversity vary across space and time, and how they respond to habitat loss, fragmentation and other changes, using field data and statistical models."
+    resumo: "How species abundance, rarity and diversity vary across space and time, and how they respond to habitat loss, fragmentation and other changes, original empirical studies and analyses of secondary data."
     descricao:
 
 - id: interacoes
-  aceita_estudantes: true
+  aceita_estudantes: false
   imagem:
   imagem_credito:
   pt:
     titulo: "Dinâmicas das interações entre organismos"
-    resumo: "Como interações entre indivíduos e espécies (competição, facilitação, predação, transmissão de patógenos) e o movimento e a dispersão moldam a dinâmica de populações e comunidades, com modelos matemáticos, baseados em indivíduos e estatísticos."
+    resumo: "Como interações entre indivíduos e espécies (competição, facilitação, predação, transmissão de patógenos) e o movimento e a dispersão moldam a dinâmica de populações e comunidades, com estudos empíricos, modelos matemáticos, computacionais e estatísticos."
     descricao:
   en:
     titulo: "Dynamics of interactions among organisms"
-    resumo: "How interactions among individuals and species (competition, facilitation, predation, pathogen transmission) and movement and dispersal shape the dynamics of populations and communities, using mathematical, individual-based and statistical models."
+    resumo: "How interactions among individuals and species (competition, facilitation, predation, pathogen transmission) and movement and dispersal shape the dynamics of populations and communities, using empirical work and mathematical, computational and statistical models."
     descricao:
 
 - id: epistemicos
-  aceita_estudantes: true
+  aceita_estudantes: false
   imagem:
   imagem_credito:
   pt:

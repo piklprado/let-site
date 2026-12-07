@@ -4,13 +4,6 @@ key: research
 lead: "Population and community ecology."
 ---
 
-We study ecological communities, that is, systems of interacting
-organisms of different species focusing on:
-
-- **Patterns of abundance and diversity across space and time** and their
-  causes, in empirical studies of various taxonomic groups.
-- **Models of the processes that generate** these patterns, using
-  statistical, mathematical and algorithmic approaches.
 
 ## Research lines
 
