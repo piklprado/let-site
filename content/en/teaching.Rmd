@@ -15,14 +15,12 @@ short courses. The course websites offer plenty of learning materials.
 
 ### Community Ecology
 
-Course in the graduate programs in Ecology and in Zoology (BIE5778).
-It studies patterns of species richness, abundance and composition and
-the mechanisms that produce them. By analogy with modern evolutionary
-theory, it groups these mechanisms into four classes (speciation,
-dispersal, drift and selection) and discusses the main theories on how
-their combinations create and maintain biological communities. It
-combines student-moderated paper discussions, computer exercises and
-lectures.
+An introduction to the main theories on patterns of species richness,
+abundance and composition and the mechanisms that produce them.
+Grouping these mechanisms into four classes (speciation, dispersal,
+drift and selection), it discusses how their combinations create and
+maintain biological communities. It combines student-moderated paper
+discussions, computer exercises and lectures.
 
 [Course website](https://ecologia.ib.usp.br/bie5778)
 :::
@@ -32,12 +30,10 @@ lectures.
 
 ### Introduction to Statistical Modelling
 
-Graduate course at the Institute of Biosciences (BIE5781). It teaches
-how to frame biological questions as statistical models, for data from
-experimental and observational studies: choosing the class of model,
-fitting by maximum likelihood and Bayesian inference, checking
-assumptions, assessing fit and predictive ability, and the foundations
-of causal inference. Basic R programming is required.
+Foundations and applications of statistical modelling in biological
+research, including linear models, maximum likelihood and Bayesian
+inference, model checking and validation, and causal inference.
+Lectures, tutorials and data analysis exercises.
 
 [Course website](https://bie5781.github.io/)
 :::
@@ -48,15 +44,11 @@ of causal inference. Basic R programming is required.
 ### Ecology of Individuals and Populations
 
 Introductory ecology course in the core curriculum of the
-undergraduate program in Biological Sciences at USP (BIE0213). It
-presents the fundamental topics of the ecology of individuals and
-populations in their evolutionary context: life history, conditions
-and resources, the ecological niche, interactions (competition,
-mutualism, predation and parasitism) and population dynamics, with
-models of exponential and logistic growth, competition, predation and
-metapopulations. It combines observational, experimental and
-mathematical modelling approaches, encourages critical thinking and
-discusses how ecological concepts apply to society.
+undergraduate program in Biological Sciences at USP. It presents the
+fundamental topics of the ecology of individuals and populations in
+their evolutionary context. It combines observational, experimental
+and mathematical modelling approaches, encourages critical thinking
+and discusses how ecological concepts apply to society.
 
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::
@@ -66,13 +58,11 @@ discusses how ecological concepts apply to society.
 
 ### Philosophy of Biological Sciences
 
-Interdepartmental course of the Institute of Biosciences (0410117,
-from 2027). It discusses the assumptions and limits of scientific
-knowledge in the biological sciences, how theories relate to
-observations, mechanistic and teleological explanations, and the use
-of inductive and deductive reasoning. It also introduces ethics,
-bioethics and the relations between science, values and society in
-the work of biologists and teachers.
+Interdepartmental course in the core curriculum of the undergraduate
+program in Biological Sciences at USP. It discusses the assumptions
+and limits of scientific knowledge in the biological sciences, as well
+as ethics, bioethics and the relations between science, values and
+society in the work of biologists and teachers.
 
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
@@ -126,16 +116,11 @@ Mayor de San Marcos, Lima, Peru, January 2025.
 
 ### Population and Community Ecology of Plants
 
-Undergraduate course at the Institute of Biosciences
-(BIE0320). It explains the factors and processes that determine where
-plants occur and how abundant they are: population dynamics (growth
-and matrix models, sensitivity and elasticity analyses, environmental
-and demographic stochasticity), the spatial structure of populations,
-community dynamics (neutral theory, island biogeography, niche
-processes and metacommunities) and community structure (alpha, beta
-and gamma diversity, multivariate methods and phylogenetic
-relationships). It includes a field trip for data collection and the
-critical reading of scientific papers. Offered from 2013 to 2023.
+Course in the advanced curriculum of the undergraduate program in
+Biological Sciences at USP. It presents the factors and processes that
+determine where plants occur and how abundant they are. It includes a
+field trip for data collection and the critical reading of scientific
+papers. Offered from 2013 to 2023.
 
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
