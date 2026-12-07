@@ -10,20 +10,3 @@ lead: "Ecologia de populações e comunidades."
 ```{r}
 linhas()
 ```
-
-## Publicações
-
-<!-- Para listar publicações aqui (em vez dos links), preencha
-     data/publicacoes.yml e troque estes blocos por:  ```{r} publicacoes() ``` -->
-
-::: {.curso-lista}
-::: {.curso .curso-largo}
-[Artigos e livros]{.sobretitulo}
-
-### Publicações científicas
-
-A lista completa das publicações do grupo está no Google Acadêmico.
-
-[Ver no Google Acadêmico](https://scholar.google.com/citations?user=Q8PN0rAAAAAJ&hl){.seta}
-:::
-:::

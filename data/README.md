@@ -32,20 +32,37 @@ com blocos ou campos `pt` e `en` para o que muda de idioma.
 ## Linhas de pesquisa
 
 `linhas.yml` lista as linhas de pesquisa, na ordem em que aparecem na
-página Pesquisa. Cada linha vira um quadro com título, texto e um botão
-**Ver projetos**, que abre a lista dos projetos ligados a ela. Linhas não
-têm datas; o campo `aceita_estudantes: true` mostra o selo
-"Aberta a novos orientandos" (en: "Open to new students").
+página Pesquisa. Cada linha vira um quadro com título, texto, imagem
+(opcional) e dois botões: **Publicações representativas**, que abre a lista
+do campo `publicacoes:`, e **Ver projetos**, que abre a lista dos projetos
+ligados à linha. Botões sem conteúdo não aparecem. Linhas não têm datas.
+
+O campo `aceita_estudantes: true` mostra o selo "Aceitando orientações"
+(en: "Accepting students"). Se `orientacao:` (em `pt` e `en`) tiver texto,
+o selo vira um botão que abre uma caixa com esse texto: use-a para explicar
+a linha e o tipo de projeto que você aceita orientar.
 
 ```yaml
-- id: teoria-comunidades
+- id: autonomia
   aceita_estudantes: true
+  imagem: "img/linhas/autonomia.jpg"      # foto 3:2 em assets/img/linhas/
+  imagem_credito: "Nome de quem fotografou"
+  publicacoes:
+    - "Autor, A. & Prado, P. I. (2024). Título. *Oikos*, 10, 1–12. [DOI](https://doi.org/...)"
   pt:
-    titulo: "Teoria e dinâmica de comunidades"
+    titulo: "Autonomia de sistemas ecológicos"
     resumo: "Uma ou duas frases."
+    imagem_legenda: "Legenda da foto"
+    orientacao: |
+      Que perguntas a linha aborda e que tipo de projeto aceito orientar.
+
+      Pode ter vários parágrafos.
   en:
-    titulo: "Community theory and dynamics"
+    titulo: "Autonomy of ecological systems"
     resumo: "One or two sentences."
+    imagem_legenda: "Photo caption"
+    orientacao: |
+      What questions the line addresses and which projects I take on.
 ```
 
 Um projeto entra numa linha pelo campo `linha:` na ficha de quem é

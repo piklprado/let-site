@@ -368,21 +368,45 @@ item_linha <- function(pr) {
     '</li>')
 }
 
-quadro_linha <- function(id, titulo, texto, prs, aceita = FALSE, imagem = NULL, credito = NULL, lang_attr = "") {
+# Selo "Aceitando orientações": com texto em `orientacao`, abre uma caixa explicativa
+selo_orientacao <- function(l) {
+  if (!isTRUE(l$aceita_estudantes)) return("")
+  txt <- campo(l, "orientacao")
+  if (is.null(txt)) return(sprintf('<span class="selo selo-aceita">%s</span>', tr("aceita_estudantes")))
+  h('<details class="linha-orientacao">',
+    sprintf('<summary class="selo selo-aceita">%s</summary>', tr("aceita_estudantes")),
+    sprintf('<div class="orientacao-caixa"%s>%s</div>', attr_lang(txt), md(txt)),
+    '</details>')
+}
+
+# botão (details) que mostra/oculta uma lista
+bloco_expansivel <- function(classe, rotulo_mostrar, rotulo_ocultar, n, corpo) {
+  h(sprintf('<details class="linha-expande %s">', classe),
+    sprintf('<summary><span class="mostrar">%s</span><span class="ocultar">%s</span> <span class="contagem">%d</span></summary>',
+            rotulo_mostrar, rotulo_ocultar, n),
+    corpo, '</details>')
+}
+
+quadro_linha <- function(l, prs) {
   prs <- ordena_projetos(prs)
   n <- n_projetos_arvore(prs)
-  h(sprintf('<article class="linha" id="linha-%s">', id),
-    if (img_existe(imagem)) figura(img_src(imagem), "linha-img", alt = "", credito = credito) else "",
+  titulo <- campo(l, "titulo") %||% l$titulo
+  texto <- campo(l, "descricao") %||% campo(l, "resumo")
+  pubs <- Filter(function(x) nzchar(trimws(x)), as.character(unlist(l$publicacoes)))
+  h(sprintf('<article class="linha" id="linha-%s">', l$id),
     '<div class="linha-cab">',
-    sprintf('<h3%s>%s</h3>', lang_attr, tit_md(titulo)),
-    if (isTRUE(aceita)) sprintf('<span class="selo selo-aceita">%s</span>', tr("aceita_estudantes")) else "",
+    sprintf('<h3%s>%s</h3>', attr_lang(titulo), tit_md(titulo)),
+    selo_orientacao(l),
     '</div>',
+    if (img_existe(l$imagem)) figura(img_src(l$imagem), "linha-img", alt = campo(l, "imagem_alt") %||% "",
+                                     legenda = campo(l, "imagem_legenda"), credito = l$imagem_credito) else "",
     if (!is.null(texto)) sprintf('<div class="linha-texto"%s>%s</div>', attr_lang(texto), md(texto)) else "",
-    if (n) h('<details class="linha-projetos">',
-             sprintf('<summary><span class="mostrar">%s</span><span class="ocultar">%s</span> <span class="contagem">%d</span></summary>',
-                     tr("ver_projetos"), tr("ocultar_projetos"), n),
-             '<ul class="lp-lista">', h(sapply(prs, item_linha)), '</ul>',
-             '</details>') else "",
+    '<div class="linha-acoes">',
+    if (length(pubs)) bloco_expansivel("linha-pubs", tr("ver_publicacoes"), tr("ocultar_publicacoes"), length(pubs),
+                                       h('<ul class="pubs linha-pubs-lista">', h(sprintf('<li>%s</li>', sapply(pubs, md, inline = TRUE))), '</ul>')) else "",
+    if (n) bloco_expansivel("linha-projetos", tr("ver_projetos"), tr("ocultar_projetos"), n,
+                            h('<ul class="lp-lista">', h(sapply(prs, item_linha)), '</ul>')) else "",
+    '</div>',
     '</article>')
 }
 
@@ -392,16 +416,13 @@ linhas <- function(outros = TRUE) {
   out <- ""
   for (l in .site$linhas) {
     prs <- Filter(function(pr) l$id %in% linhas_do_projeto(pr), principais)
-    titulo <- campo(l, "titulo")
-    out <- h(out, quadro_linha(l$id, titulo, campo(l, "descricao") %||% campo(l, "resumo"), prs,
-                               aceita = l$aceita_estudantes, imagem = l$imagem, credito = l$imagem_credito,
-                               lang_attr = attr_lang(titulo)))
+    out <- h(out, quadro_linha(l, prs))
   }
   sem <- Filter(function(pr) !any(linhas_do_projeto(pr) %in% ids_linhas), principais)
   for (pr in sem) if (!is.null(pr$linha))
     message("  aviso: projeto '", pr$id, "' aponta para linha: '", paste(pr$linha, collapse = ", "), "', que não existe em data/linhas.yml.")
   if (outros && length(sem))
-    out <- h(out, quadro_linha("outros", tr("outros_projetos"), NULL, sem))
+    out <- h(out, quadro_linha(list(id = "outros", titulo = tr("outros_projetos")), sem))
   html_bloco('<div class="linhas">', out, '</div>')
 }
 

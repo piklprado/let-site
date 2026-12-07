@@ -10,19 +10,3 @@ lead: "Population and community ecology."
 ```{r}
 linhas()
 ```
-
-## Publications
-
-<!-- To list publications here instead, fill data/publicacoes.yml and use publicacoes() -->
-
-::: {.curso-lista}
-::: {.curso .curso-largo}
-[Papers and books]{.sobretitulo}
-
-### Scientific publications
-
-The group's full publication list is on Google Scholar.
-
-[See on Google Scholar](https://scholar.google.com/citations?user=Q8PN0rAAAAAJ&hl){.seta}
-:::
-:::

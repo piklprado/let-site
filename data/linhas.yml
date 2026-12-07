@@ -13,63 +13,93 @@
 #
 #  Campos:
 #    id:                 nome curto, único, sem espaços
-#    aceita_estudantes:  true = mostra o selo "Aberta a novos orientandos"
-#    imagem:             opcional, foto 3:2 em assets/img/projetos/
+#    aceita_estudantes:  true = mostra o selo "Aceitando orientações"; se
+#                        houver texto em `orientacao`, o selo abre uma caixa com ele
+#    imagem:             opcional, foto 3:2 em assets/img/linhas/
 #    imagem_credito:     quem fez a foto
+#    publicacoes:        publicações representativas, iguais nos dois idiomas;
+#                        uma por item, em markdown (*itálico*, [DOI](https://doi.org/...))
 #    pt / en:
 #      titulo:           nome da linha
 #      resumo:           uma ou duas frases (aparece no quadro)
 #      descricao:        texto mais longo (opcional; substitui o resumo no quadro)
+#      imagem_legenda:   legenda da imagem (opcional)
+#      orientacao:       texto sobre a linha e o tipo de projeto que você aceita
+#                        orientar (use | e linhas recuadas para vários parágrafos)
 # =====================================================================
 
 - id: autonomia
   aceita_estudantes: true
-  imagem:
-  imagem_credito:
+  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # quem fez a foto
+  publicacoes:       # representativas; uma por item, em markdown
+    - ""
   pt:
     titulo: "Autonomia de sistemas ecológicos"
     resumo: "Em que condições redes de interações ecológicas e ecossistemas produzem e mantêm a própria organização, à luz da teoria da autonomia biológica."
     descricao:
+    imagem_legenda:    # legenda da imagem (opcional)
+    orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
   en:
     titulo: "Autonomy of ecological systems"
     resumo: "Under which conditions ecological interaction networks and ecosystems produce and maintain their own organisation, in the light of the theory of biological autonomy."
     descricao:
+    imagem_legenda:
+    orientacao:
 
 - id: abundancia-diversidade
   aceita_estudantes: false
-  imagem:
-  imagem_credito:
+  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # quem fez a foto
+  publicacoes:       # representativas; uma por item, em markdown
+    - ""
   pt:
     titulo: "Padrões de abundância e diversidade biológica"
     resumo: "Como abundância, raridade e diversidade de espécies variam no espaço e no tempo, e como respondem a perda de habitat, fragmentação e outras mudanças, com estudos empíricos próprios e análises de dados secundários."
     descricao:
+    imagem_legenda:    # legenda da imagem (opcional)
+    orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
   en:
     titulo: "Patterns of abundance and biological diversity"
-    resumo: "How species abundance, rarity and diversity vary across space and time, and how they respond to habitat loss, fragmentation and other changes, original empirical studies and analyses of secondary data."
+    resumo: "How species abundance, rarity and diversity vary across space and time, and how they respond to habitat loss, fragmentation and other changes, using original empirical studies and analyses of secondary data."
     descricao:
+    imagem_legenda:
+    orientacao:
 
 - id: interacoes
   aceita_estudantes: false
-  imagem:
-  imagem_credito:
+  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # quem fez a foto
+  publicacoes:       # representativas; uma por item, em markdown
+    - ""
   pt:
     titulo: "Dinâmicas das interações entre organismos"
     resumo: "Como interações entre indivíduos e espécies (competição, facilitação, predação, transmissão de patógenos) e o movimento e a dispersão moldam a dinâmica de populações e comunidades, com estudos empíricos, modelos matemáticos, computacionais e estatísticos."
     descricao:
+    imagem_legenda:    # legenda da imagem (opcional)
+    orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
   en:
     titulo: "Dynamics of interactions among organisms"
     resumo: "How interactions among individuals and species (competition, facilitation, predation, pathogen transmission) and movement and dispersal shape the dynamics of populations and communities, using empirical work and mathematical, computational and statistical models."
     descricao:
+    imagem_legenda:
+    orientacao:
 
 - id: epistemicos
   aceita_estudantes: false
-  imagem:
-  imagem_credito:
+  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # quem fez a foto
+  publicacoes:       # representativas; uma por item, em markdown
+    - ""
   pt:
     titulo: "Aspectos epistêmicos da ecologia"
     resumo: "O papel de teorias, modelos e inferência na produção de conhecimento em ecologia, e as controvérsias que daí surgem."
     descricao:
+    imagem_legenda:    # legenda da imagem (opcional)
+    orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
   en:
     titulo: "Epistemic aspects of ecology"
     resumo: "The role of theories, models and inference in producing knowledge in ecology, and the controversies that arise from it."
     descricao:
+    imagem_legenda:
+    orientacao:

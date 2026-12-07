@@ -87,7 +87,7 @@ vive em `assets/` e `layouts/`; o **motor** vive em `R/`.
 | Texto de apresentação da página inicial               | `content/pt/index.Rmd` e `content/en/index.Rmd`  | [content/](content/README.md#página-inicial) |
 | Quadro "Em resumo" e "Estudantes e colaboração"       | os mesmos `index.Rmd`                            | [content/](content/README.md#página-inicial) |
 | Meus projetos de pesquisa (e o resumo no meu cartão)  | `data/pessoas/meu-nome.yml` → `projetos:`        | [data/pessoas/](data/pessoas/README.md#projetos-de-pesquisa) |
-| Linhas de pesquisa e selo "Aberta a novos orientandos" | `data/linhas.yml`                                | [data/](data/README.md#linhas-de-pesquisa) |
+| Linhas de pesquisa: texto, imagem, publicações e caixa "Aceitando orientações" | `data/linhas.yml`                                | [data/](data/README.md#linhas-de-pesquisa) |
 | Linha de pesquisa de um projeto                       | ficha do responsável → `linha:`                  | [data/](data/README.md#linhas-de-pesquisa) |
 | Projeto de aluno como subprojeto de outro             | ficha do aluno → `dentro_de:`                    | [data/pessoas/](data/pessoas/README.md#subprojetos) |
 | Destaques da página inicial                           | `destaque: true` no projeto                      | [data/pessoas/](data/pessoas/README.md#projetos-de-pesquisa) |

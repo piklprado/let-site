@@ -103,11 +103,11 @@ Blocos podem ser aninhados; cada `:::` fecha o último aberto.
 
 ## Pesquisa
 
-`pt/pesquisa.Rmd` / `en/research.Rmd`: texto sobre as linhas de pesquisa,
-seguido de `linhas()` e do link para as publicações. As linhas ficam em
+`pt/pesquisa.Rmd` / `en/research.Rmd`: texto introdutório (opcional)
+seguido de `linhas()`. As linhas, com imagem, publicações representativas
+e texto de orientação, ficam em
 [`data/linhas.yml`](../data/README.md#linhas-de-pesquisa); os projetos, nas
-fichas pessoais ([`data/pessoas/`](../data/pessoas/README.md#projetos-de-pesquisa))
-e as publicações em [`data/publicacoes.yml`](../data/README.md#publicações).
+fichas pessoais ([`data/pessoas/`](../data/pessoas/README.md#projetos-de-pesquisa)).
 
 ## Ensino
 
