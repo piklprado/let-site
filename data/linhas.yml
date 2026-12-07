@@ -53,7 +53,7 @@
   imagem_credito:    # quem fez a foto
   publicacoes:       # representativas; uma por item, em markdown
     - "Cooper, D. L. M., Lewis, S. L., Sullivan, M. J. P., Prado, P. I. et al. (2024). Consistent patterns of common species across tropical tree communities. *Nature*, 625, 728–734. [doi:10.1038/s41586-023-06820-z](https://doi.org/10.1038/s41586-023-06820-z)"
-    - "de Lima, R. A. F., Dauby, G., de Gasper, A. L., Fernandez, E. P., Vibrans, A. C., Oliveira, A. A., Prado, P. I., Souza, V. C., Siqueira, M. F. & ter Steege, H. (2024). Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees. *Science*, 383, 219–225. [doi:10.1126/science.abq5099](https://doi.org/10.1126/science.abq5099)"
+    - "Lima, R. A. F., Dauby, G., de Gasper, A. L., Fernandez, E. P., Vibrans, A. C., Oliveira, A. A., Prado, P. I., Souza, V. C., Siqueira, M. F. & ter Steege, H. (2024). Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees. *Science*, 383, 219–225. [doi:10.1126/science.abq5099](https://doi.org/10.1126/science.abq5099)"
     - "Leite, M. S., McMahon, S. M., Prado, P. I. et al. (2024). Major axes of variation in tree demography across global forests. *Ecography*, 2024, e07187. [doi:10.1111/ecog.07187](https://doi.org/10.1111/ecog.07187)"
     - "ter Steege, H., Prado, P. I., Lima, R. A. F. et al. (2020). Biased-corrected richness estimates for the Amazonian tree flora. *Scientific Reports*, 10, 10130. [doi:10.1038/s41598-020-66686-3](https://doi.org/10.1038/s41598-020-66686-3)"
     - "Lima, R. A. F., Condé, P. A., Banks-Leite, C., Campos, R. C., Hernández, M. I. M., Rodrigues, R. R. & Prado, P. I. (2020). Disentangling the effects of sampling scale and size on the shape of species abundance distributions. *PLoS ONE*, 15, e0238854. [doi:10.1371/journal.pone.0238854](https://doi.org/10.1371/journal.pone.0238854)"
@@ -105,8 +105,8 @@
 
 - id: epistemicos
   aceita_estudantes: false
-  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
-  imagem_credito:    # quem fez a foto
+  imagem: Brito_et_al_fig2.png           # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito: [Travassos-Britto *et el.* 2021](https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/oik.07314)   # quem fez a foto
   publicacoes:       # representativas; uma por item, em markdown
     - "Castilho, L. B. & Prado, P. I. (2021). Towards a pragmatic use of statistics in ecology. *PeerJ*, 9, e12090. [doi:10.7717/peerj.12090](https://doi.org/10.7717/peerj.12090)"
     - "Pardini, R., Bertuol-Garcia, D., Araújo, B. D., Mesquita, J. P., Murer, B. M., Pônzio, M. C., Ribeiro, F. S., Rossi, M. L. & Prado, P. I. (2021). COVID-19 pandemic as a learning path for grounding conservation policies in science. *Perspectives in Ecology and Conservation*, 19, 109–114. [doi:10.1016/j.pecon.2021.02.009](https://doi.org/10.1016/j.pecon.2021.02.009)"
