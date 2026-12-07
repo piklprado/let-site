@@ -394,12 +394,12 @@ quadro_linha <- function(l, prs) {
   texto <- campo(l, "descricao") %||% campo(l, "resumo")
   pubs <- Filter(function(x) nzchar(trimws(x)), as.character(unlist(l$publicacoes)))
   h(sprintf('<article class="linha" id="linha-%s">', l$id),
+    if (img_existe(l$imagem)) figura(img_src(l$imagem), "linha-img", alt = campo(l, "imagem_alt") %||% "",
+                                     legenda = campo(l, "imagem_legenda"), credito = l$imagem_credito) else "",
     '<div class="linha-cab">',
     sprintf('<h3%s>%s</h3>', attr_lang(titulo), tit_md(titulo)),
     selo_orientacao(l),
     '</div>',
-    if (img_existe(l$imagem)) figura(img_src(l$imagem), "linha-img", alt = campo(l, "imagem_alt") %||% "",
-                                     legenda = campo(l, "imagem_legenda"), credito = l$imagem_credito) else "",
     if (!is.null(texto)) sprintf('<div class="linha-texto"%s>%s</div>', attr_lang(texto), md(texto)) else "",
     '<div class="linha-acoes">',
     if (length(pubs)) bloco_expansivel("linha-pubs", tr("ver_publicacoes"), tr("ocultar_publicacoes"), length(pubs),

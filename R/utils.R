@@ -133,7 +133,7 @@ img_src <- function(x) if (eh_url(x)) x else asset(x)
 # <figure> com legenda/crédito opcionais
 figura <- function(src, classe, alt = "", legenda = NULL, credito = NULL, link = NULL) {
   cap <- c(if (!is.null(legenda)) md(legenda, inline = TRUE),
-           if (!is.null(credito)) sprintf('<span class="credito">%s</span>', esc(credito)))
+           if (!is.null(credito)) sprintf('<span class="credito">%s</span>', md(credito, inline = TRUE)))
   img <- sprintf('<img src="%s" alt="%s" loading="lazy">', src, esc(alt))
   if (!is.null(link)) img <- sprintf('<a href="%s">%s</a>', link, img)
   h(sprintf('<figure class="%s">', classe), img,

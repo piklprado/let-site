@@ -427,8 +427,8 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .selo-aceita { background: var(--tom-claro); border: 1px solid var(--tom-borda); }
 .linha-texto { max-width: var(--prosa); }
 .linha-texto p:last-child { margin-bottom: 0; }
-.linha-img { float: right; width: 14rem; margin: 0 0 1rem 1.75rem; }
-.linha-img img { margin: 0; display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
+.linha-img { float: left; width: min(32%, 15rem); margin: .25rem 1.5rem 1rem 0; }
+.linha-img img { margin: 0; display: block; width: 100%; height: auto; border-radius: var(--raio); background: #fff; }
 .linha-expande > summary {
   display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; list-style: none;
   font: 600 .9rem/1.2 var(--sans); color: var(--tinta); background: var(--papel);
@@ -469,3 +469,7 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
   border-radius: 0 var(--raio) var(--raio) 0; max-width: var(--prosa); font-size: .96rem;
 }
 .orientacao-caixa p:last-child { margin-bottom: 0; }
+.linha-img .credito::before { content: "Fonte: "; }
+:lang(en) .linha-img .credito::before { content: "Source: "; }
+.credito a { color: inherit; }
+@media (max-width: 40rem) { .linha-img { float: none; width: 100%; margin: 0 0 1rem; } }

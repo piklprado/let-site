@@ -15,8 +15,9 @@
 #    id:                 nome curto, único, sem espaços
 #    aceita_estudantes:  true = mostra o selo "Aceitando orientações"; se
 #                        houver texto em `orientacao`, o selo abre uma caixa com ele
-#    imagem:             opcional, foto 3:2 em assets/img/linhas/
-#    imagem_credito:     quem fez a foto
+#    imagem:             opcional, imagem (qualquer proporção) em assets/img/linhas/
+#    imagem_credito:     fonte ou autoria; aceita markdown (link para o artigo),
+#                        mas então vai ENTRE ASPAS: "[Autor et al. 2021](https://...)"
 #    publicacoes:        publicações representativas, iguais nos dois idiomas;
 #                        uma por item, em markdown (*itálico*, [DOI](https://doi.org/...))
 #    pt / en:
@@ -30,8 +31,8 @@
 
 - id: autonomia
   aceita_estudantes: true
-  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
-  imagem_credito:    # quem fez a foto
+  imagem:            # imagem em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # fonte/autoria; aceita markdown, entre aspas: "[Autor 2021](https://...)"
   publicacoes:       # representativas; uma por item, em markdown
     - ""
   pt:
@@ -49,8 +50,8 @@
 
 - id: abundancia-diversidade
   aceita_estudantes: false
-  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
-  imagem_credito:    # quem fez a foto
+  imagem:            # imagem em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # fonte/autoria; aceita markdown, entre aspas: "[Autor 2021](https://...)"
   publicacoes:       # representativas; uma por item, em markdown
     - "Cooper, D. L. M., Lewis, S. L., Sullivan, M. J. P., Prado, P. I. et al. (2024). Consistent patterns of common species across tropical tree communities. *Nature*, 625, 728–734. [doi:10.1038/s41586-023-06820-z](https://doi.org/10.1038/s41586-023-06820-z)"
     - "Lima, R. A. F., Dauby, G., de Gasper, A. L., Fernandez, E. P., Vibrans, A. C., Oliveira, A. A., Prado, P. I., Souza, V. C., Siqueira, M. F. & ter Steege, H. (2024). Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees. *Science*, 383, 219–225. [doi:10.1126/science.abq5099](https://doi.org/10.1126/science.abq5099)"
@@ -79,8 +80,8 @@
 
 - id: interacoes
   aceita_estudantes: false
-  imagem:            # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
-  imagem_credito:    # quem fez a foto
+  imagem:            # imagem em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
+  imagem_credito:    # fonte/autoria; aceita markdown, entre aspas: "[Autor 2021](https://...)"
   publicacoes:       # representativas; uma por item, em markdown
     - "Menezes, R., Calabrese, J. M., Fagan, W. F., Prado, P. I. & Martinez-Garcia, R. (2025). The range-resident logistic model: a new framework to formalise the population-dynamics consequences of range residency. *Ecology Letters*, 28, e70269. [doi:10.1111/ele.70269](https://doi.org/10.1111/ele.70269)"
     - "Coutinho, R. M., Marquitti, F. M. D., Ferreira, L. S. et al. (2021). Model-based estimation of transmissibility and reinfection of SARS-CoV-2 P.1 variant. *Communications Medicine*, 1, 48. [doi:10.1038/s43856-021-00048-6](https://doi.org/10.1038/s43856-021-00048-6)"
@@ -105,8 +106,8 @@
 
 - id: epistemicos
   aceita_estudantes: false
-  imagem: Brito_et_al_fig2.png           # foto 3:2 em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
-  imagem_credito: [Travassos-Britto *et el.* 2021](https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/oik.07314)   # quem fez a foto
+  imagem: "img/linhas/Brito_et_al_fig2.png"
+  imagem_credito: "[Travassos-Britto *et al.* 2021](https://nsojournals.onlinelibrary.wiley.com/doi/abs/10.1111/oik.07314)"
   publicacoes:       # representativas; uma por item, em markdown
     - "Castilho, L. B. & Prado, P. I. (2021). Towards a pragmatic use of statistics in ecology. *PeerJ*, 9, e12090. [doi:10.7717/peerj.12090](https://doi.org/10.7717/peerj.12090)"
     - "Pardini, R., Bertuol-Garcia, D., Araújo, B. D., Mesquita, J. P., Murer, B. M., Pônzio, M. C., Ribeiro, F. S., Rossi, M. L. & Prado, P. I. (2021). COVID-19 pandemic as a learning path for grounding conservation policies in science. *Perspectives in Ecology and Conservation*, 19, 109–114. [doi:10.1016/j.pecon.2021.02.009](https://doi.org/10.1016/j.pecon.2021.02.009)"
