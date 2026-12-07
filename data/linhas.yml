@@ -53,18 +53,13 @@
   imagem: "img/linhas/Steege_et_al_fig3.png"           # imagem em assets/img/linhas/, ex.: "img/linhas/autonomia.jpg"
   imagem_credito: "[ter Steege *et al.* 2020](https://doi.org/10.1038/s41598-020-66686-3)"   # fonte/autoria; aceita markdown, entre aspas: "[Autor 2021](https://...)"
   publicacoes:       # representativas; uma por item, em markdown
-    - "Cooper, D. L. M., Lewis, S. L., Sullivan, M. J. P., Prado, P. I. et al. (2024). Consistent patterns of common species across tropical tree communities. *Nature*, 625, 728–734. [doi:10.1038/s41586-023-06820-z](https://doi.org/10.1038/s41586-023-06820-z)"
     - "Lima, R. A. F., Dauby, G., de Gasper, A. L., Fernandez, E. P., Vibrans, A. C., Oliveira, A. A., Prado, P. I., Souza, V. C., Siqueira, M. F. & ter Steege, H. (2024). Comprehensive conservation assessments reveal high extinction risks across Atlantic Forest trees. *Science*, 383, 219–225. [doi:10.1126/science.abq5099](https://doi.org/10.1126/science.abq5099)"
     - "Leite, M. S., McMahon, S. M., Prado, P. I. et al. (2024). Major axes of variation in tree demography across global forests. *Ecography*, 2024, e07187. [doi:10.1111/ecog.07187](https://doi.org/10.1111/ecog.07187)"
     - "ter Steege, H., Prado, P. I., Lima, R. A. F. et al. (2020). Biased-corrected richness estimates for the Amazonian tree flora. *Scientific Reports*, 10, 10130. [doi:10.1038/s41598-020-66686-3](https://doi.org/10.1038/s41598-020-66686-3)"
-    - "Lima, R. A. F., Condé, P. A., Banks-Leite, C., Campos, R. C., Hernández, M. I. M., Rodrigues, R. R. & Prado, P. I. (2020). Disentangling the effects of sampling scale and size on the shape of species abundance distributions. *PLoS ONE*, 15, e0238854. [doi:10.1371/journal.pone.0238854](https://doi.org/10.1371/journal.pone.0238854)"
     - "Rodrigues, R. C. & Prado, P. I. (2018). Sampling methods affect observed response of bird species richness to vegetation structure in Brazilian savannas. *The Condor*, 120, 402–413. [doi:10.1650/CONDOR-17-190.1](https://doi.org/10.1650/CONDOR-17-190.1)"
+    - "Jorge, L. R., Prado, P .I., Almeida‐Neto, M. and Lewinsohn, T. M. (2014). An integrated framework to improve the concept of resource specialisation. *Ecology Letters*, 17, 1341-1350. [doi:10.1111/ele.12347](https://doi.org/10.1111/ele.12347)"
     - "Pardini, R., Bueno, A. A., Gardner, T. A., Prado, P. I. & Metzger, J. P. (2010). Beyond the fragmentation threshold hypothesis: regime shifts in biodiversity across fragmented landscapes. *PLoS ONE*, 5, e13666. [doi:10.1371/journal.pone.0013666](https://doi.org/10.1371/journal.pone.0013666)"
-    - "Ribeiro, D. B., Prado, P. I., Brown Jr., K. S. & Freitas, A. V. L. (2008). Additive partitioning of butterfly diversity in a fragmented landscape: importance of scale and implications for conservation. *Diversity and Distributions*, 14, 961–968. [doi:10.1111/j.1472-4642.2008.00505.x](https://doi.org/10.1111/j.1472-4642.2008.00505.x)"
-    - "Becker, C. G., Fonseca, C. R., Haddad, C. F. B., Batista, R. F. & Prado, P. I. (2007). Habitat split and the global decline of amphibians. *Science*, 318, 1775–1777. [doi:10.1126/science.1149374](https://doi.org/10.1126/science.1149374)"
-    - "Lewinsohn, T. M. & Prado, P. I. (2005). How many species are there in Brazil? *Conservation Biology*, 19, 619–624. [doi:10.1111/j.1523-1739.2005.00680.x](https://doi.org/10.1111/j.1523-1739.2005.00680.x)"
-    - "Prado, P. I. & Lewinsohn, T. M. (2004). Compartments in insect–plant associations and their consequences for community structure. *Journal of Animal Ecology*, 73, 1168–1178. [doi:10.1111/j.0021-8790.2004.00891.x](https://doi.org/10.1111/j.0021-8790.2004.00891.x)"
-    - "Lewinsohn, T. M. & Prado, P. I. (2002). Biodiversidade brasileira: síntese do estado do conhecimento atual. São Paulo: Contexto."
+
   pt:
     titulo: "Padrões de abundância e diversidade biológica"
     resumo: "Como abundância, raridade e diversidade de espécies variam no espaço e no tempo, e como respondem a perda de habitat, fragmentação e outras mudanças, com estudos empíricos próprios e análises de dados secundários."
