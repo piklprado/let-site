@@ -473,3 +473,15 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 :lang(en) .linha-img .credito::before { content: "Source: "; }
 .credito a { color: inherit; }
 @media (max-width: 40rem) { .linha-img { float: none; width: 100%; margin: 0 0 1rem; } }
+
+/* Imagem no topo dos cartões de disciplina (img_curso) */
+.curso { display: flex; flex-direction: column; overflow: hidden; }
+.curso-img { position: relative; flex: none; margin: -1.3rem -1.4rem 1rem; aspect-ratio: 16 / 10; overflow: hidden; background: #fff; border-bottom: 1px solid var(--linha); }
+.curso-img img { position: absolute; inset: 0; margin: 0; display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.curso-img-inteira img { object-fit: contain; padding: .5rem; box-sizing: border-box; }
+.curso-img .credito {
+  position: absolute; right: 0; bottom: 0; margin: 0; padding: .15rem .5rem;
+  font-size: .72rem; background: rgba(255,255,255,.85); color: var(--suave);
+}
+.curso-img .credito::before { content: none; }
+.curso > p:last-child { margin-top: auto; padding-top: .5rem; }

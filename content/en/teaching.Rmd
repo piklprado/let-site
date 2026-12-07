@@ -11,6 +11,9 @@ short courses. The course websites offer plenty of learning materials.
 
 ::: {.curso-lista}
 ::: {.curso}
+```{r}
+img_curso("img/ensino/comunidades.png", alt = "Drawing of an ecologist and fantastic figures", inteira = TRUE)
+```
 [Graduate · USP]{.sobretitulo}
 
 ### Community Ecology
@@ -26,6 +29,9 @@ discussions, computer exercises and lectures.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/modelagem.png", alt = "Regression line with normal distributions of residuals", inteira = TRUE)
+```
 [Graduate · USP]{.sobretitulo}
 
 ### Introduction to Statistical Modelling
@@ -39,6 +45,9 @@ Lectures, tutorials and data analysis exercises.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/eco_1.png", alt = "Births, deaths, immigration and emigration in a bird population")
+```
 [Undergraduate · USP]{.sobretitulo}
 
 ### Ecology of Individuals and Populations
@@ -54,6 +63,9 @@ and discusses how ecological concepts apply to society.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/plato_arist_IB.jpg", alt = "Plato and Aristotle in front of the USP Institute of Biosciences")
+```
 [Undergraduate · USP]{.sobretitulo}
 
 ### Philosophy of Biological Sciences
@@ -68,6 +80,9 @@ society in the work of biologists and teachers.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/biomatematicaBA.png", alt = "Volterra and Lotka beside the predator-prey equations", inteira = TRUE)
+```
 [Intensive course]{.sobretitulo}
 
 ### Bahia School of Biomathematics

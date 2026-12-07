@@ -51,6 +51,7 @@ Em chunks ```` ```{r} ````:
 | `recursos()` | recursos agrupados | `data/recursos.yml` |
 | `ultimas_postagens(3)` | últimos posts do blog | `blog/` |
 | `faixa_foto()` | foto larga, se houver `foto:` no cabeçalho da página | `assets/img/` |
+| `img_curso("img/ensino/x.png", inteira = TRUE)` | imagem no topo de um cartão de disciplina (moldura 16:10; `inteira = TRUE` não recorta) | `assets/img/ensino/` |
 | `galeria(titulo = "...", n = 6)` | grade de fotos com legendas (some se a lista estiver vazia) | `data/galeria.yml` |
 
 No meio do texto, com `` `r ...` ``:

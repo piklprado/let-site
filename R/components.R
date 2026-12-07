@@ -534,6 +534,27 @@ faixa_foto <- function(arquivo = rmarkdown::metadata$foto,
 }
 
 # ---------------------------------------------------------------------
+#  Imagem no topo de um cartão de disciplina (páginas de Ensino)
+#  Dentro do bloco ::: {.curso}, antes do sobretítulo:
+#    ```{r}
+#    img_curso("img/ensino/arquivo.png")
+#    ```
+#  Todas as imagens ocupam a mesma moldura (16:10), para os cartões ficarem
+#  uniformes. Por padrão a imagem é recortada para preencher a moldura;
+#  inteira = TRUE mostra a imagem toda, sobre fundo branco (bom para
+#  figuras e desenhos). posicao ajusta o recorte (ex.: "top", "left").
+#  Sem arquivo, não aparece nada.
+# ---------------------------------------------------------------------
+img_curso <- function(arquivo, alt = "", credito = NULL, inteira = FALSE, posicao = NULL) {
+  if (!img_existe(arquivo)) return(html_bloco(""))
+  estilo <- if (!is.null(posicao)) sprintf(' style="object-position: %s"', esc(posicao)) else ""
+  html_bloco(sprintf('<figure class="curso-img%s"><img src="%s" alt="%s" loading="lazy"%s>%s</figure>',
+                     if (isTRUE(inteira)) " curso-img-inteira" else "",
+                     img_src(arquivo), esc(alt), estilo,
+                     if (!is.null(credito)) sprintf('<figcaption class="credito">%s</figcaption>', md(credito, inline = TRUE)) else ""))
+}
+
+# ---------------------------------------------------------------------
 #  Galeria (data/galeria.yml + fotos em assets/img/galeria/)
 #  ```{r} galeria(titulo = "O laboratório em imagens", n = 6) ```
 #  Sem fotos, não aparece nada (nem o título).

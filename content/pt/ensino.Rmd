@@ -12,6 +12,9 @@ disciplinas você encontra muito material para aprendizado.
 
 ::: {.curso-lista}
 ::: {.curso}
+```{r}
+img_curso("img/ensino/comunidades.png", alt = "Desenho de um ecólogo e figuras fantásticas", inteira = TRUE)
+```
 [Pós-graduação USP]{.sobretitulo}
 
 ### Ecologia de Comunidades
@@ -27,6 +30,9 @@ estudantes, exercícios em computador e aulas teóricas.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/modelagem.png", alt = "Reta de regressão com distribuições normais dos resíduos", inteira = TRUE)
+```
 [Pós-graduação USP]{.sobretitulo}
 
 ### Introdução à modelagem estatística
@@ -41,6 +47,9 @@ de dados.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/eco_1.png", alt = "Nascimentos, mortes, imigração e emigração em uma população de aves")
+```
 [Graduação USP]{.sobretitulo}
 
 ### Ecologia de indivíduos e populações
@@ -56,6 +65,9 @@ ecológicos na sociedade.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/plato_arist_IB.jpg", alt = "Platão e Aristóteles diante do Instituto de Biociências da USP")
+```
 [Graduação USP]{.sobretitulo}
 
 ### Filosofia para Ciências Biológicas
@@ -70,6 +82,9 @@ valores e sociedade na atuação de biólogos e professores.
 :::
 
 ::: {.curso}
+```{r}
+img_curso("img/ensino/biomatematicaBA.png", alt = "Volterra e Lotka diante das equações predador-presa", inteira = TRUE)
+```
 [Curso intensivo]{.sobretitulo}
 
 ### Escola de Biomatemática da Bahia
