@@ -36,10 +36,18 @@ inference, model checking and validation, and causal inference.
 ::: {.curso}
 [Undergraduate · USP]{.sobretitulo}
 
-### Ecology from Individuals to Populations
+### Ecology of Individuals and Populations
 
 Introductory ecology course in the core curriculum of the
-undergraduate program in Biological Sciences at USP.
+undergraduate program in Biological Sciences at USP (BIE0213). It
+presents the fundamental topics of the ecology of individuals and
+populations in their evolutionary context: life history, conditions
+and resources, the ecological niche, interactions (competition,
+mutualism, predation and parasitism) and population dynamics, with
+models of exponential and logistic growth, competition, predation and
+metapopulations. It combines observational, experimental and
+mathematical modelling approaches, encourages critical thinking and
+discusses how ecological concepts apply to society.
 
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::

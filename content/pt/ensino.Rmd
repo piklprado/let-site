@@ -39,10 +39,18 @@ inferência causal.
 ::: {.curso}
 [Graduação USP]{.sobretitulo}
 
-### Ecologia de indivíduos a populações
+### Ecologia de indivíduos e populações
 
-Disciplina de introdução à ecologia, do ciclo básico do curso de graduação em
-ciências biológicas da USP.
+Disciplina de introdução à ecologia do ciclo básico do curso de
+Ciências Biológicas da USP (BIE0213). Apresenta os temas fundamentais
+da ecologia de indivíduos e populações em seu contexto evolutivo:
+história de vida, condições e recursos, nicho ecológico, interações
+(competição, mutualismo, predação e parasitismo) e dinâmica de
+populações, com modelos de crescimento exponencial e logístico, de
+competição, de predação e de metapopulações. Combina abordagens
+observacionais, experimentais e de modelagem matemática, estimula o
+pensamento crítico e discute a aplicação de conceitos ecológicos na
+sociedade.
 
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::
