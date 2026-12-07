@@ -16,9 +16,14 @@ disciplinas você encontra muito material para aprendizado.
 
 ### Ecologia de Comunidades
 
-Introdução às principais teorias que propõem como a combinação de
-quatro grandes classes de processos criam e mantém as comunidades
-biológicas. 
+Disciplina dos programas de pós-graduação em Ecologia e em Zoologia
+(BIE5778). Estuda os padrões de riqueza, abundância e composição de
+espécies e os mecanismos que os produzem. Por analogia com a teoria
+evolutiva moderna, agrupa esses mecanismos em quatro classes
+(especiação, dispersão, deriva e seleção) e discute as principais
+teorias sobre como suas combinações criam e mantêm as comunidades
+biológicas. Combina discussões de artigos mediadas pelos estudantes,
+exercícios em computador e aulas teóricas.
 
 [Site da disciplina](https://ecologia.ib.usp.br/bie5778)
 :::
@@ -28,10 +33,13 @@ biológicas.
 
 ### Introdução à modelagem estatística
 
-Fundamentos e aplicações da modelagem estatística em pesquisas
-biológicas, incluindo modelos lineares, inferência por máxima
-verossimilhança e Bayesiana, diagnóstico e validação de modelos e
-inferência causal. 
+Disciplina de pós-graduação do Instituto de Biociências (BIE5781).
+Ensina a formular perguntas biológicas como modelos estatísticos, para
+dados de estudos experimentais e observacionais: escolha da classe de
+modelo, ajuste por máxima verossimilhança e por inferência Bayesiana,
+diagnóstico de pressupostos, avaliação do ajuste e da capacidade
+preditiva, e fundamentos de inferência causal. Requer noções de
+programação em R.
 
 [Site da disciplina](https://bie5781.github.io/)
 :::
@@ -114,7 +122,26 @@ biológicas. Universidad Nacional Mayor de San Marcos, Doutorado em
 Ciências Biológicas, Lima, Peru, Janeiro de 2025.
 
 
-[Site](https://piklprado.github.io/sads_UNAM/)
+[Site](https://pilaboratory.github.io/R_UNMSM/)
+:::
+
+::: {.curso}
+[Graduação USP]{.sobretitulo}
+
+### Ecologia de populações e comunidades vegetais
+
+Disciplina de graduação do Instituto de Biociências
+(BIE0320). Explica os fatores e processos que determinam onde as
+plantas ocorrem e quão abundantes são: dinâmica de populações (modelos
+de crescimento e matriciais, análises de sensibilidade e elasticidade,
+estocasticidade ambiental e demográfica), estrutura espacial de
+populações, dinâmica de comunidades (teoria neutra, biogeografia de
+ilhas, processos de nicho e metacomunidades) e estrutura de
+comunidades (diversidade alfa, beta e gama, métodos multivariados e
+relações filogenéticas). Inclui uma excursão de campo para coleta de
+dados e a leitura crítica de artigos científicos. Oferecida de 2013 a 2023.
+
+[Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
 
 ::: {.curso}

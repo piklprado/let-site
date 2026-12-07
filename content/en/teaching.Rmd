@@ -15,8 +15,14 @@ short courses. The course websites offer plenty of learning materials.
 
 ### Community Ecology
 
-An introduction to the main theories on how the combination of four
-broad classes of processes creates and maintains biological communities.
+Course in the graduate programs in Ecology and in Zoology (BIE5778).
+It studies patterns of species richness, abundance and composition and
+the mechanisms that produce them. By analogy with modern evolutionary
+theory, it groups these mechanisms into four classes (speciation,
+dispersal, drift and selection) and discusses the main theories on how
+their combinations create and maintain biological communities. It
+combines student-moderated paper discussions, computer exercises and
+lectures.
 
 [Course website](https://ecologia.ib.usp.br/bie5778)
 :::
@@ -26,9 +32,12 @@ broad classes of processes creates and maintains biological communities.
 
 ### Introduction to Statistical Modelling
 
-Foundations and applications of statistical modelling in biological
-research, including linear models, maximum likelihood and Bayesian
-inference, model checking and validation, and causal inference.
+Graduate course at the Institute of Biosciences (BIE5781). It teaches
+how to frame biological questions as statistical models, for data from
+experimental and observational studies: choosing the class of model,
+fitting by maximum likelihood and Bayesian inference, checking
+assumptions, assessing fit and predictive ability, and the foundations
+of causal inference. Basic R programming is required.
 
 [Course website](https://bie5781.github.io/)
 :::
@@ -109,7 +118,26 @@ Sciences. Ph.D. Course in Biological Sciences, Universidad Nacional
 Mayor de San Marcos, Lima, Peru, January 2025.
 
 
-[Site](https://piklprado.github.io/sads_UNAM/)
+[Site](https://pilaboratory.github.io/R_UNMSM/)
+:::
+
+::: {.curso}
+[Undergraduate · USP]{.sobretitulo}
+
+### Population and Community Ecology of Plants
+
+Undergraduate course at the Institute of Biosciences
+(BIE0320). It explains the factors and processes that determine where
+plants occur and how abundant they are: population dynamics (growth
+and matrix models, sensitivity and elasticity analyses, environmental
+and demographic stochasticity), the spatial structure of populations,
+community dynamics (neutral theory, island biogeography, niche
+processes and metacommunities) and community structure (alpha, beta
+and gamma diversity, multivariate methods and phylogenetic
+relationships). It includes a field trip for data collection and the
+critical reading of scientific papers. Offered from 2013 to 2023.
+
+[Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
 
 
