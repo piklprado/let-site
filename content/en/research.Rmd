@@ -12,10 +12,10 @@ organisms of different species focusing on:
 - **Models of the processes that generate** these patterns, using
   statistical, mathematical and algorithmic approaches.
 
-## Projects
+## Research lines
 
 ```{r}
-projetos()
+linhas()
 ```
 
 ## Publications

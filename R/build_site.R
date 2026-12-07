@@ -319,6 +319,8 @@ gera_pessoa <- function(p, lang) {
   lateral <- ""
   if (length(interesses)) lateral <- h(lateral, secao(tr("interesses"), h('<ul class="etiquetas"', attr_lang(interesses), '>', h(sprintf('<li>%s</li>', esc(unlist(interesses)))), '</ul>')))
   if (length(formacao)) lateral <- h(lateral, secao(tr("formacao"), h('<ul class="lista-simples"', attr_lang(formacao), '>', h(sprintf('<li>%s</li>', sapply(unlist(formacao), md, inline = TRUE))), '</ul>')))
+  # coordenação participa de tudo: não lista "Participa de"
+  if ("coordenacao" %in% unlist(p$categoria)) participa <- list()
   if (length(participa)) lateral <- h(lateral, secao(tr("participa"), h('<ul class="lista-simples">', h(sapply(participa, function(pr) sprintf('<li><a href="%s">%s</a></li>', ancora(pr), tit_md(campo(pr, "titulo"))))), '</ul>')))
 
   aviso_ex <- if (ex) h('<p class="aviso-ex"><span class="selo selo-neutro">', tr("ex_membro"), '</span> ',
@@ -492,6 +494,7 @@ build_site <- function(saida = "_site", refazer_posts = FALSE) {
 
   .site$pessoas <- carrega_pessoas()
   .site$projetos <- monta_projetos(le_yaml("data/projetos.yml"), .site$pessoas)
+  .site$linhas <- le_yaml("data/linhas.yml") %||% list()
   .site$publicacoes <- le_yaml("data/publicacoes.yml")
   .site$recursos <- le_yaml("data/recursos.yml")
   .site$posts <- carrega_posts()

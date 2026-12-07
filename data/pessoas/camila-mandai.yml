@@ -109,6 +109,7 @@ publicacoes:
 projetos:
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
     inicio:            # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: false    # true = pode aparecer na página inicial
@@ -137,6 +138,7 @@ projetos:
       titulo: "Use of species abundance distributions to evaluate the effects of fragmentation on bird communities of the Atlantic Forest"
       resumo: "Uses Fisher's α, the log-series parameter, as a diversity measure to compare bird communities along a fragmentation gradient in the Atlantic Forest."
   - id: camila-mandai-doutorado
+    linha: teoria-comunidades
     fim: 2015           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
     links:

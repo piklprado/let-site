@@ -52,6 +52,10 @@ parceiros:        {pt: "Parceria",                  en: "Partners"}
 pub_vazio:        {pt: "Lista de publicações em construção.", en: "Publication list coming soon."}
 encerrado:        {pt: "Encerrado",                 en: "Completed"}
 em_andamento:     {pt: "Em andamento",              en: "Ongoing"}
+aceita_estudantes: {pt: "Aberta a novos orientandos", en: "Open to new students"}
+ver_projetos:     {pt: "Ver projetos",              en: "Show projects"}
+ocultar_projetos: {pt: "Ocultar projetos",          en: "Hide projects"}
+outros_projetos:  {pt: "Outros projetos",           en: "Other projects"}
 
 # Rodapé
 atualizado:       {pt: "Atualizado em",             en: "Last updated"}

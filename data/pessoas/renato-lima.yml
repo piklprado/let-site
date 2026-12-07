@@ -111,6 +111,7 @@ publicacoes:
 projetos:
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
     inicio:            # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: false    # true = pode aparecer na página inicial
@@ -126,6 +127,7 @@ projetos:
       resumo: ""
       descricao:
   - id: arvores-florestas-sp
+    linha: abundancia-diversidade
     destaque: false
     area: {pt: "Comunidades arbóreas", en: "Tree communities"}
     parceiros: {pt: "LERF (ESALQ-USP) e LabTrop (USP)", en: "LERF (ESALQ-USP) and LabTrop (USP)"}
@@ -149,6 +151,7 @@ projetos:
       titulo: "Model fit and selection in the description of tree communities: structure, diversity and spatial patterns"
       resumo: "Describes and compares the structure, diversity and spatial patterns of Neotropical tree communities through model fitting and selection by maximum likelihood."
   - id: renato-lima-pos-doutorado
+    linha: abundancia-diversidade
     inicio: 2013
     fim: 2017
     area: {pt: "Pós-doutorado", en: "Postdoc"}

@@ -132,7 +132,8 @@ publicacoes:
 # estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
 # a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
 projetos:
-  - id: ATecology               # nome curto, único, sem espaços (ex.: coexistencia-arvores)
+  - id: ATecology
+    linha: teoria-comunidades
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     inicio: 2023           # ano de início
     fim:               # ano de término (vazio = em andamento)
@@ -191,6 +192,7 @@ projetos:
          combination of conceptual and modeling approaches, as well as
          empirical studies, with an interdisciplinary team.
   - id: sao-luiz-do-paraitinga
+    linha: paisagens
     inicio: 2003
     fim: 2006
     equipe: [carlos-becker, gabriela-paise, tatiana-mello, patricia-torres]
@@ -234,6 +236,7 @@ projetos:
         landscape configuration. The aim is to build explanatory models of
         biodiversity as a function of landscape modification by human societies.
   - id: protocolo-modelos-abundancia
+    linha: abundancia-diversidade
     inicio: 2010
     fim: 2012
     equipe: [renato-lima, camila-mandai, rodolpho-rodrigues, sara-mortara]
@@ -285,6 +288,7 @@ projetos:
         studies to allow general and realistic descriptions of how biological
         diversity changes in response to the factors investigated.
   - id: detetive-ecologico
+    linha: inferencia-estatistica
     inicio: 2014
     fim: 2016
     equipe: [carlos-candia-gallardo, rodolpho-rodrigues, leonardo-wedekin]

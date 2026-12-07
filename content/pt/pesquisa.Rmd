@@ -13,10 +13,10 @@ de diferentes espécies em interação com foco em:
   abordagens estatísticas, matemáticas e algorítmicas.
 
 
-## Projetos
+## Linhas de pesquisa
 
 ```{r}
-projetos()
+linhas()
 ```
 
 ## Publicações

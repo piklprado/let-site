@@ -115,7 +115,10 @@ projetos:
 - O campo livre `pesquisa_atual:` continua existindo: se preenchido, abre a
   seção de pesquisa do perfil, antes dos projetos.
 - Quem aparece em `equipe:` de um projeto ganha esse projeto na lista
-  "Participa de" do próprio perfil.
+  "Participa de" do próprio perfil (exceto a coordenação, que não tem essa lista).
+- `linha:` liga o projeto a uma linha de pesquisa de `data/linhas.yml`
+  (ex.: `linha: paisagens`); é com ela que o projeto aparece na página
+  Pesquisa. Subprojetos herdam a linha do projeto pai.
 
 ### Subprojetos
 
@@ -139,7 +142,8 @@ projetos:
 Resultado:
 
 - na página Pesquisa, o projeto do aluno aparece como cartão em
-  **Subprojetos** do projeto pai, com nome, vínculo atual e período;
+  **Subprojetos** do projeto pai, dentro da linha de pesquisa do pai, com
+  nome, vínculo atual e período;
 - no perfil da coordenação, o projeto pai lista os subprojetos e seus
   responsáveis;
 - no perfil do aluno, aparece "Subprojeto de <projeto pai>";

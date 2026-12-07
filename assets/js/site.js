@@ -55,4 +55,14 @@
     window.addEventListener("hashchange", pelaAncora);
     pelaAncora();
   });
+  // Linhas de pesquisa: um link para um projeto (#id) abre o quadro da linha
+  function abreAncora() {
+    var id = decodeURIComponent(location.hash.slice(1));
+    var alvo = id && document.getElementById(id);
+    if (!alvo) return;
+    var d = alvo.closest("details");
+    if (d && !d.open) { d.open = true; alvo.scrollIntoView(); }
+  }
+  abreAncora();
+  window.addEventListener("hashchange", abreAncora);
 })();

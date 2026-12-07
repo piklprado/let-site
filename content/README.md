@@ -30,7 +30,7 @@ Texto em **markdown**.
 ## Um subtítulo
 
 ```{r}
-projetos()        # bloco gerado a partir dos projetos das fichas pessoais
+linhas()          # quadros das linhas de pesquisa, com seus projetos
 ```
 ````
 
@@ -44,7 +44,8 @@ Em chunks ```` ```{r} ````:
 | Função | Mostra | Dados |
 |---|---|---|
 | `destaques()` | cartões dos projetos com `destaque: true` | `projetos:` das fichas + `data/projetos.yml` |
-| `projetos()` | projetos em andamento (com subprojetos) e lista de encerrados | idem |
+| `linhas()` | quadros das linhas de pesquisa; cada um com botão que mostra os projetos da linha | `data/linhas.yml` + campo `linha:` dos projetos |
+| `projetos()` | (alternativa) projetos em andamento, com subprojetos, e lista de encerrados | `projetos:` das fichas + `data/projetos.yml` |
 | `publicacoes()` | publicações agrupadas por ano | `data/publicacoes.yml` |
 | `pessoas()` | abas Equipe atual / Ex-integrantes | `data/pessoas/` |
 | `recursos()` | recursos agrupados | `data/recursos.yml` |
@@ -103,7 +104,8 @@ Blocos podem ser aninhados; cada `:::` fecha o último aberto.
 ## Pesquisa
 
 `pt/pesquisa.Rmd` / `en/research.Rmd`: texto sobre as linhas de pesquisa,
-seguido de `projetos()` e `publicacoes()`. Os projetos são editados nas
+seguido de `linhas()` e do link para as publicações. As linhas ficam em
+[`data/linhas.yml`](../data/README.md#linhas-de-pesquisa); os projetos, nas
 fichas pessoais ([`data/pessoas/`](../data/pessoas/README.md#projetos-de-pesquisa))
 e as publicações em [`data/publicacoes.yml`](../data/README.md#publicações).
 

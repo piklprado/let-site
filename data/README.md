@@ -6,7 +6,8 @@ com blocos ou campos `pt` e `en` para o que muda de idioma.
 | Arquivo | Conteúdo | Aparece em |
 |---|---|---|
 | [`pessoas/`](pessoas/README.md) | uma ficha por pessoa | Pessoas, perfis, projetos, posts |
-| `projetos.yml` | projetos de pesquisa | Início (destaques), Pesquisa, perfis |
+| `linhas.yml` | linhas de pesquisa | Pesquisa |
+| `projetos.yml` | projetos coletivos, sem responsável único | Início (destaques), Pesquisa, perfis |
 | `publicacoes.yml` | publicações | Pesquisa |
 | `recursos.yml` | tutoriais, cursos, códigos, dados | Recursos |
 | `galeria.yml` | fotos e legendas da galeria (opcional) | Início (ou onde houver `galeria()`) |
@@ -28,6 +29,31 @@ com blocos ou campos `pt` e `en` para o que muda de idioma.
 
 ---
 
+## Linhas de pesquisa
+
+`linhas.yml` lista as linhas de pesquisa, na ordem em que aparecem na
+página Pesquisa. Cada linha vira um quadro com título, texto e um botão
+**Ver projetos**, que abre a lista dos projetos ligados a ela. Linhas não
+têm datas; o campo `aceita_estudantes: true` mostra o selo
+"Aberta a novos orientandos" (en: "Open to new students").
+
+```yaml
+- id: teoria-comunidades
+  aceita_estudantes: true
+  pt:
+    titulo: "Teoria e dinâmica de comunidades"
+    resumo: "Uma ou duas frases."
+  en:
+    titulo: "Community theory and dynamics"
+    resumo: "One or two sentences."
+```
+
+Um projeto entra numa linha pelo campo `linha:` na ficha de quem é
+responsável por ele (`linha: teoria-comunidades`, ou
+`linha: [teoria-comunidades, paisagens]` para mais de uma). Subprojetos
+aparecem dentro do projeto pai, sem precisar de `linha:`. Projetos
+principais sem linha aparecem num quadro "Outros projetos" no fim.
+
 ## Projetos
 
 **Os projetos de pesquisa ficam nas fichas pessoais**, no campo `projetos:`
@@ -47,9 +73,9 @@ Pesquisa. Subprojetos (por exemplo, de estudantes) apontam para o projeto
   en: {titulo: "Collaboration network", resumo: "..."}
 ```
 
-Na página Pesquisa, os projetos aparecem nesta ordem: primeiro os de
-`projetos.yml`, depois os das fichas (coordenação, pós-doutorado, doutorado...).
-Projetos encerrados vão para uma lista compacta no fim.
+Na página Pesquisa, os projetos aparecem dentro das linhas de pesquisa
+(veja acima): primeiro os em andamento, depois os encerrados, do mais
+recente ao mais antigo.
 
 ## Publicações
 

@@ -109,6 +109,7 @@ publicacoes:
 projetos:
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
     inicio:            # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: false    # true = pode aparecer na página inicial
@@ -124,6 +125,7 @@ projetos:
       resumo: ""
       descricao:
   - id: renato-coutinho-pos-doutorado
+    linha: teoria-comunidades
     inicio: 2015
     fim: 2017
     area: {pt: "Pós-doutorado", en: "Postdoc"}

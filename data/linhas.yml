@@ -1,0 +1,74 @@
+# =====================================================================
+#  Linhas de pesquisa do laboratório
+#
+#  Aparecem como quadros na página Pesquisa, na ordem deste arquivo.
+#  Cada quadro tem um botão que mostra os projetos ligados à linha.
+#
+#  Para ligar um projeto a uma linha, use o campo `linha:` do projeto
+#  (na ficha da pessoa, em data/pessoas/<nome>.yml), com o id da linha:
+#      linha: teoria-comunidades
+#  Um projeto pode estar em mais de uma linha: linha: [teoria-comunidades, paisagens]
+#  Subprojetos (com dentro_de:) herdam a linha do projeto pai.
+#
+#  Campos:
+#    id:                 nome curto, único, sem espaços
+#    aceita_estudantes:  true = mostra o selo "Aberta a novos orientandos"
+#    imagem:             opcional, foto 3:2 em assets/img/projetos/
+#    imagem_credito:     quem fez a foto
+#    pt / en:
+#      titulo:           nome da linha
+#      resumo:           uma ou duas frases (aparece no quadro)
+#      descricao:        texto mais longo (opcional; substitui o resumo no quadro)
+# =====================================================================
+
+- id: teoria-comunidades
+  aceita_estudantes: true
+  imagem:
+  imagem_credito:
+  pt:
+    titulo: "Teoria e dinâmica de comunidades"
+    resumo: "Como deriva, seleção, dispersão e interações entre indivíduos geram e mantêm comunidades ecológicas. Usamos modelos matemáticos e baseados em indivíduos, estudos empíricos e reflexão sobre o papel da teoria em ecologia."
+    descricao:
+  en:
+    titulo: "Community theory and dynamics"
+    resumo: "How drift, selection, dispersal and interactions among individuals generate and maintain ecological communities. We use mathematical and individual-based models, empirical studies and reflection on the role of theory in ecology."
+    descricao:
+
+- id: abundancia-diversidade
+  aceita_estudantes: true
+  imagem:
+  imagem_credito:
+  pt:
+    titulo: "Padrões de abundância, raridade e diversidade"
+    resumo: "Distribuições de abundância de espécies, raridade e diversidade em diferentes escalas, e os processos que podem gerá-las, com dados de florestas e de outros grupos taxonômicos."
+    descricao:
+  en:
+    titulo: "Patterns of abundance, rarity and diversity"
+    resumo: "Species abundance distributions, rarity and diversity across scales, and the processes that may generate them, using data from forests and other taxonomic groups."
+    descricao:
+
+- id: inferencia-estatistica
+  aceita_estudantes: true
+  imagem:
+  imagem_credito:
+  pt:
+    titulo: "Inferência estatística em ecologia"
+    resumo: "Modelos para tirar o melhor dos dados ecológicos: detecção imperfeita, efeitos mistos, seleção de modelos e exploração de espaços de parâmetros, aplicados a populações e comunidades."
+    descricao:
+  en:
+    titulo: "Statistical inference in ecology"
+    resumo: "Models to make the most of ecological data: imperfect detection, mixed effects, model selection and parameter-space exploration, applied to populations and communities."
+    descricao:
+
+- id: paisagens
+  aceita_estudantes: true
+  imagem:
+  imagem_credito:
+  pt:
+    titulo: "Biodiversidade em paisagens modificadas"
+    resumo: "Efeitos da perda e da fragmentação de habitat sobre comunidades e serviços ecossistêmicos, combinando dados de campo com modelos espacialmente explícitos."
+    descricao:
+  en:
+    titulo: "Biodiversity in human-modified landscapes"
+    resumo: "Effects of habitat loss and fragmentation on communities and ecosystem services, combining field data with spatially explicit models."
+    descricao:

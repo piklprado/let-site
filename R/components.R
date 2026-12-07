@@ -272,7 +272,7 @@ item_subprojeto <- function(sp) {
   meta <- c(if (!is.null(resp)) pessoa(sp$responsavel),
             if (!is.null(cargo)) esc(cargo),
             if (nzchar(periodo_projeto(sp))) esc(periodo_projeto(sp)),
-            if (sp$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
+            if (!sp$encerrado) sprintf('<span class="selo">%s</span>', tr("em_andamento")))
   h(sprintf('<li class="subprojeto" id="%s">', sp$id),
     sprintf('<p class="sub-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
@@ -329,6 +329,79 @@ projetos <- function(encerrados = TRUE) {
              })), '</ul>')
   }
   html_bloco(out)
+}
+
+# ---------------------------------------------------------------------
+#  Linhas de pesquisa (data/linhas.yml)
+#  Cada projeto principal entra na(s) linha(s) do seu campo `linha:`;
+#  subprojetos aparecem dentro do projeto pai.
+# ---------------------------------------------------------------------
+linhas_do_projeto <- function(pr) unlist(pr$linha)
+
+# ordem: em andamento primeiro; depois encerrados, do mais recente ao mais antigo
+ordena_projetos <- function(prs) {
+  if (!length(prs)) return(prs)
+  enc <- vapply(prs, function(pr) isTRUE(pr$encerrado), logical(1))
+  fim <- vapply(prs, function(pr) suppressWarnings(as.numeric(pr$fim %||% NA)), numeric(1))
+  prs[order(enc, -fim, na.last = TRUE)]
+}
+
+n_projetos_arvore <- function(prs) sum(vapply(prs, function(pr) 1L + length(subprojetos(pr$id)), integer(1)))
+
+item_linha <- function(pr) {
+  titulo <- campo(pr, "titulo"); resumo <- campo(pr, "resumo") %||% campo(pr, "descricao")
+  subs <- ordena_projetos(subprojetos(pr$id))
+  meta <- c(if (!is.null(pr$responsavel)) pessoa(pr$responsavel),
+            if (!is.null(pr$area)) esc(escolhe(pr$area)),
+            if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
+            if (!is.null(pr$financiamento)) esc(escolhe(pr$financiamento)),
+            if (!pr$encerrado) sprintf('<span class="selo">%s</span>', tr("em_andamento")))
+  h(sprintf('<li class="lp%s" id="%s">', if (length(subs)) " lp-com-subs" else "", pr$id),
+    sprintf('<p class="lp-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
+    sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")),
+    if (!is.null(resumo)) sprintf('<div class="lp-resumo"%s>%s</div>', attr_lang(resumo), md(resumo)) else "",
+    links_projeto(pr),
+    if (length(subs)) h('<div class="subprojetos">',
+                        sprintf('<h4>%s <span class="contagem">%d</span></h4>', tr("subprojetos"), length(subs)),
+                        '<ul>', h(sapply(subs, item_subprojeto)), '</ul></div>') else "",
+    '</li>')
+}
+
+quadro_linha <- function(id, titulo, texto, prs, aceita = FALSE, imagem = NULL, credito = NULL, lang_attr = "") {
+  prs <- ordena_projetos(prs)
+  n <- n_projetos_arvore(prs)
+  h(sprintf('<article class="linha" id="linha-%s">', id),
+    if (img_existe(imagem)) figura(img_src(imagem), "linha-img", alt = "", credito = credito) else "",
+    '<div class="linha-cab">',
+    sprintf('<h3%s>%s</h3>', lang_attr, tit_md(titulo)),
+    if (isTRUE(aceita)) sprintf('<span class="selo selo-aceita">%s</span>', tr("aceita_estudantes")) else "",
+    '</div>',
+    if (!is.null(texto)) sprintf('<div class="linha-texto"%s>%s</div>', attr_lang(texto), md(texto)) else "",
+    if (n) h('<details class="linha-projetos">',
+             sprintf('<summary><span class="mostrar">%s</span><span class="ocultar">%s</span> <span class="contagem">%d</span></summary>',
+                     tr("ver_projetos"), tr("ocultar_projetos"), n),
+             '<ul class="lp-lista">', h(sapply(prs, item_linha)), '</ul>',
+             '</details>') else "",
+    '</article>')
+}
+
+linhas <- function(outros = TRUE) {
+  principais <- Filter(function(pr) is.null(pr$dentro_de), .site$projetos)
+  ids_linhas <- vapply(.site$linhas, function(l) l$id, "")
+  out <- ""
+  for (l in .site$linhas) {
+    prs <- Filter(function(pr) l$id %in% linhas_do_projeto(pr), principais)
+    titulo <- campo(l, "titulo")
+    out <- h(out, quadro_linha(l$id, titulo, campo(l, "descricao") %||% campo(l, "resumo"), prs,
+                               aceita = l$aceita_estudantes, imagem = l$imagem, credito = l$imagem_credito,
+                               lang_attr = attr_lang(titulo)))
+  }
+  sem <- Filter(function(pr) !any(linhas_do_projeto(pr) %in% ids_linhas), principais)
+  for (pr in sem) if (!is.null(pr$linha))
+    message("  aviso: projeto '", pr$id, "' aponta para linha: '", paste(pr$linha, collapse = ", "), "', que não existe em data/linhas.yml.")
+  if (outros && length(sem))
+    out <- h(out, quadro_linha("outros", tr("outros_projetos"), NULL, sem))
+  html_bloco('<div class="linhas">', out, '</div>')
 }
 
 # ---------------------------------------------------------------------
