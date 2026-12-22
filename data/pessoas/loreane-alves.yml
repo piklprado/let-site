@@ -1,0 +1,131 @@
+# =====================================================================
+#  Ficha pessoal de Nome Sobrenome
+#  Preencha os campos que quiser; campo vazio simplesmente não aparece.
+#  Guia completo: data/pessoas/README.md
+#  Dicas: use 2 espaços de recuo (nunca tab) e coloque entre aspas
+#  textos que tenham ":" ou "#". Textos longos usam "|" e as linhas
+#  seguintes recuadas (veja os exemplos).
+# =====================================================================
+
+# Nome como deve aparecer no site
+nome: "Loreane Dias Alves"
+
+# Atividades que você desenvolve ou desenvolveu no laboratório. Informe
+# TODAS, da primeira até a última, separadas por vírgula, entre colchetes.
+# Opções: graduacao (iniciação científica) | mestrado | doutorado | pos-doc |
+#         pesquisadores (pesquisa associada) | tecnico | coordenacao
+# ex.: [graduacao, mestrado, doutorado]
+# Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
+categoria: [doutorado]
+
+# Ordem dentro do grupo (opcional; número menor aparece antes)
+ordem:
+
+# Ano de entrada no laboratório, ex.: 2024
+inicio: 2023
+
+# Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
+fim:
+
+# Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
+status:
+
+# Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: nome-sobrenome.jpg
+foto: loreane_alves.jpg
+
+# E-mail de contato (aparece no perfil)
+email:
+
+# Links do perfil (deixe vazio o que não usar)
+links:
+  lattes:      # http://lattes.cnpq.br/...
+  orcid:       # https://orcid.org/0000-0000-0000-0000
+  scholar:     # https://scholar.google.com/citations?user=...
+  github:      # https://github.com/seu-usuario
+  site:        # página pessoal
+  cv:          # link para o currículo em PDF
+
+# ---------------- Português ----------------
+pt:
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
+  vinculo_atual: "Doutoranda em Ecologia (USP)"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "Mestrado em Ecologia, USP (2022)"
+  formacao:
+    - "Doutorado em Ecologia, USP (em andamento, desde 2023). Coorientadores: [Aurea Ciotti](https://bv.fapesp.br/en/pesquisador/45240/aurea-maria-ciotti/) (CEBIMAR-USP) e [Lucas Medeiros](https://lucaspdmedeiros.com/) (Woods Hole Oceanographic Institution)"
+    - "Mestrado em Ecologia: Teoria, Aplicação e Valores, Universidade Federal da Bahia (2020)"
+    - "Graduação em Oceanografia, Universidade Federal da Bahia (2017)"
+
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino:
+
+# ---------------- English (campo vazio = mostra o texto em português) ----------------
+en:
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
+  vinculo_atual: "PhD student in Ecology (USP)"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "MSc in Ecology, USP (2022)"
+  formacao:
+    - "PhD in Ecology, USP (ongoing, since 2023). Co-advisors: [Aurea Ciotti](https://bv.fapesp.br/en/pesquisador/45240/aurea-maria-ciotti/) (CEBIMAR-USP) and [Lucas Medeiros](https://lucaspdmedeiros.com/) (Woods Hole Oceanographic Institution)"
+    - "MSc in Ecology: Theory, Application and Values, Federal University of Bahia (2020)"
+    - "BSc in Oceanography, Federal University of Bahia (2017)"
+
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino:
+
+# ---------------- Publicações selecionadas ----------------
+# Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)
+# ex.: - "Silva, A. & Prado, P. I. (2025). Título. *Oikos*, 10, 1–12."
+publicacoes:
+  - ""
+
+# ---------------- Projetos de pesquisa ----------------
+# O projeto aparece no seu cartão da página Pessoas (título + resumo), no seu
+# perfil e na página Pesquisa, com você como responsável. Enquanto o título
+# estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
+# a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
+projetos:
+  - id: loreane-alves-doutorado
+    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    linha: interacoes
+    inicio: 2023
+    fim:
+    area: {pt: "Doutorado", en: "PhD"}
+    destaque: false    # true = pode aparecer na página inicial
+    equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
+    imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
+    imagem_credito:    # quem fez a foto
+    pt:
+      titulo: "Modelos dinâmicos empíricos (EDM) para investigar florações algais"
+      resumo: "Parte da hipótese de que florações algais nocivas resultam de uma dinâmica complexa e fortemente não linear, que envolve fatores ambientais e interações entre populações. Usa modelagem dinâmica empírica (EDM) para revelar relações causais entre componentes bióticos e abióticos e estimar como a intensidade dessas interações muda antes, durante e depois das florações, com vistas a melhores previsões."
+      descricao:       # texto mais longo (opcional; use | e linhas recuadas)
+    en:
+      titulo: "Empirical dynamic modelling (EDM) to investigate algal blooms"
+      resumo: "Starts from the hypothesis that harmful algal blooms result from complex, strongly nonlinear dynamics involving environmental factors and population interactions. It uses empirical dynamic modelling (EDM) to reveal causal links between biotic and abiotic components and to estimate how the strength of these interactions changes before, during and after blooms, aiming at better forecasts."
+      descricao:
