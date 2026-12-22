@@ -22,10 +22,10 @@ categoria: [graduacao]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2010
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim:
+fim: 2012
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status: "ex"
@@ -65,7 +65,7 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Bacharelado em Ciências Moleculares (USP)"
+    - "Bacharelado em Ciências Moleculares, USP. Trabalho de conclusão de curso no LET (2010–2012), sob orientação de Paulo Inácio Prado"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "University of Southampton"
@@ -90,7 +90,7 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "BSc in Molecular Sciences (USP)"
+    - "BSc in Molecular Sciences, USP. Undergraduate thesis at LET (2010–2012), supervised by Paulo Inácio Prado"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "University of Southampton"
@@ -107,20 +107,21 @@ publicacoes:
 # estiver vazio, o projeto é ignorado. Para mais de um projeto, copie o bloco
 # a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
 projetos:
-  - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
+  - id: marina-rillo-graduacao
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
-    linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
-    inicio:            # ano de início
-    fim:               # ano de término (vazio = em andamento)
+    linha: abundancia-diversidade
+    inicio: 2010
+    fim: 2012
+    area: {pt: "Trabalho de conclusão de curso", en: "Undergraduate thesis"}
     destaque: false    # true = pode aparecer na página inicial
     equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
     imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
     imagem_credito:    # quem fez a foto
     pt:
-      titulo: ""       # título do projeto
-      resumo: ""       # uma ou duas frases: a pergunta e a abordagem
+      titulo: "Taxas de migração de borboletas frugívoras são coerentes com a teoria neutra da biodiversidade?"
+      resumo: "Testa a teoria neutra da biodiversidade estimando de forma independente, por marcação e recaptura, a taxa de migração e a distribuição de abundâncias de uma comunidade de borboletas frugívoras na Cidade Universitária (USP). Compara, por máxima verossimilhança, ajustes da distribuição neutra (zero-sum multinomial) com a taxa de migração fixa no valor estimado ou livre."
       descricao:       # texto mais longo (opcional; use | e linhas recuadas)
     en:
-      titulo: ""
-      resumo: ""
+      titulo: "Are migration rates of fruit-feeding butterflies consistent with the neutral theory of biodiversity?"
+      resumo: "Tests the neutral theory of biodiversity by independently estimating, through mark-recapture, the migration rate and the species abundance distribution of a fruit-feeding butterfly community on the USP campus in São Paulo. It compares, by maximum likelihood, fits of the neutral distribution (zero-sum multinomial) with the migration rate fixed at its estimate or free."
       descricao:

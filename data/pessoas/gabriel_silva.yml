@@ -31,7 +31,7 @@ fim:
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: nome-sobrenome.jpg
-foto:
+foto: gabriel_silva.jpg
 
 # E-mail de contato (aparece no perfil)
 email:
