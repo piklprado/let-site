@@ -64,7 +64,7 @@ and discusses how ecological concepts apply to society.
 
 ::: {.curso}
 ```{r}
-img_curso("img/ensino/plato_arist_IB.jpg", alt = "Plato and Aristotle in front of the USP Institute of Biosciences")
+img_curso("img/ensino/filosofia.png", alt = "Plato and Aristotle in front of the USP Institute of Biosciences")
 ```
 [Undergraduate · USP]{.sobretitulo}
 
