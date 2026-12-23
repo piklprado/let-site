@@ -99,3 +99,9 @@ links:
 meses:
   pt: [janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro, dezembro]
   en: [January, February, March, April, May, June, July, August, September, October, November, December]
+
+# Prêmios de teses e dissertações (campo premios: dos projetos)
+premios:
+  dissertacao_ppg_ecologia: {pt: "Melhor Dissertação do Ano, PPG Ecologia USP", en: "Best MSc Dissertation of the Year, USP Graduate Program in Ecology"}
+  tese_ppg_ecologia:        {pt: "Melhor Tese do Ano, PPG Ecologia USP",        en: "Best PhD Thesis of the Year, USP Graduate Program in Ecology"}
+  tese_destaque_usp:        {pt: "Tese Destaque USP",                           en: "USP Outstanding Thesis Award"}

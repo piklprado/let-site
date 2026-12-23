@@ -256,6 +256,7 @@ bloco_projeto_perfil <- function(pr) {
   h('<div class="perfil-projeto">',
     sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), tit_md(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
+    selos_premio(pr),
     if (!is.null(texto)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto), md(texto)) else "",
     links_projeto(pr),
     if (length(subs)) sprintf('<p class="perfil-subs"><span class="rotulo">%s:</span> %s</p>', tr("subprojetos"),

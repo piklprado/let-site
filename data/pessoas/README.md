@@ -116,6 +116,9 @@ projetos:
   seção de pesquisa do perfil, antes dos projetos.
 - Quem aparece em `equipe:` de um projeto ganha esse projeto na lista
   "Participa de" do próprio perfil (exceto a coordenação, que não tem essa lista).
+- `premios:` marca teses e dissertações premiadas com um selo, ex.:
+  `premios: [tese_ppg_ecologia]`. As chaves e os textos ficam em
+  `data/i18n.yml` (`premios:`); para um prêmio novo, acrescente uma chave lá.
 - `linha:` liga o projeto a uma linha de pesquisa de `data/linhas.yml`
   (ex.: `linha: paisagens`); é com ela que o projeto aparece na página
   Pesquisa. Subprojetos herdam a linha do projeto pai.

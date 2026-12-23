@@ -268,6 +268,21 @@ linha_responsavel <- function(pr) {
   sprintf('<p class="projeto-equipe">%s</p>', paste(partes, collapse = " &nbsp;·&nbsp; "))
 }
 
+# Selos de prêmio de um projeto (campo `premios:`): cada item é uma chave de
+# `premios` em data/i18n.yml (ex.: tese_ppg_ecologia) ou um texto {pt, en}.
+selos_premio <- function(pr) {
+  ps <- pr$premios
+  if (!length(ps)) return("")
+  cat <- .site$i18n$premios
+  rot <- vapply(ps, function(x) {
+    if (is.character(x) && length(x) == 1 && !is.null(cat[[x]])) escolhe(cat[[x]]) else escolhe(x) %||% ""
+  }, "")
+  rot <- rot[nzchar(rot)]
+  if (!length(rot)) return("")
+  sprintf('<p class="premios">%s</p>',
+          paste(sprintf('<span class="selo selo-premio"><span class="premio-icone" aria-hidden="true">★</span> %s</span>', esc(rot)), collapse = " "))
+}
+
 item_subprojeto <- function(sp) {
   titulo <- campo(sp, "titulo"); resumo <- campo(sp, "resumo")
   resp <- if (!is.null(sp$responsavel)) .site$pessoas[[sp$responsavel]] else NULL
@@ -280,6 +295,7 @@ item_subprojeto <- function(sp) {
   h(sprintf('<li class="subprojeto" id="%s">', sp$id),
     sprintf('<p class="sub-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
+    selos_premio(sp),
     if (!is.null(resumo)) sprintf('<p class="sub-resumo"%s>%s</p>', attr_lang(resumo), md(resumo, inline = TRUE)) else "",
     '</li>')
 }
@@ -364,6 +380,7 @@ item_linha <- function(pr) {
   h(sprintf('<li class="lp%s" id="%s">', if (length(subs)) " lp-com-subs" else "", pr$id),
     sprintf('<p class="lp-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
     sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")),
+    selos_premio(pr),
     if (!is.null(resumo)) sprintf('<div class="lp-resumo"%s>%s</div>', attr_lang(resumo), md(resumo)) else "",
     links_projeto(pr),
     if (length(subs)) h('<div class="subprojetos">',

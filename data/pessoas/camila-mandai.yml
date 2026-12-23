@@ -133,6 +133,7 @@ projetos:
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2010           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
+    premios: [dissertacao_ppg_ecologia]
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-15122010-164250/"

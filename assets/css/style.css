@@ -485,3 +485,8 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 }
 .curso-img .credito::before { content: none; }
 .curso > p:last-child { margin-top: auto; padding-top: .5rem; }
+
+/* Selo de prêmio (campo premios: dos projetos) */
+.premios { margin: .3rem 0 .45rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.selo-premio { background: #fbf0c9; border: 1px solid #e6cf7a; color: #6b5310; font-weight: 600; }
+.premio-icone { color: #c79a12; }

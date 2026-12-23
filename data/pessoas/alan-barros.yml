@@ -132,6 +132,7 @@ projetos:
     linha: abundancia-diversidade
     fim: 2025           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
+    premios: [tese_ppg_ecologia]
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-08042025-113800/"

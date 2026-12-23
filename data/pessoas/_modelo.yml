@@ -112,6 +112,7 @@ projetos:
     linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
     inicio:            # ano de início
     fim:               # ano de término (vazio = em andamento)
+    premios:           # prêmios da tese ou dissertação, ex.: [tese_ppg_ecologia] (lista em data/i18n.yml)
     destaque: false    # true = pode aparecer na página inicial
     equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
     imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"

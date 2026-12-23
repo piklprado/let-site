@@ -135,6 +135,7 @@ projetos:
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2013           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
+    premios: [tese_ppg_ecologia]
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22102013-150112/"

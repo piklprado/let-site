@@ -136,6 +136,7 @@ projetos:
     linha: abundancia-diversidade
     fim: 2022           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
+    premios: [tese_destaque_usp]
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22032023-120555/"
