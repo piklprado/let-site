@@ -1,0 +1,27 @@
+---
+title: "Seminário na UNAM: interações de ordem superior, autonomia biológica e persistência ecológica"
+date: 2026-09-18
+autores: [paulo-inacio-prado]
+resumo: "Paulo Inácio Prado apresentou o projeto Individuação de sistemas ecológicos nos Seminários do Instituto de Ecología da UNAM, na Cidade do México. O vídeo está no YouTube."
+tags: [seminário, autonomia]
+---
+
+Em 18 de setembro de 2026, Paulo Inácio Prado apresentou o seminário
+"Interacciones de orden superior, autonomía biológica y persistencia
+ecológica" nos Seminarios del Instituto de Ecología da UNAM, na Cidade do
+México.
+
+A palestra apresenta a hipótese de trabalho do projeto
+[Individuação de sistemas ecológicos](`r url("research")`#individuando-ecossistemas):
+as interações ecológicas podem restringir os fluxos de matéria e energia
+dentro dos próprios sistemas ecológicos, essas restrições podem se fechar
+sobre si mesmas, e esse fechamento contribuiria para a persistência do
+sistema. Interações de ordem superior, em que uma espécie modifica a
+interação entre outras duas, são candidatas a esse papel.
+
+<figure class="post-figura">
+<img src="seminario_UNAM.png" alt="Diagrama com uma planta, uma lagarta e um parasitoide, e setas tracejadas que partem da planta">
+<figcaption>Exemplo de interação de ordem superior discutido no seminário: compostos voláteis emitidos pela planta modificam a interação entre o herbívoro e seu parasitoide.</figcaption>
+</figure>
+
+[Assista ao seminário no YouTube](https://www.youtube.com/live/vl_GB6WSo2c?si=0tdJNPU6P7EUeAMB&t=882) (em espanhol).

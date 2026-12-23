@@ -1,0 +1,26 @@
+---
+title: "Seminar at UNAM: higher-order interactions, biological autonomy and ecological persistence"
+date: 2026-09-18
+autores: [paulo-inacio-prado]
+resumo: "Paulo Inácio Prado presented the project Individuation of ecological systems at the Instituto de Ecología seminars at UNAM, Mexico City. The video is on YouTube."
+tags: [seminar, autonomy]
+---
+
+On 18 September 2026, Paulo Inácio Prado gave the seminar "Interacciones
+de orden superior, autonomía biológica y persistencia ecológica" at the
+Seminarios del Instituto de Ecología, UNAM, in Mexico City.
+
+The talk presents the working hypothesis of the project
+[Individuation of ecological systems](`r url("research")`#individuando-ecossistemas):
+ecological interactions can constrain the flows of matter and energy
+within ecological systems themselves, these constraints can close upon
+themselves, and this closure would contribute to the persistence of the
+system. Higher-order interactions, in which one species modifies the
+interaction between two others, are candidates for this role.
+
+<figure class="post-figura">
+<img src="seminario_UNAM.png" alt="Diagram with a plant, a caterpillar and a parasitoid, and dashed arrows leaving the plant">
+<figcaption>An example of higher-order interaction discussed in the seminar: volatile compounds released by the plant modify the interaction between the herbivore and its parasitoid.</figcaption>
+</figure>
+
+[Watch the seminar on YouTube](https://www.youtube.com/live/vl_GB6WSo2c?si=0tdJNPU6P7EUeAMB&t=882) (in Spanish).
