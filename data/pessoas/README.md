@@ -116,6 +116,8 @@ projetos:
   seção de pesquisa do perfil, antes dos projetos.
 - Quem aparece em `equipe:` de um projeto ganha esse projeto na lista
   "Participa de" do próprio perfil (exceto a coordenação, que não tem essa lista).
+- `apoio:` lista, no mesmo formato de `links:`, os auxílios que financiam o
+  projeto; aparecem numa linha própria, depois de "Apoio:".
 - `premios:` marca teses e dissertações premiadas com um selo, ex.:
   `premios: [tese_ppg_ecologia]`. As chaves e os textos ficam em
   `data/i18n.yml` (`premios:`); para um prêmio novo, acrescente uma chave lá.

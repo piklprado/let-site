@@ -58,6 +58,7 @@ ocultar_publicacoes: {pt: "Ocultar publicações",     en: "Hide publications"}
 ver_projetos:     {pt: "Ver projetos",              en: "Show projects"}
 ocultar_projetos: {pt: "Ocultar projetos",          en: "Hide projects"}
 linhas_pesquisa:  {pt: "Linhas de pesquisa",        en: "Research lines"}
+apoio:            {pt: "Apoio",                     en: "Support"}
 outros_projetos:  {pt: "Outros projetos",           en: "Other projects"}
 
 # Rodapé

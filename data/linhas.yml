@@ -40,13 +40,60 @@
     resumo: "Em que condições sistemas de organismos interagentes produzem e mantêm a própria organização."
     descricao:
     imagem_legenda:    # legenda da imagem (opcional)
-    orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
+    orientacao: |
+      Esta linha toma o conceito de organismo como ponto de partida para explicações em biologia. Na ecologia, isso leva a perguntar como sistemas com muitos organismos em interação conseguem persistir. Nossa hipótese de trabalho, derivada da teoria da autonomia biológica, é que:
+
+      1. os fluxos termodinâmicos em redes ecológicas podem ser restringidos internamente pelas próprias interações ecológicas;
+      2. essas restrições se fecham sobre si mesmas;
+      3. esse fechamento contribui para a persistência do sistema.
+
+      Investigamos essa hipótese com uma equipe interdisciplinar de biólogos, filósofos e físicos. Hoje nos interessa saber o que muda em nossa compreensão de fenômenos ecológicos quando aplicamos conceitos da teoria da autonomia biológica, e como delinear, a partir daí, pesquisa empírica útil. Buscamos estudantes interessados em:
+
+      - aplicar a hipótese para descrever e analisar estudos de caso;
+      - desenvolver modelos matemáticos ou computacionais para explorar suas consequências para a persistência de sistemas ecológicos;
+      - propor e aplicar protocolos estatísticos para detectar interações de ordem superior e fechamento de restrições em séries temporais e outros dados de dinâmicas ecológicas;
+      - propor e executar experimentos que testem os efeitos do fechamento de restrições ou de sua disrupção;
+      - investigar as relações entre explicações organizacionais da persistência de sistemas ecológicos e sua heterogeneidade causal.
+
+      Antes de nos procurar, consulte esta bibliografia básica:
+
+      - **Abordagens organicistas modernas:** Baedke, J. (2025). *The organism*. Cambridge University Press. Ball, P. (2023). *How life works: a user's guide to the new biology*.
+      - **Teoria da autonomia biológica:** Moreno, Á. & Mossio, M. (2015). *Biological autonomy: a philosophical and theoretical enquiry*. Springer.
+      - **Fechamento de restrições:** Montévil, M. & Mossio, M. (2015). Biological organisation as closure of constraints. *Journal of Theoretical Biology*, 372, 179–191.
+      - **Fechamento de restrições e funcionalidade em ecossistemas:** Nunes-Neto, N., Moreno, A. & El-Hani, C. N. (2014). Function in ecology: an organizational approach. *Biology & Philosophy*, 29, 123–141.
+      - **Hipóteses organizacionais:** Dussault, A. C. & Bouchard, F. (2017). A persistence enhancing propensity account of ecological function to explain ecosystem evolution. *Synthese*, 194, 1115–1145.
+      - **Heterogeneidade causal:** Elliott-Graves, A. (2023). [*Ecological complexity*](https://www.cambridge.org/core/elements/abs/ecological-complexity/C057D3DC6E48B5760E204B0A09DDE178). Cambridge University Press.
+      - **Interações de ordem superior:** Billick, I. & Case, T. J. (1994). Higher order interactions in ecological communities: what are they and how can they be detected? *Ecology*, 75, 1529–1543. Kéfi, S. et al. (2012). More than a meal… integrating non-feeding interactions into food webs. *Ecology Letters*, 15, 291–300. González, C. G., Van Cauwelaert, E. M., Boyer, D., Perfecto, I., Vandermeer, J. & Benítez, M. (2021). High-order interactions maintain or enhance structural robustness of a coffee agroecosystem network. *Ecological Complexity*, 47, 100951.
+
   en:
     titulo: "Autonomy of ecological systems"
     resumo: "Under which conditions systems of interacting organisms produce and maintain their own organisation."
     descricao:
     imagem_legenda:
-    orientacao:
+    orientacao: |
+      This line takes the concept of organism as the starting point for explanations in biology. In ecology, this leads us to ask how systems of many interacting organisms manage to persist. Our working hypothesis, derived from the theory of biological autonomy, is that:
+
+      1. thermodynamic flows in ecological networks can be constrained internally by their own ecological interactions;
+      2. these constraints close upon themselves;
+      3. this closure contributes to the persistence of the system.
+
+      We investigate this hypothesis with an interdisciplinary team of biologists, philosophers and physicists. We currently want to know what changes in our understanding of ecological phenomena when we apply concepts from the theory of biological autonomy, and how to design useful empirical research from there. We are looking for students interested in:
+
+      - applying the hypothesis to describe and analyse case studies;
+      - developing mathematical or computational models to explore its consequences for the persistence of ecological systems;
+      - proposing and applying statistical protocols to detect higher-order interactions and closure of constraints in time series and other data on ecological dynamics;
+      - proposing and running experiments that test the effects of closure of constraints or of its disruption;
+      - investigating the relations between organizational explanations of the persistence of ecological systems and their causal heterogeneity.
+
+      Before contacting us, please read this core bibliography:
+
+      - **Modern organicist approaches:** Baedke, J. (2025). *The organism*. Cambridge University Press. Ball, P. (2023). *How life works: a user's guide to the new biology*.
+      - **Theory of biological autonomy:** Moreno, Á. & Mossio, M. (2015). *Biological autonomy: a philosophical and theoretical enquiry*. Springer.
+      - **Closure of constraints:** Montévil, M. & Mossio, M. (2015). Biological organisation as closure of constraints. *Journal of Theoretical Biology*, 372, 179–191.
+      - **Closure of constraints and functionality in ecosystems:** Nunes-Neto, N., Moreno, A. & El-Hani, C. N. (2014). Function in ecology: an organizational approach. *Biology & Philosophy*, 29, 123–141.
+      - **Organizational hypotheses:** Dussault, A. C. & Bouchard, F. (2017). A persistence enhancing propensity account of ecological function to explain ecosystem evolution. *Synthese*, 194, 1115–1145.
+      - **Causal heterogeneity:** Elliott-Graves, A. (2023). [*Ecological complexity*](https://www.cambridge.org/core/elements/abs/ecological-complexity/C057D3DC6E48B5760E204B0A09DDE178). Cambridge University Press.
+      - **Higher-order interactions:** Billick, I. & Case, T. J. (1994). Higher order interactions in ecological communities: what are they and how can they be detected? *Ecology*, 75, 1529–1543. Kéfi, S. et al. (2012). More than a meal… integrating non-feeding interactions into food webs. *Ecology Letters*, 15, 291–300. González, C. G., Van Cauwelaert, E. M., Boyer, D., Perfecto, I., Vandermeer, J. & Benítez, M. (2021). High-order interactions maintain or enhance structural robustness of a coffee agroecosystem network. *Ecological Complexity*, 47, 100951.
 
 - id: abundancia-diversidade
   aceita_estudantes: false

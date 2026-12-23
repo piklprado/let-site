@@ -54,7 +54,7 @@ pt:
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
-  pesquisa_atual: "Autoorganização e autonomia em comunidades e redes de interações ecológicas"
+  pesquisa_atual:
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
   bio: "Sou
@@ -90,7 +90,7 @@ en:
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
-  pesquisa_atual: "Self-organization and autonomy in ecological communities and interaction networks."
+  pesquisa_atual:
 
   # Breve trajetória acadêmica (opcional; aceita markdown)
   bio: "I have
@@ -136,14 +136,14 @@ projetos:
     inicio: 2024
     fim:
     financiamento: {pt: "FAPESP e CNPq", en: "FAPESP and CNPq"}
-    links:
+    apoio:             # aparece depois de "Apoio:"
       - rotulo: {pt: "Auxílio FAPESP: Individuando ecossistemas", en: "FAPESP grant: Individuating ecosystems"}
         url: "https://bv.fapesp.br/pt/auxilios/114157/individuando-ecossistemas-uma-abordagem-interdisciplinar-de-sua-organizacao-funcional-distintiva/"
       - rotulo: {pt: "INCT IN-TREE (FAPESP)", en: "INCT IN-TREE (FAPESP)"}
         url: "https://bv.fapesp.br/pt/auxilios/120475/instituto-nacional-de-ciencia-e-tecnologia-em-estudos-interdisciplinares-e-transdisciplinares-em-eco/"
     pt:
-      titulo: "Individuando ecossistemas: uma abordagem interdisciplinar de sua organização funcional distintiva"
-      resumo: "Investiga se a teoria da autonomia biológica permite individuar ecossistemas e atribuir funções a seus componentes. A hipótese é que a dependência mútua entre restrições bióticas e abióticas (fechamento de restrições), realizada por alças de interações não tróficas, define os limites do ecossistema e explica sua estabilidade, o que testamos com teoria, modelos e análises de dados."
+      titulo: "Individuação de sistemas ecológicos: um diálogo entre biologia, filosofia e física"
+      resumo: "Investiga se a teoria da autonomia biológica permite individuar ecossistemas e atribuir funções a seus componentes. A hipótese é que a dependência mútua entre restrições bióticas e abióticas (fechamento de restrições) define os limites do ecossistema e explica sua estabilidade; investigamos se interações de ordem superior atuam como essas restrições."
       descricao: |
         Ecossistemas são centrais na ecologia e na conservação, mas seus limites
         parecem difusos e porosos, ao contrário dos de um organismo. Este projeto
@@ -153,21 +153,13 @@ projetos:
         e os fatores abióticos atuam como restrições, isto é, como partes funcionais
         do sistema, e que a dependência mútua entre essas restrições (o fechamento
         de restrições) define os limites do ecossistema e explica sua estabilidade e
-        resiliência. Propomos que esse fechamento ocorra por alças de interações não
-        tróficas.
-
-        Os objetivos são (i) desenvolver uma descrição teórica da organização e dos
-        limites dos ecossistemas em termos de fechamento de restrições, como base
-        para uma teoria de funções ecológicas; (ii) propor critérios operacionais
-        para identificar esse fechamento em ecossistemas e redes de interações; e
-        (iii) testar, com modelos matemáticos e computacionais e análises de dados,
-        se o fechamento de restrições aumenta a persistência e a estabilidade dos
-        ecossistemas. O projeto reúne ecologia, filosofia e física numa colaboração
-        internacional, coordenada com Matteo Mossio (Université Paris 1
-        Panthéon-Sorbonne).
+        resiliência. Neste projeto, investigamos se interações de ordem superior
+        atuam como restrições em redes de interações ecológicas. O projeto reúne
+        ecologia, filosofia e física numa colaboração internacional, coordenada com
+        [Matteo Mossio](https://www.pantheonsorbonne.fr/page-perso/matteo.mossio%40) (Université Paris 1 Panthéon-Sorbonne).
     en:
-      titulo: "Individuating ecosystems: an interdisciplinary approach to their distinctive functional organisation"
-      resumo: "Asks whether the theory of biological autonomy makes it possible to individuate ecosystems and ascribe functions to their components. Our hypothesis is that the mutual dependence among biotic and abiotic constraints (closure of constraints), realised by loops of non-trophic interactions, defines ecosystem boundaries and explains their stability, which we test with theory, models and data analyses."
+      titulo: "Individuation of ecological systems: a dialogue between biology, philosophy and physics"
+      resumo: "Asks whether the theory of biological autonomy makes it possible to individuate ecosystems and ascribe functions to their components. Our hypothesis is that the mutual dependence among biotic and abiotic constraints (closure of constraints) defines ecosystem boundaries and explains their stability; we investigate whether higher-order interactions act as such constraints."
       descricao: |
         Ecosystems are central to ecology and conservation, yet their boundaries
         look fuzzy and porous, unlike those of an organism. This project asks
@@ -177,18 +169,11 @@ projetos:
         biodiversity and abiotic factors act as constraints, that is, as functional
         parts of the system, and that the mutual dependence among these constraints
         (closure of constraints) defines the ecosystem's boundaries and explains its
-        stability and resilience. We propose that this closure is realised by loops
-        of non-trophic interactions.
-
-        The aims are (i) to develop a theoretical account of the organisation and
-        boundaries of ecosystems in terms of closure of constraints, as a basis for
-        a theory of ecological functions; (ii) to propose operational criteria to
-        identify such closure in ecosystems and interaction networks; and (iii) to
-        test, with mathematical and computational models and data analyses, whether
-        closure of constraints increases the persistence and stability of
-        ecosystems. The project brings together ecology, philosophy and physics in
-        an international collaboration, coordinated with Matteo Mossio (Université
-        Paris 1 Panthéon-Sorbonne).
+        stability and resilience. In this project, we investigate whether
+        higher-order interactions act as constraints in ecological interaction
+        networks. The project brings together ecology, philosophy and physics in an
+        international collaboration, coordinated with [Matteo Mossio](https://www.pantheonsorbonne.fr/page-perso/matteo.mossio%40)
+        (Université Paris 1 Panthéon-Sorbonne).
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai

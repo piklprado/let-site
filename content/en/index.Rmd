@@ -72,7 +72,7 @@ researchers, as well as collaborations with other research groups.
 
 1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
 2. **Meet our current team** on the [People](`r url("people")`) page.
-3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question.
+3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question within one of the lines currently accepting students.
 :::
 :::
 

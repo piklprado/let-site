@@ -229,12 +229,13 @@ ancora <- function(pr) paste0(url("research"), "#", pr$id)
 tit_md <- function(x) md(x, inline = TRUE)
 
 # Links do projeto (ex.: texto completo da tese), como setas
+# Links do projeto e, numa linha própria iniciada por "Apoio:", os do campo apoio:
 links_projeto <- function(pr, classe = "projeto-links") {
-  links <- pr$links %||% list()
-  if (!length(links)) return("")
-  h(sprintf('<p class="%s">', classe),
-    h(sapply(links, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo))))),
-    '</p>')
+  um <- function(ls) h(sapply(ls, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo)))))
+  out <- ""
+  if (length(pr$links)) out <- h(out, sprintf('<p class="%s">', classe), um(pr$links), '</p>')
+  if (length(pr$apoio)) out <- h(out, sprintf('<p class="%s projeto-apoio"><span class="rotulo">%s:</span> ', classe, tr("apoio")), um(pr$apoio), '</p>')
+  out
 }
 
 cartao_projeto <- function(pr) {
