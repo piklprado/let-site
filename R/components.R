@@ -377,7 +377,7 @@ item_linha <- function(pr) {
             if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
             if (!is.null(pr$financiamento)) esc(escolhe(pr$financiamento)),
             if (!pr$encerrado) sprintf('<span class="selo">%s</span>', tr("em_andamento")))
-  h(sprintf('<li class="lp%s" id="%s">', if (length(subs)) " lp-com-subs" else "", pr$id),
+  h(sprintf('<li class="lp%s" id="%s">', if (length(subs)) " lp-com-subs" else "", pr$id_html %||% pr$id),
     sprintf('<p class="lp-titulo"%s>%s</p>', attr_lang(titulo), tit_md(titulo)),
     sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")),
     selos_premio(pr),
@@ -437,7 +437,14 @@ linhas <- function(outros = TRUE) {
   out <- ""
   for (l in .site$linhas) {
     prs <- Filter(function(pr) l$id %in% linhas_do_projeto(pr), principais)
-    out <- h(out, quadro_linha(l, prs))
+    # subprojeto que declara também outra linha, além da do pai, aparece nela por conta própria
+    extras <- Filter(function(pr) {
+      if (is.null(pr$dentro_de) || !(l$id %in% linhas_do_projeto(pr))) return(FALSE)
+      pai <- .site$projetos[[pr$dentro_de]]
+      is.null(pai) || !(l$id %in% linhas_do_projeto(pai))
+    }, .site$projetos)
+    extras <- lapply(extras, function(pr) { pr$id_html <- paste0(pr$id, "--", l$id); pr })
+    out <- h(out, quadro_linha(l, c(prs, extras)))
   }
   sem <- Filter(function(pr) !any(linhas_do_projeto(pr) %in% ids_linhas), principais)
   for (pr in sem) if (!is.null(pr$linha))

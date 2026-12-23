@@ -252,6 +252,7 @@ bloco_projeto_perfil <- function(pr) {
   subs <- subprojetos(pr$id)
   meta <- c(if (!is.null(pai)) sprintf('%s <a href="%s">%s</a>', tr("subprojeto_de"), ancora(pai), tit_md(campo(pai, "titulo"))),
             if (nzchar(periodo_projeto(pr))) esc(periodo_projeto(pr)),
+            if (!is.null(pr$financiamento)) esc(escolhe(pr$financiamento)),
             if (pr$encerrado) sprintf('<span class="selo selo-neutro">%s</span>', tr("encerrado")))
   h('<div class="perfil-projeto">',
     sprintf('<h3%s><a href="%s">%s</a></h3>', attr_lang(titulo), ancora(pr), tit_md(titulo)),

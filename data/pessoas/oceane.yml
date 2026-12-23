@@ -111,7 +111,7 @@ publicacoes:
 projetos:
   - id: ecosisteme-indiv
     linha: [autonomia, epistemicos]
-    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    dentro_de: individuando-ecossistemas
     inicio: 2024           # ano de início
     fim:               # ano de término (vazio = em andamento)
     destaque: true    # true = pode aparecer na página inicial

@@ -37,13 +37,13 @@
     - ""
   pt:
     titulo: "Autonomia de sistemas ecológicos"
-    resumo: "Em que condições redes de interações ecológicas e ecossistemas produzem e mantêm a própria organização, à luz da teoria da autonomia biológica."
+    resumo: "Em que condições sistemas de organismos interagentes produzem e mantêm a própria organização."
     descricao:
     imagem_legenda:    # legenda da imagem (opcional)
     orientacao:        # texto da caixa "Aceitando orientações": a linha e os projetos que aceita
   en:
     titulo: "Autonomy of ecological systems"
-    resumo: "Under which conditions ecological interaction networks and ecosystems produce and maintain their own organisation, in the light of the theory of biological autonomy."
+    resumo: "Under which conditions systems of interacting organisms produce and maintain their own organisation."
     descricao:
     imagem_legenda:
     orientacao:

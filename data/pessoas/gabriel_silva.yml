@@ -108,7 +108,7 @@ publicacoes:
 # a partir de "- id:". Guia: data/pessoas/README.md#projetos-de-pesquisa
 projetos:
   - id: gabriel-silva-graduacao
-    dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
+    dentro_de: individuando-ecossistemas
     linha: autonomia
     inicio: 2025
     fim:
