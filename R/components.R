@@ -220,6 +220,7 @@ periodo_projeto <- function(pr) {
   ini <- pr$inicio %||% NULL; fim <- pr$fim %||% NULL
   if (is.null(ini) && is.null(fim)) return("")
   if (is.null(ini)) return(as.character(fim))      # só o ano de conclusão (ex.: defesa)
+  if (identical(as.character(ini), as.character(fim))) return(as.character(fim))  # 2012–2012 -> 2012
   paste0(ini, "–", fim %||% "")
 }
 

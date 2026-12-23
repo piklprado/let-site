@@ -100,3 +100,21 @@ en:
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
+
+# ---------------- Projetos de pesquisa ----------------
+projetos:
+  - id: murilo-sads-software
+    dentro_de: pacote-sads
+    inicio: 2011
+    fim: 2012
+    area: {pt: "Treinamento técnico", en: "Technical training"}
+    financiamento: {pt: "Bolsa FAPESP", en: "FAPESP fellowship"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Treinamento Técnico", en: "FAPESP Technical Training fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/134601/um-protocolo-para-ajuste-e-selecao-de-modelos-de-abundancia-de-especies/"
+    pt:
+      titulo: "Desenvolvimento de software"
+      resumo: "Criação da versão operacional do pacote sads: funções de probabilidade, de ajuste por máxima verossimilhança e de diagnóstico gráfico (gráficos de oitavas, de abundância relativa, pp-plots e qq-plots) para modelos de distribuição de abundância de espécies, programadas no padrão S4 e preparadas para publicação no CRAN."
+    en:
+      titulo: "Software development"
+      resumo: "Built the first working version of the sads package: probability functions, maximum-likelihood fitting functions and graphical diagnostics (octave plots, rank-abundance plots, pp-plots and qq-plots) for species abundance distribution models, written in S4 and prepared for release on CRAN."
