@@ -36,7 +36,7 @@ site:
 
   # Links que aparecem no rodapé (deixe vazio para ocultar)
   redes:
-    github: ""
+    github: "https://github.com/piklprado/let-site"
     bluesky: ""
     youtube: ""
     instagram: ""

@@ -26,5 +26,6 @@ The log of a product is a sum, and sums of many random terms tend towards
 the normal distribution. That is why population size looks bell-shaped on
 a log scale.
 
-See the full tutorials under [Resources](`r url("resources")`) and meet the
-team on the [People](`r url("people")`) page.
+See more tutorials and teaching materials under [Resources](`r url("resources")`)
+and meet the team on the [People](`r url("people")`) page. To see how the
+site is built, visit its [GitHub repository](https://github.com/piklprado/let-site).

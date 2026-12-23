@@ -27,5 +27,6 @@ O logaritmo de um produto é uma soma, e somas de muitos termos aleatórios
 tendem à normal. Por isso o tamanho populacional, na escala logarítmica,
 tem cara de sino.
 
-Veja os tutoriais completos em [Recursos](`r url("resources")`) e conheça a
-equipe em [Pessoas](`r url("people")`).
+Veja mais tutoriais e materiais didáticos em [Recursos](`r url("resources")`)
+e conheça a equipe em [Pessoas](`r url("people")`). Para conhecer a
+estrutura do site, visite seu [repositório no GitHub](https://github.com/piklprado/let-site).
