@@ -22,7 +22,7 @@ categoria: [mestrado]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2004
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
 fim: 2008
@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes:      # http://lattes.cnpq.br/...
+  lattes: "http://lattes.cnpq.br/2146038741432373"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Pesquisadora"
+  vinculo_atual: "Analista"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -77,7 +77,7 @@ en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "Researcher"
+  vinculo_atual: "Analyst"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".

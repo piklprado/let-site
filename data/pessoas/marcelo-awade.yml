@@ -22,7 +22,7 @@ categoria: [doutorado]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2012
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
 fim: 2016
@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes:      # http://lattes.cnpq.br/...
+  lattes: "http://lattes.cnpq.br/2362070789499341"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Consultor autônomo"
+  vinculo_atual: "Analista ambiental"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -70,14 +70,14 @@ pt:
     - "Bacharelado (2004) e licenciatura (2007) em Ciências Biológicas, USP"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "São Paulo, Brasil"
+  destino: "Secretaria de Meio Ambiente, Clima e Sustentabilidade do Pará (SEMAS), Brasil"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "Independent consultant"
+  vinculo_atual: "Environmental analyst"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -97,7 +97,7 @@ en:
     - "BSc (2004) and teaching degree (2007) in Biological Sciences, USP"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "São Paulo, Brazil"
+  destino: "Pará State Department of Environment, Climate and Sustainability (SEMAS), Brazil"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

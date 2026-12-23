@@ -22,7 +22,7 @@ categoria: [mestrado]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2017
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
 fim: 2019

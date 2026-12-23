@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes: "https://busca-cv-lattes.cnpq.br/curriculo/6341878788796141"
+  lattes: "http://lattes.cnpq.br/6341878788796141"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario

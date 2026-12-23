@@ -22,7 +22,7 @@ categoria: [doutorado]
 ordem:
 
 # Ano de entrada no laboratório, ex.: 2024
-inicio:
+inicio: 2021
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
 fim: 2025
@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes:      # http://lattes.cnpq.br/...
+  lattes: "http://lattes.cnpq.br/1737613156850036"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
