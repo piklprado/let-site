@@ -98,7 +98,7 @@ Blocos podem ser aninhados; cada `:::` fecha o último aberto.
    use `destaque: true` no projeto, na ficha do responsável (até 4 aparecem).
 4. **Atualizações**: `ultimas_postagens(3)` mostra os últimos posts.
 5. **Estudantes e colaboração** (`.bloco-colab`): a lista numerada vira os
-   passos. O botão "Faça parte" do topo leva até aqui (`#colaboracao`).
+   passos. O botão "Faça parte" do topo abre esta caixa (`<details id="colaboracao">`).
 6. **Galeria**: `galeria(...)` mostra até 6 fotos de `data/galeria.yml`.
    Com a lista vazia, a seção inteira (inclusive o título) não aparece.
 

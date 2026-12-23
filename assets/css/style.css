@@ -506,3 +506,15 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 /* Cartão de recurso apontado por link (…/recursos/#sads) */
 .recurso { scroll-margin-top: 6rem; }
 .recurso:target { box-shadow: 0 0 0 2px var(--tom-borda); }
+
+/* "Faça parte": botão do topo da página inicial que abre a caixa de colaboração */
+.faca-parte { margin-top: 1.6rem; }
+.faca-parte > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: .5rem; }
+.faca-parte > summary::-webkit-details-marker { display: none; }
+.faca-parte > summary::after { content: "+"; font-size: 1.1rem; line-height: 1; }
+.faca-parte[open] > summary::after { content: "−"; }
+.faca-parte > .bloco-colab { margin-top: .6rem; }
+.faca-parte > .bloco-colab > h2 { margin-top: .3rem; }
+.colab-foto { margin: 1.2rem 0 0; }
+.colab-foto img { display: block; width: 100%; height: auto; border-radius: var(--raio); }
+.colab-foto figcaption { font-size: .88rem; line-height: 1.5; margin-top: .5rem; color: var(--tinta); }

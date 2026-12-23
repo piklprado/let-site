@@ -30,7 +30,28 @@ procedimentos e instrumentos. Buscamos compreender a rede chamada
 lugar. E queremos produzir conhecimento científico sem abrir mão da reflexão
 crítica sobre o que fazemos.
 
-[Conheça a pesquisa](`r url("research")`){.botao} [Faça parte](#colaboracao){.botao .botao-sec}
+<details class="faca-parte" id="colaboracao">
+<summary class="botao">Faça parte</summary>
+<div class="bloco-colab">
+
+[Estudantes e colaboração]{.sobretitulo}
+
+## Participe do LET
+
+Recebemos estudantes de iniciação científica, mestrado e doutorado, pesquisadores de pós-doutorado, além
+da colaboração com outros grupos de pesquisa.
+
+1. **Conheça as linhas de pesquisa** e os projetos na página de [Pesquisa](`r url("research")`).
+2. **Conheça nossa equipe atual** na página de [Pessoas](`r url("people")`). 
+3. **Converse com a coordenação** (`r pessoa("paulo-inacio-prado")`) e traga uma ideia de pergunta dentro de uma das linhas que estão aceitando orientações.
+
+<figure class="colab-foto">
+<img src="`r asset("img/home/letiro-2012.jpg")`" alt="Nove integrantes do LET posando num quiosque de madeira na Reserva de Itirapina, em 2012" loading="lazy" width="1000" height="750">
+<figcaption>Primeiro Workshop do LET, Reserva de Itirapina, 2012. De cima para baixo e da esquerda para a direita: <a href="`r url_pessoa("andre-chalom")`">André Chalom</a>, <a href="`r url_pessoa("paula-conde")`">Paula Condé</a>, <a href="`r url_pessoa("sara-mortara")`">Sara Mortara</a>, <a href="`r url_pessoa("camila-mandai")`">Camila Mandai</a>, <a href="`r url_pessoa("renato-lima")`">Renato Lima</a>, <a href="`r url_pessoa("marcelo-awade")`">Marcelo Awade</a>, <a href="`r url_pessoa("camila-castanho")`">Camila Castanho</a>, <a href="`r url_pessoa("paulo-inacio-prado")`">Paulo Prado</a>, <a href="`r url_pessoa("rodolpho-rodrigues")`">Rodolpho Rodrigues</a>.</figcaption>
+</figure>
+
+</div>
+</details>
 :::
 
 ::: {.hero-lado}
@@ -57,8 +78,7 @@ destaques()
 ```
 :::
 
-::: {.secao .secao-dupla}
-::: {.bloco-blog}
+::: {.secao .bloco-blog}
 [Blog]{.sobretitulo}
 
 ## Atualizações
@@ -66,20 +86,6 @@ destaques()
 ```{r}
 ultimas_postagens(3)
 ```
-:::
-
-::: {.bloco-colab #colaboracao}
-[Estudantes e colaboração]{.sobretitulo}
-
-## Participe do LET
-
-Recebemos estudantes de iniciação científica, mestrado e doutorado, pesquisadores de pós-doutorado, além
-da colaboração com outros grupos de pesquisa.
-
-1. **Conheça as linhas de pesquisa** e os projetos na página de [Pesquisa](`r url("research")`).
-2. **Conheça nossa equipe atual** na página de [Pessoas](`r url("people")`). 
-3. **Converse com a coordenação** (`r pessoa("paulo-inacio-prado")`) e traga uma ideia de pergunta dentro de uma das linhas que estão aceitando orientações.
-:::
 :::
 
 ```{r}

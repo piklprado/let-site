@@ -24,7 +24,28 @@ procedures, and tools. We seek to understand the network known as
 within it. And we want to produce scientific knowledge while keeping a
 critical eye on our own work.
 
-[Explore our research](`r url("research")`){.botao} [Join us](#colaboracao){.botao .botao-sec}
+<details class="faca-parte" id="colaboracao">
+<summary class="botao">Join us</summary>
+<div class="bloco-colab">
+
+[Students and collaboration]{.sobretitulo}
+
+## Join LET
+
+We welcome undergraduate, master's and PhD students and postdoctoral
+researchers, as well as collaborations with other research groups.
+
+1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
+2. **Meet our current team** on the [People](`r url("people")`) page.
+3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question within one of the lines currently accepting students.
+
+<figure class="colab-foto">
+<img src="`r asset("img/home/letiro-2012.jpg")`" alt="Nine LET members posing in a wooden gazebo at the Itirapina Reserve, 2012" loading="lazy" width="1000" height="750">
+<figcaption>First LET Workshop, Itirapina Reserve, 2012. Top to bottom, left to right: <a href="`r url_pessoa("andre-chalom")`">André Chalom</a>, <a href="`r url_pessoa("paula-conde")`">Paula Condé</a>, <a href="`r url_pessoa("sara-mortara")`">Sara Mortara</a>, <a href="`r url_pessoa("camila-mandai")`">Camila Mandai</a>, <a href="`r url_pessoa("renato-lima")`">Renato Lima</a>, <a href="`r url_pessoa("marcelo-awade")`">Marcelo Awade</a>, <a href="`r url_pessoa("camila-castanho")`">Camila Castanho</a>, <a href="`r url_pessoa("paulo-inacio-prado")`">Paulo Prado</a>, <a href="`r url_pessoa("rodolpho-rodrigues")`">Rodolpho Rodrigues</a>.</figcaption>
+</figure>
+
+</div>
+</details>
 :::
 
 ::: {.hero-lado}
@@ -51,8 +72,7 @@ destaques()
 ```
 :::
 
-::: {.secao .secao-dupla}
-::: {.bloco-blog}
+::: {.secao .bloco-blog}
 [Blog]{.sobretitulo}
 
 ## Updates
@@ -60,20 +80,6 @@ destaques()
 ```{r}
 ultimas_postagens(3)
 ```
-:::
-
-::: {.bloco-colab #colaboracao}
-[Students and collaboration]{.sobretitulo}
-
-## Join LET
-
-We welcome undergraduate, master's and PhD students and postdoctoral
-researchers, as well as collaborations with other research groups.
-
-1. **Browse our research lines** and projects on the [Research](`r url("research")`) page.
-2. **Meet our current team** on the [People](`r url("people")`) page.
-3. **Talk to the lab PI** (`r pessoa("paulo-inacio-prado")`) and bring an idea for a question within one of the lines currently accepting students.
-:::
 :::
 
 ```{r}
