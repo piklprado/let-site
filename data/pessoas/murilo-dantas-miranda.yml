@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual:
+  vinculo_atual: Pesquisador pos-doc
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -71,14 +71,14 @@ pt:
     - "Bacharelado em Ciências Biológicas, UEFS (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: Universidade Federal do Sul da Bahia (UFSB)
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual:
+  vinculo_atual: Postdoctoral researcher
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -99,7 +99,7 @@ en:
     - "BSc in Biological Sciences, UEFS (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: Federal University of South Bahia, Brasil
 
 # ---------------- Projetos de pesquisa ----------------
 projetos:
