@@ -65,7 +65,9 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Doutorado em Zoologia"
+    - "Doutorado em Zoologia, UFPR (2011)"
+    - "Mestrado em Zoologia, UFPR (2007)"
+    - "Graduação em Ciências Biológicas, UFSC (2003)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "Socioambiental Consultores Associados"
@@ -90,7 +92,9 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Zoology"
+    - "PhD in Zoology, Federal University of Paraná (2011)"
+    - "MSc in Zoology, Federal University of Paraná (2007)"
+    - "BSc in Biological Sciences, Federal University of Santa Catarina (2003)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "Socioambiental Consultores Associados"

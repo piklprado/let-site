@@ -25,7 +25,7 @@ ordem:
 inicio: 2010
 
 # Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
-fim: 2012
+fim: 2015
 
 # Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
 status: "ex"
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Doutorado"
+  vinculo_atual: "Pesquisadora de pós-doutorado"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -65,17 +65,20 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Bacharelado em Ciências Moleculares, USP. Trabalho de conclusão de curso no LET (2010–2012), sob orientação de Paulo Inácio Prado"
+    - "Doutorado em Ciências Oceânicas e da Terra, University of Southampton, Reino Unido (2019)"
+    - "Mestrado em Biologia Evolutiva, Universidade de Groningen (Países Baixos) e Universidade de Montpellier II (França) (2014)"
+    - "Bacharelado em Ciências Biológicas, USP (2015), sob orientação de Paulo Inácio Prado"
+    - "Bacharelado em Ciências Moleculares, USP (2012). Trabalho de conclusão de curso no LET (2010–2012), sob orientação de Paulo Inácio Prado"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "University of Southampton"
+  destino: "Universidade de Oldenburg, Alemanha"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "PhD"
+  vinculo_atual: "Postdoctoral researcher"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -90,10 +93,13 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "BSc in Molecular Sciences, USP. Undergraduate thesis at LET (2010–2012), supervised by Paulo Inácio Prado"
+    - "PhD in Ocean and Earth Science, University of Southampton, UK (2019)"
+    - "MSc in Evolutionary Biology, University of Groningen (Netherlands) and University of Montpellier II (France) (2014)"
+    - "BSc in Biological Sciences, USP (2015), supervised by Paulo Inácio Prado"
+    - "BSc in Molecular Sciences, USP (2012). Undergraduate thesis at LET (2010–2012), supervised by Paulo Inácio Prado"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "University of Southampton"
+  destino: "University of Oldenburg, Germany"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

@@ -84,6 +84,10 @@ cartao_pessoa <- function(p) {
     '</span></a></li>')
 }
 
+# O cartão inteiro já é um link: um <a> dentro dele quebraria o cartão no
+# navegador. Mantém o texto e tira só a marcação do link.
+sem_links <- function(html) gsub("</?a\\b[^>]*>", "", html, perl = TRUE)
+
 # Resumo da pesquisa no cartão da equipe: vem dos projetos da própria ficha.
 # Um projeto: título + resumo. Vários: os títulos (até 3).
 resumo_pesquisa_cartao <- function(slug) {
@@ -93,7 +97,7 @@ resumo_pesquisa_cartao <- function(slug) {
   if (length(prs) == 1) {
     t <- campo(prs[[1]], "titulo"); r <- campo(prs[[1]], "resumo")
     return(h(sprintf('<span class="pessoa-pesquisa"%s>%s</span>', attr_lang(t), tit_md(t)),
-             if (!is.null(r)) sprintf('<span class="pessoa-resumo"%s>%s</span>', attr_lang(r), md(r, inline = TRUE)) else ""))
+             if (!is.null(r)) sprintf('<span class="pessoa-resumo"%s>%s</span>', attr_lang(r), sem_links(md(r, inline = TRUE))) else ""))
   }
   tit <- vapply(utils::head(prs, 3), function(pr) tit_md(campo(pr, "titulo")), "")
   extra <- if (length(prs) > 3) sprintf(" +%d", length(prs) - 3) else ""

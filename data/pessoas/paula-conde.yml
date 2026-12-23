@@ -65,7 +65,8 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Mestrado em Ecologia"
+    - "Mestrado em Ecologia, USP (2012)"
+    - "Bacharelado e licenciatura em Ciências Biológicas, UFSC (2008)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "CENAP/ICMBio"
@@ -90,7 +91,8 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "MSc in Ecology"
+    - "MSc in Ecology, USP (2012)"
+    - "BSc and teaching degree in Biological Sciences, Federal University of Santa Catarina (2008)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "CENAP/ICMBio"

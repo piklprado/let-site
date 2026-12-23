@@ -38,7 +38,7 @@ email:
 
 # Links do perfil (deixe vazio o que não usar)
 links:
-  lattes: https://busca-cv-lattes.cnpq.br/curriculo/6341878788796141     # http://lattes.cnpq.br/...
+  lattes: "https://busca-cv-lattes.cnpq.br/curriculo/6341878788796141"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Bolsista CNPq SET-A"
+  vinculo_atual: "Bolsista CNPq (SET-A)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -67,16 +67,17 @@ pt:
   formacao:
     - "Doutorado em Ecologia, USP (2016)"
     - "Mestrado em Ecologia, USP (2011)"
+    - "Bacharelado em Ciências Biológicas, Universidade Federal de Alfenas (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "Centro Nacional de Pesquisa e Conservação de Aves Silvestres - ICMBIO"
+  destino: "Centro Nacional de Pesquisa e Conservação de Aves Silvestres, ICMBio"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "Fellow CNPq SET-A"
+  vinculo_atual: "CNPq research fellow (SET-A)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -91,11 +92,12 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Ecology USP (2016)"
-    - "Msc in Ecology USP (2011)"
+    - "PhD in Ecology, USP (2016)"
+    - "MSc in Ecology, USP (2011)"
+    - "BSc in Biological Sciences, Federal University of Alfenas (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "Centro Nacional de Pesquisa e Conservação de Aves Silvestres - ICMBIO"
+  destino: "National Center for Research and Conservation of Wild Birds, ICMBio"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

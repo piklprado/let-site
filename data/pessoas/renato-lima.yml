@@ -42,7 +42,7 @@ links:
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
-  site:        # página pessoal
+  site: "https://lerf.eco.br/capa.asp?e=229"
   cv:          # link para o currículo em PDF
 
 # ---------------- Português ----------------
@@ -66,7 +66,9 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Doutorado em Ecologia (IB-USP)"
+    - "Doutorado em Ecologia, USP (2013)"
+    - "Mestrado em Recursos Florestais, ESALQ-USP (2007)"
+    - "Graduação em Ecologia, UNESP (2003)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "ESALQ-USP"
@@ -92,7 +94,9 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Ecology (IB-USP)"
+    - "PhD in Ecology, USP (2013)"
+    - "MSc in Forest Resources, ESALQ-USP (2007)"
+    - "BSc in Ecology, UNESP (2003)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "ESALQ-USP"

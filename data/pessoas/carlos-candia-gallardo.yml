@@ -42,7 +42,7 @@ links:
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
-  site:        # página pessoal
+  site: "https://candiagallardo.github.io/"
   cv:          # link para o currículo em PDF
 
 # ---------------- Português ----------------
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Doutor em Ecologia (USP)"
+  vinculo_atual: "Consultor ambiental"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -66,6 +66,8 @@ pt:
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
     - "Doutorado em Ecologia, USP (2017)"
+    - "Mestrado em Ecologia, USP (2011)"
+    - "Bacharelado em Ciências Biológicas, USP (2005)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "Departamento de Fisiologia, IB-USP"
@@ -75,7 +77,7 @@ en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "PhD in Ecology (USP)"
+  vinculo_atual: "Environmental consultant"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -91,6 +93,8 @@ en:
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
     - "PhD in Ecology, USP (2017)"
+    - "MSc in Ecology, USP (2011)"
+    - "BSc in Biological Sciences, USP (2005)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "Department of Physiology, IB-USP"

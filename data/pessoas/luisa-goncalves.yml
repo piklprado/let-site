@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual:
+  vinculo_atual: "Coordenadora de gestão de resíduos"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -65,17 +65,18 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - ""
+    - "Mestrado em Ecologia, USP (2017). Orientador: Alexandre Adalardo de Oliveira; coorientador: Paulo Inácio Prado"
+    - "Bacharelado e licenciatura em Ciências Biológicas, USP (2015)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: "Cidade de Vaudreuil-Dorion, Quebec, Canadá"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual:
+  vinculo_atual: "Waste management coordinator"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -90,10 +91,11 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - ""
+    - "MSc in Ecology, USP (2017). Advisor: Alexandre Adalardo de Oliveira; co-advisor: Paulo Inácio Prado"
+    - "BSc and teaching degree in Biological Sciences, USP (2015)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino:
+  destino: "City of Vaudreuil-Dorion, Quebec, Canada"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

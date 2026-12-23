@@ -65,10 +65,12 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Doutorado em Ecologia"
+    - "Doutorado em Ecologia, USP (2016)"
+    - "Mestrado em Ecologia e Conservação da Biodiversidade, UESC (2011)"
+    - "Bacharelado e licenciatura em Ciências Biológicas, ESALQ-USP (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "reGreen"
+  destino: "[re.green](https://re.green/time/sara-mortara/), Brasil"
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
@@ -90,10 +92,12 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Ecology"
+    - "PhD in Ecology, USP (2016)"
+    - "MSc in Ecology and Biodiversity Conservation, State University of Santa Cruz (2011)"
+    - "BSc and teaching degree in Biological Sciences, ESALQ-USP (2009)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "reGreen"
+  destino: "[re.green](https://re.green/time/sara-mortara/), Brazil"
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

@@ -42,7 +42,7 @@ links:
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
-  site:        # página pessoal
+  site: "https://prodmais.unifesp.br/profile.php?lattesID=6667369800261150"
   cv:          # link para o currículo em PDF
 
 # ---------------- Português ----------------
@@ -65,7 +65,9 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - "Doutorado em Ecologia (LET-USP)"
+    - "Doutorado em Ecologia, USP (2012)"
+    - "Mestrado em Biologia Comparada, FFCLRP-USP (2005)"
+    - "Bacharelado (2002) e licenciatura (2004) em Ciências Biológicas, FFCLRP-USP"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "UNIFESP, campus Diadema"
@@ -90,7 +92,9 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - "PhD in Ecology (LET-USP)"
+    - "PhD in Ecology, USP (2012)"
+    - "MSc in Comparative Biology, FFCLRP-USP (2005)"
+    - "BSc (2002) and teaching degree (2004) in Biological Sciences, FFCLRP-USP"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino: "UNIFESP, Diadema campus"

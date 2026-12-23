@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Doutorando em Ecologia (USP)"
+  vinculo_atual: "Doutor em Ecologia (USP)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -65,7 +65,9 @@ pt:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
-    - ""
+    - "Doutorado em Ecologia, USP (2025)"
+    - "Bacharelado em Gestão Ambiental, ESALQ-USP (2009)"
+    - "Bacharelado e licenciatura em Ciências Biológicas, USP (2002)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
@@ -75,7 +77,7 @@ en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "PhD student in Ecology (USP)"
+  vinculo_atual: "PhD in Ecology (USP)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -90,7 +92,9 @@ en:
   # Formação, um título por linha, do mais recente ao mais antigo
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
-    - ""
+    - "PhD in Ecology, USP (2025)"
+    - "BSc in Environmental Management, ESALQ-USP (2009)"
+    - "BSc and teaching degree in Biological Sciences, USP (2002)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:

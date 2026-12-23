@@ -66,6 +66,8 @@ pt:
   # ex.: - "Mestrado em Ecologia, USP (2022)"
   formacao:
     - "Doutorado em Ecologia, USP (2026)"
+    - "Mestrado em Ecologia, UFRGS (2019)"
+    - "Bacharelado em Ciências Biológicas, UFRGS (2016)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
@@ -91,6 +93,8 @@ en:
   # ex.: - "MSc in Ecology, USP (2022)"
   formacao:
     - "PhD in Ecology, USP (2026)"
+    - "MSc in Ecology, Federal University of Rio Grande do Sul (2019)"
+    - "BSc in Biological Sciences, Federal University of Rio Grande do Sul (2016)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
   destino:
