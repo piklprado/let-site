@@ -1,0 +1,23 @@
+---
+title: "Workshop na UNAM: ajuste de modelos de distribuição de abundância de espécies"
+date: 2026-09-21
+autores: [paulo-inacio-prado]
+resumo: "Paulo Inácio Prado ministrou no Instituto de Ecología da UNAM um workshop sobre ajuste de modelos de distribuição de abundância de espécies. Slides e tutoriais estão disponíveis on-line."
+tags: [ensino, métodos]
+---
+
+Paulo Inácio Prado ministrou o workshop "Ajustes de distribuciones de
+abundancia de especies" no Instituto de Ecología da UNAM, na Cidade do
+México. O programa teve três partes:
+
+1. introdução: história, motivação, teoria e conceitos;
+2. ajuste de modelos pelo método da verossimilhança;
+3. ajuste a dados de frequência em classes de abundância ou de cobertura.
+
+<figure class="post-figura">
+<img src="ajuste_ls.png" alt="Histograma das abundâncias de mariposas em oitavas, com as probabilidades previstas por duas distribuições logsérie">
+<figcaption>Da aula de ajustes: abundâncias de mariposas em classes de abundância (oitavas) e as probabilidades previstas por duas distribuições logsérie, com α = 40 (azul) e α = 200 (vermelho). Ajustar o modelo é buscar os valores de parâmetros que atribuem a maior probabilidade aos dados.</figcaption>
+</figure>
+
+Todo o material do curso, com slides e tutoriais (em espanhol), está no
+[site do workshop](https://piklprado.github.io/sads_UNAM/).

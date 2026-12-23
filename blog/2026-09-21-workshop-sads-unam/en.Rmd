@@ -1,0 +1,23 @@
+---
+title: "Workshop at UNAM: fitting species abundance distribution models"
+date: 2026-09-21
+autores: [paulo-inacio-prado]
+resumo: "Paulo Inácio Prado taught a workshop at UNAM's Instituto de Ecología on fitting species abundance distribution models. Slides and tutorials are available online."
+tags: [teaching, methods]
+---
+
+Paulo Inácio Prado taught the workshop "Ajustes de distribuciones de
+abundancia de especies" at the Instituto de Ecología, UNAM, in Mexico
+City. The programme had three parts:
+
+1. introduction: history, motivation, theory and concepts;
+2. fitting models by maximum likelihood;
+3. fitting to frequency data in abundance or cover classes.
+
+<figure class="post-figura">
+<img src="ajuste_ls.png" alt="Histogram of moth abundances in octaves, with the probabilities predicted by two log-series distributions">
+<figcaption>From the lecture on model fitting: moth abundances in abundance classes (octaves) and the probabilities predicted by two log-series distributions, with α = 40 (blue) and α = 200 (red). Fitting the model means finding the parameter values that assign the highest probability to the data.</figcaption>
+</figure>
+
+All course materials, including slides and tutorials (in Spanish), are on
+the [workshop website](https://piklprado.github.io/sads_UNAM/).
