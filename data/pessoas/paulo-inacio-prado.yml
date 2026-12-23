@@ -135,6 +135,7 @@ projetos:
     linha: autonomia
     inicio: 2024
     fim:
+    destaque: true
     financiamento: {pt: "FAPESP e CNPq", en: "FAPESP and CNPq"}
     apoio:             # aparece depois de "Apoio:"
       - rotulo: {pt: "Auxílio FAPESP: Individuando ecossistemas", en: "FAPESP grant: Individuating ecosystems"}
