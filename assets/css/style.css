@@ -498,3 +498,11 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .post-figura figcaption { font-size: .88rem; color: var(--suave); margin-top: .5rem; }
 .post-capa-inteira img { object-fit: contain; background: #fff; padding: .25rem; box-sizing: border-box; border: 1px solid var(--linha); }
 .post-credito { font-size: .82rem; color: var(--suave); margin-top: 2rem; }
+
+/* Ícone de rede social no rodapé */
+.rodape-links a[class^="rede-"] { display: inline-flex; align-items: center; gap: .4rem; }
+.icone-rede { flex: none; }
+
+/* Cartão de recurso apontado por link (…/recursos/#sads) */
+.recurso { scroll-margin-top: 6rem; }
+.recurso:target { box-shadow: 0 0 0 2px var(--tom-borda); }

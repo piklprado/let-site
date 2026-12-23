@@ -2,7 +2,8 @@
 
 - grupo: {pt: "Linguagem R", en: "R language"}
   itens:
-    - tipo: {pt: "Pacote R", en: "R package"}
+    - id: sads           # âncora: links para .../recursos/#sads
+      tipo: {pt: "Pacote R", en: "R package"}
       titulo: {pt: "sads", en: "sads"}
       descricao: {pt: "Ajuste e comparação de modelos de distribuição de abundância de espécies.", en: "Tools to fit and compare models of species abundance distributions."}
       url: "https://github.com/piLaboratory/sads"

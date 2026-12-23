@@ -231,7 +231,9 @@ tit_md <- function(x) md(x, inline = TRUE)
 # Links do projeto (ex.: texto completo da tese), como setas
 # Links do projeto e, numa linha própria iniciada por "Apoio:", os do campo apoio:
 links_projeto <- function(pr, classe = "projeto-links") {
-  um <- function(ls) h(sapply(ls, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(l$url), esc(escolhe(l$rotulo)))))
+  # url: endereço externo; ou pagina: chave de página do site (+ ancora: opcional)
+  href <- function(l) if (!is.null(l$pagina)) paste0(url(l$pagina), if (!is.null(l$ancora)) paste0("#", l$ancora) else "") else l$url
+  um <- function(ls) h(sapply(ls, function(l) sprintf('<a class="seta" href="%s">%s</a>', esc(href(l)), esc(escolhe(l$rotulo)))))
   out <- ""
   if (length(pr$links)) out <- h(out, sprintf('<p class="%s">', classe), um(pr$links), '</p>')
   if (length(pr$apoio)) out <- h(out, sprintf('<p class="%s projeto-apoio"><span class="rotulo">%s:</span> ', classe, tr("apoio")), um(pr$apoio), '</p>')
@@ -536,7 +538,7 @@ recursos <- function() {
   for (g in .site$recursos) {
     itens <- sapply(g$itens, function(r) {
       titulo <- escolhe(r$titulo); desc <- escolhe(r$descricao)
-      h('<li class="recurso">',
+      h(if (!is.null(r$id)) sprintf('<li class="recurso" id="%s">', esc(r$id)) else '<li class="recurso">',
         if (!is.null(r$tipo)) sprintf('<span class="recurso-tipo">%s</span>', esc(escolhe(r$tipo))) else "",
         sprintf('<a class="recurso-titulo" href="%s"%s>%s</a>', esc(r$url %||% "#"), attr_lang(titulo), esc(titulo)),
         if (!is.null(desc)) sprintf('<p%s>%s</p>', attr_lang(desc), md(desc, inline = TRUE)) else "",

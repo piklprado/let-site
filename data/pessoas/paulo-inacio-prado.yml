@@ -175,6 +175,25 @@ projetos:
         networks. The project brings together ecology, philosophy and physics in an
         international collaboration, coordinated with [Matteo Mossio](https://www.pantheonsorbonne.fr/page-perso/matteo.mossio%40)
         (Université Paris 1 Panthéon-Sorbonne).
+  - id: pacote-sads
+    linha: abundancia-diversidade
+    inicio: 2010
+    fim:
+    equipe: [murilo-dantas-miranda, andre-chalom, sara-mortara]
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    links:
+      - rotulo: {pt: "Pacote sads em Recursos", en: "The sads package in Resources"}
+        pagina: resources
+        ancora: sads
+    apoio:
+      - rotulo: {pt: "Auxílio FAPESP: Um protocolo para ajuste e seleção de modelos de abundância de espécies", en: "FAPESP grant: A protocol for fitting and selecting species abundance models"}
+        url: "https://bv.fapesp.br/pt/auxilios/26060/um-protocolo-para-ajuste-e-selecao-de-modelos-de-abundancia-de-especies/"
+    pt:
+      titulo: "Desenvolvimento do pacote sads"
+      resumo: "Desenvolvimento de pacote em R para ajuste de modelos de distribuição de abundância de espécies."
+    en:
+      titulo: "Development of the sads package"
+      resumo: "Development of an R package for fitting species abundance distribution models."
   - id:                # nome curto, único, sem espaços (ex.: coexistencia-arvores)
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     linha:             # id da linha de pesquisa (data/linhas.yml); subprojetos herdam a do pai
