@@ -491,3 +491,5 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .selo-premio { background: #fbf0c9; border: 1px solid #e6cf7a; color: #6b5310; font-weight: 600; }
 .premio-icone { color: #c79a12; }
 .projeto-apoio .rotulo { font-weight: 600; margin-right: .35rem; }
+.rodape-endereco { font-style: normal; line-height: 1.55; margin-bottom: .3rem; }
+.linha > .linha-orientacao { margin-top: .7rem; }

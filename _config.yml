@@ -15,7 +15,23 @@ site:
     pt: "Departamento de Ecologia · Instituto de Biociências · USP"
     en: "Department of Ecology · Institute of Biosciences · University of São Paulo"
   instituicao_url: "https://ecologia.ib.usp.br"
-  endereco: "Instituto de Biociências, Universidade de São Paulo · São Paulo, SP"
+  # Endereço no rodapé, uma linha por item (a primeira leva ao site do departamento)
+  endereco:
+    pt:
+      - "Depto. de Ecologia - Instituto de Biociências - USP"
+      - "Rua do Matão, travessa 14, nº 321"
+      - "Cid. Universitária, São Paulo - SP - Brasil"
+      - "CEP 05508-900"
+    en:
+      - "Department of Ecology - Institute of Biosciences - USP"
+      - "Rua do Matão, travessa 14, nº 321"
+      - "Cidade Universitária, São Paulo - SP - Brazil"
+      - "CEP 05508-900"
+  telefones:
+    - numero: "+55-11-30910963"
+      rotulo: {pt: "sala", en: "lab room"}
+    - numero: "+55-11-30917600"
+      rotulo: {pt: "Secretaria", en: "Department office"}
   email: ""                          # ex.: let@ib.usp.br (vazio = não aparece)
 
   # Links que aparecem no rodapé (deixe vazio para ocultar)

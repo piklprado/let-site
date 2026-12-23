@@ -105,6 +105,20 @@ monta_menu <- function(secao_atual) {
   h(itens)
 }
 
+# Endereço (lista de linhas, pt/en) e telefones do rodapé, em _config.yml
+rodape_endereco <- function(cfg) {
+  linhas <- as.character(unlist(escolhe(cfg$endereco)))
+  if (!length(linhas)) linhas <- escolhe(cfg$instituicao)
+  linhas <- esc(linhas)
+  linhas[1] <- sprintf('<a href="%s">%s</a>', esc(cfg$instituicao_url %||% "#"), linhas[1])
+  tels <- vapply(cfg$telefones %||% list(), function(t) {
+    num <- t$numero; tel <- paste0("+", gsub("[^0-9]", "", num))
+    rot <- escolhe(t$rotulo)
+    sprintf('<a href="tel:%s">%s</a>%s', tel, esc(num), if (!is.null(rot)) sprintf(" (%s)", esc(rot)) else "")
+  }, "")
+  sprintf('<address class="rodape-endereco">%s</address>', paste(c(linhas, tels), collapse = "<br>"))
+}
+
 monta_rodape <- function() {
   cfg <- .site$cfg$site
   redes <- cfg$redes %||% list()
@@ -116,8 +130,7 @@ monta_rodape <- function() {
   h('<div class="rodape-grade">',
     '<div class="rodape-lab">',
     sprintf('<img class="rodape-logo" src="%sassets/img/logo-completo.png" alt="%s" width="220" height="95">', .site$root, esc(escolhe(cfg$nome))),
-    sprintf('<p><a href="%s">%s</a></p>', esc(cfg$instituicao_url %||% "#"), esc(escolhe(cfg$instituicao))),
-    if (!is.null(cfg$endereco)) sprintf('<p>%s</p>', esc(escolhe(cfg$endereco))) else "",
+    rodape_endereco(cfg),
     '</div>',
     '<ul class="rodape-links">',
     if (nzchar(cfg$email %||% "")) sprintf('<li><a href="mailto:%1$s">%1$s</a></li>', esc(cfg$email)) else "",
