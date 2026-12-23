@@ -4,6 +4,10 @@ date: 2026-09-18
 autores: [paulo-inacio-prado]
 resumo: "Paulo Inácio Prado presented the project Individuation of ecological systems at the Instituto de Ecología seminars at UNAM, Mexico City. The video is on YouTube."
 tags: [seminar, autonomy]
+capa: "capa.png"
+capa_alt: "Poster of the seminar at the Instituto de Ecología, UNAM, 18 September 2026"
+miniatura: "capa.png"
+miniatura_inteira: true
 ---
 
 On 18 September 2026, Paulo Inácio Prado gave the seminar "Interacciones

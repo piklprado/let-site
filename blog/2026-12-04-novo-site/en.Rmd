@@ -3,6 +3,8 @@ title: "LET has a new website"
 date: 2026-12-04
 resumo: "Bilingual, written in R Markdown and versioned on GitHub: anyone in the group can publish posts with code and plots."
 tags: [lab, R]
+miniatura: "logo_let.png"
+miniatura_inteira: true
 ---
 
 The lab website is now generated from **R Markdown** files, so every post

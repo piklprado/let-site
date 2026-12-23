@@ -4,6 +4,7 @@ date: 2026-09-21
 autores: [paulo-inacio-prado]
 resumo: "Paulo Inácio Prado taught a workshop at UNAM's Instituto de Ecología on fitting species abundance distribution models. Slides and tutorials are available online."
 tags: [teaching, methods]
+miniatura: "biblioteca_unam.jpg"
 ---
 
 Paulo Inácio Prado taught the workshop "Ajustes de distribuciones de
@@ -21,3 +22,5 @@ City. The programme had three parts:
 
 All course materials, including slides and tutorials (in Spanish), are on
 the [workshop website](https://piklprado.github.io/sads_UNAM/).
+
+<p class="post-credito">Thumbnail photo: UNAM Central Library, by Dead.rabbit, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/122914335">Wikimedia Commons</a>, CC BY-SA 4.0.</p>

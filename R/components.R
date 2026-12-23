@@ -503,7 +503,9 @@ item_post <- function(p) {
                              tr(if (p$lang_post == "pt") "em_portugues" else "em_ingles")) else ""
   lang_attr <- if (outro) sprintf(' lang="%s"', p$lang_post) else ""
   href <- paste0(.site$root, caminho_post(p$pasta, p$lang_post))
-  tem_capa <- img_existe(p$capa, base = file.path("blog", p$pasta))
+  # miniatura: só na lista (cai para a capa); miniatura_inteira: sem recorte
+  mini <- p$miniatura %||% p$capa
+  tem_capa <- img_existe(mini, base = file.path("blog", p$pasta))
   h(if (tem_capa) '<li class="post-item com-capa">' else '<li class="post-item">',
     sprintf('<time datetime="%s">%s</time>', p$data, data_curta(p$data)),
     '<div>',
@@ -511,8 +513,8 @@ item_post <- function(p) {
             lang_attr, esc(p$title), selo),
     if (!is.null(p$resumo)) sprintf('<p class="post-resumo"%s>%s</p>', lang_attr, md(p$resumo, inline = TRUE)) else "",
     '</div>',
-    if (tem_capa) sprintf('<a class="post-capa" href="%s" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>',
-                          href, href, p$capa) else "",
+    if (tem_capa) sprintf('<a class="post-capa%s" href="%s" tabindex="-1" aria-hidden="true"><img src="%s%s" alt="" loading="lazy"></a>',
+                          if (isTRUE(p$miniatura_inteira)) " post-capa-inteira" else "", href, href, mini) else "",
     '</li>')
 }
 

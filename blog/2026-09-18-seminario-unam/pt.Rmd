@@ -4,6 +4,10 @@ date: 2026-09-18
 autores: [paulo-inacio-prado]
 resumo: "Paulo Inácio Prado apresentou o projeto Individuação de sistemas ecológicos nos Seminários do Instituto de Ecología da UNAM, na Cidade do México. O vídeo está no YouTube."
 tags: [seminário, autonomia]
+capa: "capa.png"
+capa_alt: "Cartaz do seminário no Instituto de Ecología da UNAM, 18 de setembro de 2026"
+miniatura: "capa.png"
+miniatura_inteira: true
 ---
 
 Em 18 de setembro de 2026, Paulo Inácio Prado apresentou o seminário

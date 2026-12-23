@@ -395,7 +395,7 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .post-item.com-capa { grid-template-columns: 6.5rem 1fr 8.5rem; }
 .post-capa img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
 .post-capa-grande { max-width: 48rem; margin: 0 0 2rem; }
-.post-capa-grande img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--raio); }
+.post-capa-grande img { display: block; width: 100%; height: auto; border-radius: var(--raio); }
 
 /* Galeria */
 .galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
@@ -496,3 +496,5 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .post-figura { max-width: 24rem; margin: 1.5rem 0; }
 .post-figura img { display: block; width: 100%; height: auto; }
 .post-figura figcaption { font-size: .88rem; color: var(--suave); margin-top: .5rem; }
+.post-capa-inteira img { object-fit: contain; background: #fff; padding: .25rem; box-sizing: border-box; border: 1px solid var(--linha); }
+.post-credito { font-size: .82rem; color: var(--suave); margin-top: 2rem; }

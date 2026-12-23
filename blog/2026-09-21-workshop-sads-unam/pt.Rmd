@@ -4,6 +4,7 @@ date: 2026-09-21
 autores: [paulo-inacio-prado]
 resumo: "Paulo Inácio Prado ministrou no Instituto de Ecología da UNAM um workshop sobre ajuste de modelos de distribuição de abundância de espécies. Slides e tutoriais estão disponíveis on-line."
 tags: [ensino, métodos]
+miniatura: "biblioteca_unam.jpg"
 ---
 
 Paulo Inácio Prado ministrou o workshop "Ajustes de distribuciones de
@@ -21,3 +22,5 @@ México. O programa teve três partes:
 
 Todo o material do curso, com slides e tutoriais (em espanhol), está no
 [site do workshop](https://piklprado.github.io/sads_UNAM/).
+
+<p class="post-credito">Foto da miniatura: Biblioteca Central da UNAM, por Dead.rabbit, <a href="https://commons.wikimedia.org/wiki/Special:Redirect/page/122914335">Wikimedia Commons</a>, CC BY-SA 4.0.</p>

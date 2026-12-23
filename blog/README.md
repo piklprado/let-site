@@ -31,6 +31,8 @@ autores: [paulo-inacio-prado]     # nomes dos arquivos em data/pessoas/ (viram l
 resumo: "Uma frase que aparece nas listas de posts."
 tags: [seminário, métodos]
 # capa: "capa.jpg"                # opcional: imagem na pasta do post (3:2); aparece na lista e no topo
+# miniatura: "mini.png"           # opcional: imagem só da lista de posts (no lugar da capa)
+# miniatura_inteira: true         # mostra a miniatura inteira, sem recorte (figuras, cartazes)
 # rascunho: true                  # descomente para não publicar ainda
 # math: true                      # ative para fórmulas em LaTeX ($x^2$)
 ---

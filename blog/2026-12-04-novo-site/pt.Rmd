@@ -3,6 +3,8 @@ title: "O LET tem um site novo"
 date: 2026-12-04
 resumo: "Bilíngue, escrito em R Markdown e versionado no GitHub: qualquer pessoa do grupo pode publicar com código e gráficos."
 tags: [laboratório, R]
+miniatura: "logo_let.png"
+miniatura_inteira: true
 ---
 
 O site do laboratório agora é gerado a partir de arquivos **R Markdown**.
