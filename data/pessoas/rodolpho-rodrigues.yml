@@ -151,6 +151,8 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-11012017-102836/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Rodrigues, R. C. & Prado, P. I. (2018). Sampling methods affect observed response of bird species richness to vegetation structure in Brazilian savannas. *The Condor: Ornithological Applications*, 120(2), 402–413. [doi:10.1650/CONDOR-17-190.1](https://doi.org/10.1650/CONDOR-17-190.1)"
     pt:
       titulo: "Influência da estrutura da vegetação sobre a diversidade e detectabilidade das espécies de aves do Cerrado"
       resumo: "Testa a hipótese da heterogeneidade de habitats, avaliando como a estrutura da vegetação afeta a diversidade e a detectabilidade de aves do Cerrado."

@@ -135,6 +135,8 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/6/6132/tde-07052012-094752/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Laporta, G. Z., Prado, P. I., Kraenkel, R. A., Coutinho, R. M. & Sallum, M. A. M. (2013). Biodiversity can help prevent malaria outbreaks in tropical forests. *PLOS Neglected Tropical Diseases*, 7(3), e2139. [doi:10.1371/journal.pntd.0002139](https://doi.org/10.1371/journal.pntd.0002139)"
     pt:
       titulo: "Biodiversidade de Culicidae e sua interação com arboviroses e malária na Mata Atlântica"
       resumo: "Relaciona heterogeneidade da paisagem, diversidade de mosquitos e transmissão de arboviroses e malária no Vale do Ribeira, combinando modelos de distribuição, regressão e um modelo matemático."

@@ -139,6 +139,9 @@ projetos:
         url: "https://bv.fapesp.br/pt/bolsas/168761/"
       - rotulo: {pt: "Bolsa FAPESP de Estágio de Pesquisa no Exterior (BEPE)", en: "FAPESP Research Internship Abroad fellowship (BEPE)"}
         url: "https://bv.fapesp.br/pt/bolsas/185716/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Iop, S., Caldart, V. M., Vélez-Martin, E., dos Santos, T. G., Prado, P. I., Pillar, V. D. & Cechin, S. Z. (2024). Niche and neutral-based processes differ in importance for common and rare species in a metacommunity of anurans in subtropical grasslands. *Hydrobiologia*, 851(10), 2357–2371. [doi:10.1007/s10750-023-05461-7](https://doi.org/10.1007/s10750-023-05461-7)"
+      - "Iop, S., dos Santos, T. G., Cechin, S. Z., Vélez-Martin, E., Pillar, V. D. & Prado, P. I. (2020). The interplay between local and landscape scales on the density of pond-dwelling anurans in subtropical grasslands. *Biotropica*, 52(5), 913–926."
     pt:
       titulo: "Fragmentação de áreas campestres: qual a consequência para as metacomunidades de anfíbios anuros?"
       resumo: "Avalia como a fragmentação dos Campos Sulinos afeta metacomunidades de anuros, buscando limiares de perda de habitat e o papel de seleção, deriva e dispersão."

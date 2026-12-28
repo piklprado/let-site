@@ -301,6 +301,7 @@ item_subprojeto <- function(sp) {
     if (length(meta)) sprintf('<p class="sub-meta">%s</p>', paste(meta, collapse = " · ")) else "",
     selos_premio(sp),
     if (!is.null(resumo)) sprintf('<p class="sub-resumo"%s>%s</p>', attr_lang(resumo), md(resumo, inline = TRUE)) else "",
+    pubs_projeto(sp),
     '</li>')
 }
 
@@ -323,6 +324,7 @@ artigo_projeto <- function(pr) {
     sprintf('<div class="projeto-texto"%s>%s</div>', attr_lang(desc), md(desc)),
     linha_responsavel(pr),
     links_projeto(pr),
+    pubs_projeto(pr),
     if (length(subs)) h('<div class="subprojetos">',
                         sprintf('<h4>%s <span class="contagem">%d</span></h4>', tr("subprojetos"), length(subs)),
                         '<ul>', h(sapply(subs, item_subprojeto)), '</ul></div>') else "",
@@ -387,6 +389,7 @@ item_linha <- function(pr) {
     selos_premio(pr),
     if (!is.null(resumo)) sprintf('<div class="lp-resumo"%s>%s</div>', attr_lang(resumo), md(resumo)) else "",
     links_projeto(pr),
+    pubs_projeto(pr),
     if (length(subs)) h('<div class="subprojetos">',
                         sprintf('<h4>%s <span class="contagem">%d</span></h4>', tr("subprojetos"), length(subs)),
                         '<ul>', h(sapply(subs, item_subprojeto)), '</ul></div>') else "",
@@ -394,6 +397,14 @@ item_linha <- function(pr) {
 }
 
 # Selo "Aceitando orientações": com texto em `orientacao`, abre uma caixa explicativa
+# Publicações resultantes de um projeto (campo `publicacoes` do projeto)
+pubs_projeto <- function(pr) {
+  pubs <- Filter(function(x) nzchar(trimws(x)), as.character(unlist(pr$publicacoes)))
+  if (!length(pubs)) return("")
+  bloco_expansivel("projeto-pubs", tr("pubs_projeto"), tr("ocultar_publicacoes"), length(pubs),
+                   h('<ul class="pubs projeto-pubs-lista">', h(sprintf('<li>%s</li>', sapply(pubs, md, inline = TRUE))), '</ul>'))
+}
+
 selo_orientacao <- function(l) {
   if (!isTRUE(l$aceita_estudantes)) return("")
   txt <- campo(l, "orientacao")

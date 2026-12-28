@@ -136,6 +136,8 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://hdl.handle.net/20.500.12733/1612210"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Paise, G., Vieira, E. M. & Prado, P. I. (2020). Small mammals respond to extreme habitat fragmentation in the Brazilian Atlantic Forest according to the landscape continuum model. *Mammal Research*, 65(2), 309–322."
     pt:
       titulo: "Efeitos da fragmentação de habitat sobre a comunidade de pequenos mamíferos de Mata Atlântica no Estado de São Paulo"
       resumo: "Avalia como o uso de habitats e micro-habitats por pequenos mamíferos responde à fragmentação numa paisagem de Mata Atlântica."

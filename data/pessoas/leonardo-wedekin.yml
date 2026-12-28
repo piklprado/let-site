@@ -135,6 +135,8 @@ projetos:
     fim: 2015
     area: {pt: "Pós-doutorado", en: "Postdoc"}
     financiamento: {pt: "CAPES (PNPD)", en: "CAPES (PNPD)"}
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Wedekin, L. L., Engel, M. H., Andriolo, A., Prado, P. I., Zerbini, A. N., Marcondes, M. M. C., Kinas, P. G. & Simões-Lopes, P. C. (2017). Running fast in the slow lane: rapid population growth of humpback whales after exploitation. *Marine Ecology Progress Series*, 575, 195–206. [doi:10.3354/meps12211](https://doi.org/10.3354/meps12211)"
     pt:
       titulo: "Modelos demográficos e suas aplicações: dinâmica populacional de baleias-jubarte e sua resposta a mudanças globais"
       resumo: "Usa 22 anos de foto-identificação de baleias-jubarte (*Megaptera novaeangliae*) no Banco dos Abrolhos, com modelos de marcação-recaptura e de contagem de filhotes, para testar efeitos do El Niño e do Modo Anular Sul na demografia; sobrevivência e reprodução respondem ao El Niño com três anos de atraso, provavelmente via krill."

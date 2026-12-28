@@ -117,6 +117,7 @@ projetos:
     equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
     imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
     imagem_credito:    # quem fez a foto
+    publicacoes: []    # artigos resultantes; um por item, em markdown, ex.: - "Silva, A. & Prado, P. I. (2025). Título. *Oikos*, 10, 1–12."
     pt:
       titulo: ""       # título do projeto
       resumo: ""       # uma ou duas frases: a pergunta e a abordagem

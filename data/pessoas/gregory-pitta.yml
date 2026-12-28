@@ -133,6 +133,8 @@ projetos:
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-07052019-155730/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "de Lima, R. A. F., Mori, D. P., Pitta, G., Melito, M. O., Bello, C., Magnago, L. F., Zwiener, V. P., Saraiva, D. D., Marques, M. C. M., de Oliveira, A. A. et al. (2015). How much do we know about the endangered Atlantic Forest? Reviewing nearly 70 years of information on tree community surveys. *Biodiversity and Conservation*, 24(9), 2135–2148. [doi:10.1007/s10531-015-0953-1](https://doi.org/10.1007/s10531-015-0953-1)"
     pt:
       titulo: "O balanço de carbono em paisagens tropicais antropizadas"
       resumo: "Estima o balanço de carbono da vegetação nativa de São Paulo: a biomassa original, a perdida por desmatamento e fragmentação e a que poderia ser recuperada com o Código Florestal."

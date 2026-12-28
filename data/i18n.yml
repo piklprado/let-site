@@ -54,6 +54,7 @@ encerrado:        {pt: "Encerrado",                 en: "Completed"}
 em_andamento:     {pt: "Em andamento",              en: "Ongoing"}
 aceita_estudantes: {pt: "Aceitando orientações",   en: "Accepting students"}
 ver_publicacoes:  {pt: "Publicações representativas", en: "Key publications"}
+pubs_projeto:     {pt: "Publicações do projeto", en: "Project publications"}
 ocultar_publicacoes: {pt: "Ocultar publicações",     en: "Hide publications"}
 ver_projetos:     {pt: "Ver projetos",              en: "Show projects"}
 ocultar_projetos: {pt: "Ocultar projetos",          en: "Hide projects"}

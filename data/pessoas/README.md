@@ -118,6 +118,11 @@ projetos:
   "Participa de" do próprio perfil (exceto a coordenação, que não tem essa lista).
 - `apoio:` lista, no mesmo formato de `links:`, os auxílios que financiam o
   projeto; aparecem numa linha própria, depois de "Apoio:".
+- `publicacoes:` lista os artigos resultantes do projeto, um por item, em
+  markdown (revista em *itálico* e link para o DOI), do mais recente ao mais
+  antigo. Aparecem numa caixa "Publicações do projeto", que abre ao clique, no
+  perfil da pessoa e na página Pesquisa. Um artigo de dois projetos (de duas
+  pessoas) é repetido em cada um deles.
 - `premios:` marca teses e dissertações premiadas com um selo, ex.:
   `premios: [tese_ppg_ecologia]`. As chaves e os textos ficam em
   `data/i18n.yml` (`premios:`); para um prêmio novo, acrescente uma chave lá.

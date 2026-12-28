@@ -137,6 +137,10 @@ projetos:
     apoio:
       - rotulo: {pt: "Bolsa FAPESP de Pós-Doutorado", en: "FAPESP Postdoctoral fellowship"}
         url: "https://bv.fapesp.br/pt/bolsas/161355/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Coutinho, R. M., Marquitti, F. M. D., Ferreira, L. S., Borges, M. E., da Silva, R. L. P., Canton, O., Portella, T. P., Poloni, S., Franco, C., Plucinski, M. M. et al. (2021). Model-based estimation of transmissibility and reinfection of SARS-CoV-2 P. 1 variant. *Communications Medicine*, 1(1), 1–8. [doi:10.1038/s43856-021-00048-6](https://doi.org/10.1038/s43856-021-00048-6)"
+      - "Ribeiro, G. M., Prado, P. I., Coutinho, R. M., Rillo, M. C., Pereira Junior, S., Porfírio-Sousa, A. L. & Lahr, D. J. G. (2019). Growth rate modulation enables coexistence in a competitive exclusion scenario between microbial eukaryotes. *Acta Protozoologica*, 58(4), 217–233. [doi:10.4467/16890027AP.19.019.12021](https://doi.org/10.4467/16890027AP.19.019.12021)"
+      - "Coutinho, R. M., Kraenkel, R. A. & Prado, P. I. (2015). Catastrophic Regime Shift in Water Reservoirs and São Paulo Water Supply Crisis. *PLOS ONE*, 10, e0138278. [doi:10.1371/journal.pone.0138278](https://doi.org/10.1371/journal.pone.0138278)"
     pt:
       titulo: "Dinâmica de metacomunidades em ambientes heterogêneos"
       resumo: "Desenvolve modelos matemáticos de metacomunidades em ambientes espacialmente heterogêneos, com destaque para a predação intraguilda."

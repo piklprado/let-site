@@ -135,6 +135,9 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22032018-150126/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Travassos-Britto, B., Pardini, R., El-Hani, C. N. & Prado, P. I. (2021). Towards a pragmatic view of theories in ecology. *Oikos*, 130(6), 821–830. [doi:10.1111/oik.07314](https://doi.org/10.1111/oik.07314)"
+      - "Travassos-Britto, B., Pardini, R., El-Hani, C. N. & Prado, P. I. (2021). A pragmatic approach for producing theoretical syntheses in ecology. *PLOS ONE*, 16(12), e0261173. [doi:10.1371/journal.pone.0261173](https://doi.org/10.1371/journal.pone.0261173)"
     pt:
       titulo: "Dos modelos para teorias: uma abordagem bottom-up para identificar proposições de teorias constitutivas"
       resumo: "Propõe uma abordagem bottom-up para identificar as proposições fundamentais de teorias ecológicas a partir dos modelos que os ecólogos constroem."

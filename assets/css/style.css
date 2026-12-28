@@ -439,8 +439,8 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .linha-expande[open] > summary::before { transform: rotate(90deg); }
 .linha-expande > summary:hover, .linha-expande > summary:focus-visible { border-color: var(--tom-borda); }
 .linha-expande > summary .contagem { font-size: .78rem; background: var(--tom-claro); border-radius: 999px; padding: .05rem .5rem; }
-.linha-expande .ocultar, .linha-expande[open] .mostrar { display: none; }
-.linha-expande[open] .ocultar { display: inline; }
+.linha-expande > summary .ocultar, .linha-expande[open] > summary .mostrar { display: none; }
+.linha-expande[open] > summary .ocultar { display: inline; }
 .lp-lista { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .75rem; }
 .lp { background: var(--papel); border-left: 3px solid var(--tom-borda); padding: .8rem 1rem; scroll-margin-top: 6rem; }
 .lp:target, .lp .subprojeto:target { background: var(--tom-claro); }
@@ -518,3 +518,8 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .colab-foto { margin: 1.2rem 0 0; }
 .colab-foto img { display: block; width: 100%; height: auto; border-radius: var(--raio); }
 .colab-foto figcaption { font-size: .88rem; line-height: 1.5; margin-top: .5rem; color: var(--tinta); }
+
+/* Publicações resultantes de um projeto (página Pesquisa e perfis) */
+.projeto-pubs { margin-top: .6rem; }
+.projeto-pubs-lista { margin: .75rem 0 .25rem; padding-left: 0; max-width: var(--prosa); font-size: .9rem; }
+.projeto-pubs-lista li { margin-bottom: .45rem; }

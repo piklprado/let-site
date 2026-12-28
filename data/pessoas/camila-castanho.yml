@@ -135,6 +135,9 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-24082012-151906/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Castanho, C. T., Oliveira, A. A. & Prado, P. I. (2015). Does extreme environmental severity promote plant facilitation? An experimental field test in a subtropical coastal dune. *Oecologia*, 178(3), 855–866. [doi:10.1007/s00442-015-3285-7](https://doi.org/10.1007/s00442-015-3285-7)"
+      - "Castanho, C. T. & Prado, P. I. (2014). Benefit of shading by nurse plant does not change along a stress gradient in a coastal dune. *PLOS ONE*, 9(8), e105082. [doi:10.1371/journal.pone.0105082](https://doi.org/10.1371/journal.pone.0105082)"
     pt:
       titulo: "Facilitação entre plantas e suas implicações para a dinâmica e restauração de restingas"
       resumo: "Estuda a facilitação entre plantas de restinga e testa a hipótese do gradiente de estresse, com implicações para a dinâmica e a restauração desse ecossistema."
@@ -150,6 +153,8 @@ projetos:
     apoio:
       - rotulo: {pt: "Bolsa FAPESP de Pós-Doutorado", en: "FAPESP Postdoctoral fellowship"}
         url: "https://bv.fapesp.br/pt/bolsas/140193/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Castanho, C. T., Lortie, C. J., Zaitchik, B. & Prado, P. I. (2015). A meta-analysis of plant facilitation in coastal dune systems: responses, regions, and research gaps. *PeerJ*, 3, e768. [doi:10.7717/peerj.768](https://doi.org/10.7717/peerj.768)"
     pt:
       titulo: "Facilitação ou competição? Meta-análise dos fatores determinantes para as interações entre plantas de restinga"
       resumo: "Usa meta-análise para identificar a interação predominante entre plantas de restinga e os fatores que definem o saldo entre facilitação e competição."

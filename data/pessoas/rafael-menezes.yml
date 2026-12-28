@@ -136,6 +136,8 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-16042025-162541/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Menezes, R., Calabrese, J. M., Fagan, W. F., Prado, P. I. & Martinez-Garcia, R. (2025). The Range-Resident Logistic Model: A New Framework to Formalise the Population-Dynamics Consequences of Range Residency. *Ecology Letters*, 28(12), e70269. [doi:10.1111/ele.70269](https://doi.org/10.1111/ele.70269)"
     pt:
       titulo: "Nem tão bem misturado: modelo logístico com áreas de vida e índices de aglomeração baseados em movimento"
       resumo: "Desenvolve um modelo logístico com áreas de vida e índices de aglomeração baseados em movimento para conectar padrões de uso do espaço à dinâmica populacional."

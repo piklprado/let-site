@@ -140,6 +140,9 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-22032023-120555/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Leite, M. S., McMahon, S. M., Prado, P. I., Davies, S. J., Oliveira, A. A., De Deurwaerder, H. P., Aguilar, S., Anderson-Teixeira, K. J., Aqilah, N., Bourg, N. A. et al. (2024). Major axes of variation in tree demography across global forests. *Ecography*, 2024(6), e07187. [doi:10.1111/ecog.07187](https://doi.org/10.1111/ecog.07187)"
+      - "Leite, M. S., Boesing, A. L., Metzger, J. P. & Prado, P. I. (2022). Matrix quality determines the strength of habitat loss filtering on bird communities at the landscape scale. *Journal of Applied Ecology*, 59(11), 2790–2802. [doi:10.1111/1365-2664.14275](https://doi.org/10.1111/1365-2664.14275)"
     pt:
       titulo: "Incorporando a variabilidade: o uso de modelos de efeitos mistos em ecologia"
       resumo: "Usa a partição de variabilidade em modelos de efeitos mistos para responder a perguntas ecológicas distintas, quantificando quanto cada processo explica de um padrão."

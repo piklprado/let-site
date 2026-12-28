@@ -275,6 +275,7 @@ bloco_projeto_perfil <- function(pr) {
     selos_premio(pr),
     if (!is.null(texto)) sprintf('<div class="prosa"%s>%s</div>', attr_lang(texto), md(texto)) else "",
     links_projeto(pr),
+    pubs_projeto(pr),
     if (length(subs)) sprintf('<p class="perfil-subs"><span class="rotulo">%s:</span> %s</p>', tr("subprojetos"),
                               paste(vapply(subs, function(sp) sprintf('<a href="%s">%s</a> (%s)', ancora(sp), tit_md(campo(sp, "titulo")),
                                                                         esc(.site$pessoas[[sp$responsavel %||% ""]]$nome %||% "")), ""),

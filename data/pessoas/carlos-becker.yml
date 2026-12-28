@@ -140,6 +140,9 @@ projetos:
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://hdl.handle.net/20.500.12733/1604638"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Becker, C. G., Fonseca, C. R., Haddad, C. F. B. & Prado, P. I. (2010). Habitat split as a cause of local population declines of amphibians with aquatic larvae. *Conservation Biology*, 24(1), 287–294."
+      - "Becker, C. G., Fonseca, C. R., Haddad, C. F. B., Batista, R. F. & Prado, P. I. (2007). Habitat split and the global decline of amphibians. *Science*, 318(5857), 1775–1777. [doi:10.1126/science.1149374](https://doi.org/10.1126/science.1149374)"
     pt:
       titulo: "Desconexão de habitats e o declínio global dos anfíbios"
       resumo: "Avalia como a desconexão entre fragmentos florestais e sítios reprodutivos aquáticos afeta populações e comunidades de anfíbios da Mata Atlântica."

@@ -137,6 +137,8 @@ projetos:
     apoio:
       - rotulo: {pt: "Bolsa FAPESP de Iniciação Científica", en: "FAPESP Undergraduate Research fellowship"}
         url: "https://bv.fapesp.br/pt/bolsas/70890/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Torres, P. C. & Prado, P. I. (2010). Domestic dogs in a fragmented landscape in the Brazilian Atlantic Forest: abundance, habitat use and caring by owners. *Brazilian Journal of Biology*, 70(4), 987–994. [doi:10.1590/S1519-69842010000500010](https://doi.org/10.1590/S1519-69842010000500010)"
     pt:
       titulo: "Cães domésticos em uma paisagem fragmentada: abundância e uso de habitats na zona rural de São Luiz do Paraitinga (SP)"
       resumo: "Estima o tamanho da população de cães domésticos em duas áreas rurais de São Luiz do Paraitinga, mapeia seu uso do habitat e descreve como são manejados pelos donos."

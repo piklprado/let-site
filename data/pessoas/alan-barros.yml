@@ -140,6 +140,8 @@ projetos:
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-08042025-113800/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "de Barros, A. E., Morato, R. G., Fleming, C. H., Pardini, R., Oliveira-Santos, L. G. R., Tomas, W. M., Kantek, D. L. Z., Tortato, F. R., Fragoso, C. E., Azevedo, F. C. C. et al. (2022). Wildfires disproportionately affected jaguars in the Pantanal. *Communications Biology*, 5(1), 1028. [doi:10.1038/s42003-022-03937-1](https://doi.org/10.1038/s42003-022-03937-1)"
     pt:
       titulo: "Variabilidade na seleção de habitat por onças-pintadas em um cenário de retração da distribuição, perda de habitat e mudanças climáticas"
       resumo: "Investiga a variação na seleção de habitat por onças-pintadas ao longo de sua distribuição e os efeitos de distúrbios como o fogo, com modelos de seleção integrados ao movimento e meta-análise."
