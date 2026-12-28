@@ -31,7 +31,7 @@ fim: 2015
 status: "ex"
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: marina-rillo.jpg
-foto:
+foto: marina_rillo.jpg
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -41,7 +41,7 @@ links:
   lattes: "http://lattes.cnpq.br/9213292464230085"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
-  github:      # https://github.com/seu-usuario
+  github: "https://github.com/mcrillo"
   site:        # página pessoal
   cv:          # link para o currículo em PDF
 

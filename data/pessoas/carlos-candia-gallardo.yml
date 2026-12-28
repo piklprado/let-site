@@ -31,7 +31,7 @@ fim: 2017
 status: "ex"
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: carlos-candia-gallardo.jpg
-foto:
+foto: carlos_candia_gallardo.jpg
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -70,7 +70,7 @@ pt:
     - "Bacharelado em Ciências Biológicas, USP (2005)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "Departamento de Fisiologia, IB-USP"
+  destino:
 
 # ---------------- English (campo vazio = mostra o texto em português) ----------------
 en:
@@ -97,7 +97,7 @@ en:
     - "BSc in Biological Sciences, USP (2005)"
 
   # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
-  destino: "Department of Physiology, IB-USP"
+  destino:
 
 # ---------------- Publicações selecionadas ----------------
 # Iguais nos dois idiomas; uma por linha, em markdown (*itálico* para revistas)

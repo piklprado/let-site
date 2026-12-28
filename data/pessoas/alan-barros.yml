@@ -31,7 +31,7 @@ fim: 2025
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: alan-barros.jpg
-foto:
+foto: alan_barros.png
 
 # E-mail de contato (aparece no perfil)
 email:

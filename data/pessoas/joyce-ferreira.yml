@@ -31,7 +31,7 @@ fim: 2025
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: joyce-ferreira.jpg
-foto:
+foto: joyce_ferreira.jpg
 
 # E-mail de contato (aparece no perfil)
 email:

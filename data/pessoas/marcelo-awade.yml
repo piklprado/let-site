@@ -31,7 +31,7 @@ fim: 2016
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: marcelo-awade.jpg
-foto:
+foto: marcelo_awade.png
 
 # E-mail de contato (aparece no perfil)
 email:

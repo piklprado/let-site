@@ -31,7 +31,7 @@ fim: 2016
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: sara-mortara.jpg
-foto:
+foto: sara_mortara.png
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -41,8 +41,8 @@ links:
   lattes: "http://lattes.cnpq.br/1367565226603309"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
-  github:      # https://github.com/seu-usuario
-  site:        # página pessoal
+  github: "https://github.com/saramortara"
+  site: "https://liibre.netlify.app/"
   cv:          # link para o currículo em PDF
 
 # ---------------- Português ----------------

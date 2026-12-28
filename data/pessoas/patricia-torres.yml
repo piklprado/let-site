@@ -31,7 +31,7 @@ fim: 2008
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: patricia-torres.jpg
-foto:
+foto: patricia_torres.png
 
 # E-mail de contato (aparece no perfil)
 email:

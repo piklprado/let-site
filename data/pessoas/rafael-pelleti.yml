@@ -31,7 +31,7 @@ fim: 2022
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: rafael-pelleti.jpg
-foto:
+foto: rafael_pelleti.png
 
 # E-mail de contato (aparece no perfil)
 email:

@@ -31,7 +31,7 @@ fim: 2003
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: soraia-diniz.jpg
-foto:
+foto: soraia_diniz.png
 
 # E-mail de contato (aparece no perfil)
 email:

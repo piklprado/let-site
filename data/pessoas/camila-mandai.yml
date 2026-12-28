@@ -31,7 +31,7 @@ fim: 2015
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: camila-mandai.jpg
-foto:
+foto: camila_mandai.jpg
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -41,8 +41,8 @@ links:
   lattes:      # http://lattes.cnpq.br/...
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
-  github:      # https://github.com/seu-usuario
-  site:        # página pessoal
+  github: "https://github.com/CamilaMandai"
+  site: "https://camilamandai.github.io/"
   cv:          # link para o currículo em PDF
 
 # ---------------- Português ----------------

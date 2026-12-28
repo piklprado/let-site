@@ -31,7 +31,7 @@ fim: 2016
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: rodolpho-rodrigues.jpg
-foto:
+foto: rodolpho_rodrigues.png
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Bolsista CNPq (SET-A)"
+  vinculo_atual: "Analista ambiental, bolsista CNPq (SET-A)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -77,7 +77,7 @@ en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "CNPq research fellow (SET-A)"
+  vinculo_atual: "Environmental analyst, CNPq fellow (SET-A)"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".

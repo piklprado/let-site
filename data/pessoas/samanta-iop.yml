@@ -31,7 +31,7 @@ fim: 2021
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: samanta-iop.jpg
-foto:
+foto: samanta_iop.png
 
 # E-mail de contato (aparece no perfil)
 email:

@@ -31,7 +31,7 @@ fim: 2010
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: gabriela-paise.jpg
-foto:
+foto: gabriela_paise.jpg
 
 # E-mail de contato (aparece no perfil)
 email:

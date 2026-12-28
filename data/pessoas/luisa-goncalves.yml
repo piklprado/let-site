@@ -31,7 +31,7 @@ fim: 2017
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: luisa-goncalves.jpg
-foto:
+foto: luisa_novara.jpg
 
 # E-mail de contato (aparece no perfil)
 email:

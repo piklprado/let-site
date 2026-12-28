@@ -31,7 +31,7 @@ fim: 2026
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: guilherme-mores.jpg
-foto:
+foto: guilherme_mores.jpg
 
 # E-mail de contato (aparece no perfil)
 email:

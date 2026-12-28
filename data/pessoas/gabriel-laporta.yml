@@ -31,7 +31,7 @@ fim: 2012
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: gabriel-laporta.jpg
-foto:
+foto: gabriel_laporta.png
 
 # E-mail de contato (aparece no perfil)
 email:

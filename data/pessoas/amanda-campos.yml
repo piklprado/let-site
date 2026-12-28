@@ -31,7 +31,7 @@ fim: 2026
 status:
 
 # Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: amanda-campos.jpg
-foto:
+foto: amanda_campos.png
 
 # E-mail de contato (aparece no perfil)
 email:
@@ -41,7 +41,7 @@ links:
   lattes: "http://lattes.cnpq.br/1394070678106543"
   orcid:       # https://orcid.org/0000-0000-0000-0000
   scholar:     # https://scholar.google.com/citations?user=...
-  github:      # https://github.com/seu-usuario
+  github: "https://github.com/camposamanda"
   site:        # página pessoal
   cv:          # link para o currículo em PDF
 
