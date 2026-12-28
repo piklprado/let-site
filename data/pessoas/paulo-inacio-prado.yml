@@ -188,6 +188,14 @@ projetos:
     apoio:
       - rotulo: {pt: "Auxílio FAPESP: Um protocolo para ajuste e seleção de modelos de abundância de espécies", en: "FAPESP grant: A protocol for fitting and selecting species abundance models"}
         url: "https://bv.fapesp.br/pt/auxilios/26060/um-protocolo-para-ajuste-e-selecao-de-modelos-de-abundancia-de-especies/"
+    publicacoes:       # resultantes do projeto; uma por item, em markdown
+      - "Moradi, H., Prado, P. I., Oldeland, J., Borges, P. A. V. & Fattorini, S. (2025). Use of cover data to model species abundance distributions through continuous probability functions. *Scientific Reports*, 15(1), 11361. [doi:10.1038/s41598-025-94587-w](https://doi.org/10.1038/s41598-025-94587-w)"
+      - "Prado, P. I., Miranda, M. D. & Chalom, A. (2025). sads: Maximum Likelihood Models for Species Abundance Distributions. Pacote R, versão 0.6.5. [doi:10.32614/CRAN.package.sads](https://doi.org/10.32614/CRAN.package.sads)"
+      - "Cooper, D. L. M., Lewis, S. L., Sullivan, M. J. P., Prado, P. I., ter Steege, H., Barbier, N., Slik, F., Sonké, B., Ewango, C. E. N., Adu-Bredu, S. et al. (2024). Consistent patterns of common species across tropical tree communities. *Nature*, 625(7996), 728–734. [doi:10.1038/s41586-023-06820-z](https://doi.org/10.1038/s41586-023-06820-z)"
+      - "de Lima, R. A. F., Conde, P. A., Banks-Leite, C., Campos, R. C., Hernández, M. I. M., Rodrigues, R. R. & Prado, P. I. (2020). Disentangling the effects of sampling scale and size on the shape of species abundance distributions. *PLOS ONE*, 15(9), e0238854. [doi:10.1371/journal.pone.0238854](https://doi.org/10.1371/journal.pone.0238854)"
+      - "ter Steege, H., Prado, P. I., de Lima, R. A. F., Pos, E., de Souza Coelho, L., de Andrade Lima Filho, D., Salomão, R. P., Amaral, I. L., de Almeida Matos, F. D., Castilho, C. V. et al. (2020). Biased-corrected richness estimates for the Amazonian tree flora. *Scientific Reports*, 10(1), 10130. [doi:10.1038/s41598-020-66686-3](https://doi.org/10.1038/s41598-020-66686-3)"
+      - "Naves, R. P., Grøtan, V., Prado, P. I., Vidal, E. & Batista, J. L. F. (2020). Tropical forest management altered abundances of individual tree species but not diversity. *Forest Ecology and Management*, 475, 118399. [doi:10.1016/j.foreco.2020.118399](https://doi.org/10.1016/j.foreco.2020.118399)"
+      - "Prado, P. I. (2009). Distribuições de abundâncias de espécies: avanços analíticos para entender um padrão básico em ecologia. *Ciência & Ambiente*, 39."
     pt:
       titulo: "Desenvolvimento do pacote sads"
       resumo: "Desenvolvimento de pacote em R para ajuste de modelos de distribuição de abundância de espécies."
