@@ -1,0 +1,120 @@
+# =====================================================================
+#  Ficha pessoal de Karlla Vanessa de Camargo Barbosa
+#  Preencha os campos que quiser; campo vazio simplesmente não aparece.
+#  Guia completo: data/pessoas/README.md
+#  Dicas: use 2 espaços de recuo (nunca tab) e coloque entre aspas
+#  textos que tenham ":" ou "#". Textos longos usam "|" e as linhas
+#  seguintes recuadas (veja os exemplos).
+# =====================================================================
+
+# Nome como deve aparecer no site
+nome: "Karlla Vanessa de Camargo Barbosa"
+
+# Atividades que você desenvolve ou desenvolveu no laboratório. Informe
+# TODAS, da primeira até a última, separadas por vírgula, entre colchetes.
+# Opções: graduacao (iniciação científica) | mestrado | doutorado | pos-doc |
+#         pesquisadores (pesquisa associada) | tecnico | coordenacao
+# ex.: [graduacao, mestrado, doutorado]
+# Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
+categoria: [tecnico]
+
+# Ordem dentro do grupo (opcional; número menor aparece antes)
+ordem:
+
+# Ano de entrada no laboratório, ex.: 2024
+inicio: 2014
+
+# Ano de saída. Ao preencher, a pessoa passa para a aba "Ex-integrantes"
+fim: 2016
+
+# Use "ex" se a pessoa já saiu mas o ano de saída é desconhecido
+status:
+
+# Foto quadrada (~600 px), salva em assets/img/pessoas/  ex.: murilo-dantas-miranda.jpg
+foto: karlla_barbosa.jpg
+
+# E-mail de contato (aparece no perfil)
+email:
+
+# Links do perfil (deixe vazio o que não usar)
+links:
+  lattes: "http://lattes.cnpq.br/8803234239237288"
+  orcid:       # https://orcid.org/0000-0000-0000-0000
+  scholar:     # https://scholar.google.com/citations?user=...
+  github:      # https://github.com/seu-usuario
+  site:        # página pessoal
+  cv:          # link para o currículo em PDF
+
+# ---------------- Português ----------------
+pt:
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
+  vinculo_atual: "Pesquisadora de pós-doutorado"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Ecologia de comunidades, Modelos estatísticos]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "Mestrado em Ecologia, USP (2022)"
+  formacao:
+    - "Doutorado em Ciências Biológicas (Zoologia), UNESP (2020)"
+    - "Mestrado profissional em Conservação da Biodiversidade e Desenvolvimento Sustentável, IPÊ (2012)"
+    - "Especialização em Tecnologias Ambientais, FATEC (2010)"
+    - "Graduação em Ciências Biológicas, Universidade Cruzeiro do Sul (2005)"
+
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino: "Laboratório de Ecologia Espacial e Conservação (LEEC), UNESP Rio Claro"
+
+# ---------------- English (campo vazio = mostra o texto em português) ----------------
+en:
+  # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
+  # ex-integrantes, a ocupação atual
+  # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
+  vinculo_atual: "Postdoctoral researcher"
+
+  # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
+  # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
+  pesquisa_atual:
+
+  # Breve trajetória acadêmica (opcional; aceita markdown)
+  bio:
+
+  # Temas de interesse, separados por vírgula, ex.: [Community ecology, Statistical models]
+  interesses: []
+
+  # Formação, um título por linha, do mais recente ao mais antigo
+  # ex.: - "MSc in Ecology, USP (2022)"
+  formacao:
+    - "PhD in Biological Sciences (Zoology), UNESP (2020)"
+    - "Professional master's in Biodiversity Conservation and Sustainable Development, IPÊ (2012)"
+    - "Specialization in Environmental Technologies, FATEC (2010)"
+    - "BSc in Biological Sciences, Universidade Cruzeiro do Sul (2005)"
+
+  # Só para ex-integrantes: instituição ou empresa onde está agora, ex.: "UFMG"
+  destino: "Spatial Ecology and Conservation Lab (LEEC), UNESP Rio Claro"
+
+# ---------------- Projetos de pesquisa ----------------
+projetos:
+  - id: karlla-barbosa-deteccao-imperfeita
+    linha: abundancia-diversidade
+    inicio: 2014
+    fim: 2016
+    area: {pt: "Treinamento técnico", en: "Technical training"}
+    financiamento: {pt: "Bolsa FAPESP", en: "FAPESP fellowship"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Treinamento Técnico", en: "FAPESP Technical Training fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/151828/treinamento-em-coleta-e-analise-de-dados-para-modelos-de-ocorrencia-e-abundancia-com-deteccao-imperf/"
+    pt:
+      titulo: "Coleta e análise de dados para modelos de ocorrência e abundância com detecção imperfeita"
+      resumo: "Coleta e organização de dados para modelos com detecção imperfeita: captura, marcação e recaptura de borboletas na cidade de São Paulo; contagens de aves em pontos fixos no Parque Estadual Grande Sertão Veredas (MG); identificação de baleias-jubarte por fotografias de marcas naturais, no Banco dos Abrolhos; e montagem e validação dos bancos de dados."
+    en:
+      titulo: "Data collection and analysis for occurrence and abundance models with imperfect detection"
+      resumo: "Collected and organized data for imperfect-detection models: mark-recapture of butterflies in the city of São Paulo; fixed-point bird counts in Grande Sertão Veredas State Park (MG); photo-identification of humpback whales from natural markings in the Abrolhos Bank; and building and validating the databases."
