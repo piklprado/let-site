@@ -147,9 +147,9 @@ projetos:
     fim: 2013
     area: {pt: "Pós-doutorado", en: "Postdoc"}
     financiamento: {pt: "FAPESP", en: "FAPESP"}
-    links:
-      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
-        url: "https://bv.fapesp.br/pt/bolsas/140193/facilitacao-ou-competicao-meta-analise-dos-fatores-determinantes-para-as-interacoes-entre-plantas-d/"
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Pós-Doutorado", en: "FAPESP Postdoctoral fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/140193/"
     pt:
       titulo: "Facilitação ou competição? Meta-análise dos fatores determinantes para as interações entre plantas de restinga"
       resumo: "Usa meta-análise para identificar a interação predominante entre plantas de restinga e os fatores que definem o saldo entre facilitação e competição."

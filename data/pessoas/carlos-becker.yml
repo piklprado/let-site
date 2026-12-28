@@ -133,6 +133,10 @@ projetos:
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2007           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Mestrado", en: "FAPESP Master's fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/99169/"
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://hdl.handle.net/20.500.12733/1604638"

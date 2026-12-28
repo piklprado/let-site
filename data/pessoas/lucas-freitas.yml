@@ -133,6 +133,10 @@ projetos:
     linha: interacoes
     fim: 2023           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Mestrado", en: "FAPESP Master's fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/192163/"
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://teses.usp.br/teses/disponiveis/41/41134/tde-04062024-141914/"

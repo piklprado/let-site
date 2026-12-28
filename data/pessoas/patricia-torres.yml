@@ -16,7 +16,7 @@ nome: "Patricia Carignano Torres"
 #         pesquisadores (pesquisa associada) | tecnico | coordenacao
 # ex.: [graduacao, mestrado, doutorado]
 # Na aba "Equipe atual", você aparece no grupo da atividade mais alta.
-categoria: [mestrado]
+categoria: [graduacao, mestrado]
 
 # Ordem dentro do grupo (opcional; número menor aparece antes)
 ordem:
@@ -128,11 +128,30 @@ projetos:
       titulo: ""
       resumo: ""
       descricao:
+  - id: patricia-torres-iniciacao
+    linha: abundancia-diversidade
+    inicio: 2004
+    fim: 2005
+    area: {pt: "Iniciação científica", en: "Undergraduate research"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Iniciação Científica", en: "FAPESP Undergraduate Research fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/70890/"
+    pt:
+      titulo: "Cães domésticos em uma paisagem fragmentada: abundância e uso de habitats na zona rural de São Luiz do Paraitinga (SP)"
+      resumo: "Estima o tamanho da população de cães domésticos em duas áreas rurais de São Luiz do Paraitinga, mapeia seu uso do habitat e descreve como são manejados pelos donos."
+    en:
+      titulo: "Domestic dogs in a fragmented landscape: abundance and habitat use in the rural area of São Luiz do Paraitinga (SP)"
+      resumo: "Estimates the size of the domestic dog population in two rural areas of São Luiz do Paraitinga, maps their habitat use and describes how owners manage them."
   - id: patricia-torres-mestrado
     linha: abundancia-diversidade
     dentro_de:         # id do projeto "pai", se for subprojeto (ex.: inferencia-modelos)
     fim: 2008           # ano da defesa
     area: {pt: "Mestrado", en: "MSc"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Mestrado", en: "FAPESP Master's fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/103533/"
     links:
       - rotulo: {pt: "Dissertação (texto completo)", en: "Dissertation (full text)"}
         url: "https://hdl.handle.net/20.500.12733/1606803"

@@ -151,9 +151,11 @@ projetos:
     fim: 2017
     area: {pt: "Pós-doutorado", en: "Postdoc"}
     financiamento: {pt: "FAPESP", en: "FAPESP"}
-    links:
-      - rotulo: {pt: "Projeto na Biblioteca Virtual da FAPESP", en: "Project at the FAPESP Virtual Library"}
-        url: "https://bv.fapesp.br/pt/bolsas/145695/o-papel-da-diversidade-funcional-na-estruturacao-de-comunidades-arboreas-tropicais-uma-abordagem-ba/"
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Pós-Doutorado", en: "FAPESP Postdoctoral fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/145695/"
+      - rotulo: {pt: "Bolsa FAPESP de Estágio de Pesquisa no Exterior (BEPE)", en: "FAPESP Research Internship Abroad fellowship (BEPE)"}
+        url: "https://bv.fapesp.br/pt/bolsas/157258/"
     pt:
       titulo: "O papel da diversidade funcional na estruturação de comunidades arbóreas tropicais: uma abordagem baseada em modelos"
       resumo: "Testa a hipótese da equivalência funcional da teoria neutra, avaliando se atributos das espécies explicam sua abundância e distribuição em comunidades arbóreas do Sul e Sudeste do Brasil."

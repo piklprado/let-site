@@ -132,6 +132,10 @@ projetos:
     linha: abundancia-diversidade
     fim: 2025           # ano da defesa
     area: {pt: "Doutorado", en: "PhD"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Doutorado Direto", en: "FAPESP Direct PhD fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/186384/"
     premios: [tese_ppg_ecologia]
     links:
       - rotulo: {pt: "Tese (texto completo)", en: "Thesis (full text)"}

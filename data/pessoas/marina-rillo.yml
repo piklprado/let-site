@@ -119,6 +119,10 @@ projetos:
     inicio: 2010
     fim: 2012
     area: {pt: "Trabalho de conclusão de curso", en: "Undergraduate thesis"}
+    financiamento: {pt: "FAPESP", en: "FAPESP"}
+    apoio:
+      - rotulo: {pt: "Bolsa FAPESP de Iniciação Científica", en: "FAPESP Undergraduate Research fellowship"}
+        url: "https://bv.fapesp.br/pt/bolsas/116349/"
     destaque: false    # true = pode aparecer na página inicial
     equipe: []         # outras pessoas do lab no projeto, ex.: [alan-barros]
     imagem:            # foto 3:2 em assets/img/projetos/, ex.: "img/projetos/meu-projeto.jpg"
