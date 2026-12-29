@@ -17,7 +17,7 @@ description: "Laboratório de Ecologia Teórica do Instituto de Biociências da 
 
 ::: {.hero}
 ::: {.hero-texto}
-[Departamento de Ecologia · Instituto de Biociências · USP]{.sobretitulo}
+[[Departamento de Ecologia](https://www.ib.usp.br/ecologia.html) · [Instituto de Biociências](https://www.ib.usp.br/) · [USP](https://www5.usp.br/)]{.sobretitulo}
 
 # Laboratório de Ecologia Teórica
 

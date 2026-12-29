@@ -11,7 +11,7 @@ description: "Theoretical Ecology Lab at the University of São Paulo."
 
 ::: {.hero}
 ::: {.hero-texto}
-[Department of Ecology · Institute of Biosciences · University of São Paulo]{.sobretitulo}
+[[Department of Ecology](https://www.ib.usp.br/ecologia.html) · [Institute of Biosciences](https://www.ib.usp.br/) · [University of São Paulo](https://www5.usp.br/)]{.sobretitulo}
 
 # Theoretical Ecology Lab
 
