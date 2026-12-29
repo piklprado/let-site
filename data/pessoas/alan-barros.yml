@@ -39,7 +39,7 @@ email:
 # Links do perfil (deixe vazio o que não usar)
 links:
   lattes: "http://lattes.cnpq.br/8672830764108349"
-  orcid:       # https://orcid.org/0000-0000-0000-0000
+  orcid: "https://orcid.org/0000-0002-6870-6849"
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
   site:        # página pessoal

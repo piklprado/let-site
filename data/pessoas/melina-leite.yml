@@ -39,7 +39,7 @@ email:
 # Links do perfil (deixe vazio o que não usar)
 links:
   lattes:      # http://lattes.cnpq.br/...
-  orcid:       # https://orcid.org/0000-0000-0000-0000
+  orcid: "https://orcid.org/0000-0003-0505-0667"
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
   site: "https://www.uni-regensburg.de/biologie-vorklinische-medizin/forschen/arbeitsgruppen/ag-hartig/team/dr-melina-de-souza-leite"
@@ -50,7 +50,7 @@ pt:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "Doutoranda em Ecologia (USP)", "Professor do IB-USP", "Professora"
-  vinculo_atual: "Analista de dados"
+  vinculo_atual: "Cientista de dados"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".
@@ -79,7 +79,7 @@ en:
   # Vínculo atual: curso (estudantes), cargo (docentes, técnicos) ou, para
   # ex-integrantes, a ocupação atual
   # ex.: "PhD student in Ecology (USP)", "Professor at IB-USP", "Professor"
-  vinculo_atual: "Data analyst"
+  vinculo_atual: "Data scientist"
 
   # Sua pesquisa em texto livre: abre a seção de pesquisa do perfil
   # (opcional; aceita markdown). Os projetos ficam mais abaixo, em "projetos".

@@ -39,7 +39,7 @@ email:
 # Links do perfil (deixe vazio o que não usar)
 links:
   lattes:      # http://lattes.cnpq.br/...
-  orcid:       # https://orcid.org/0000-0000-0000-0000
+  orcid: "https://orcid.org/0000-0002-5122-8238"
   scholar:     # https://scholar.google.com/citations?user=...
   github:      # https://github.com/seu-usuario
   site: "https://guibeckerweb.wixsite.com/thebeckerlab"
