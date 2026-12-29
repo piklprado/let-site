@@ -25,6 +25,8 @@ drift and selection), it discusses how their combinations create and
 maintain biological communities. It combines student-moderated paper
 discussions, computer exercises and lectures.
 
+[With [Luis Schiesari](https://lschiesari.wixsite.com/ecologia-aplicada), [Lucas Nascimento](https://www.projetosabia.ib.usp.br/equipe#h.ib19me2crdgh) and [Renata Pardini](https://cienciadaconservacao.weebly.com/).]{.curso-docentes}
+
 [Course website](https://ecologia.ib.usp.br/bie5778)
 :::
 
@@ -40,6 +42,8 @@ Foundations and applications of statistical modelling in biological
 research, including linear models, maximum likelihood and Bayesian
 inference, model checking and validation, and causal inference.
 Lectures, tutorials and data analysis exercises.
+
+[With [Diogo Melo](https://damelo.net/).]{.curso-docentes}
 
 [Course website](https://bie5781.github.io/)
 :::
@@ -59,6 +63,8 @@ their evolutionary context. It combines observational, experimental
 and mathematical modelling approaches, encourages critical thinking
 and discusses how ecological concepts apply to society.
 
+[With [Glauco Machado](https://g-spotlab.weebly.com/) and [Rodrigo Cogni](https://ecologia.ib.usp.br/ecoevo/).]{.curso-docentes}
+
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::
 
@@ -76,6 +82,8 @@ and limits of scientific knowledge in the biological sciences, as well
 as ethics, bioethics and the relations between science, values and
 society in the work of biologists and teachers.
 
+[With [João Cortese](https://biofilo.ib.usp.br/).]{.curso-docentes}
+
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
 
@@ -91,6 +99,8 @@ Intensive course on the foundations of building mathematical models of
 ecological, evolutionary and epidemiological dynamics. Salvador,
 every two years. 
 
+[With [Flora Bacelar](http://lattes.cnpq.br/0574729707263142), [Roberto Kraenkel](https://professores.ift.unesp.br/roberto.kraenkel/bem-vindo.html), [Gilson Correia de Carvalho](http://lattes.cnpq.br/8361386734266580) and [Elaine Cambui Barbosa](http://lattes.cnpq.br/6159095714435412).]{.curso-docentes}
+
 [Website](https://escolabiomat.com.br)
 :::
 :::
@@ -101,7 +111,7 @@ every two years.
 
 ::: {.curso-lista}
 ::: {.curso}
-[Curso intensivo]{.sobretitulo}
+[Intensive course]{.sobretitulo}
 
 ### Fitting models of species abundance distributions
 
@@ -109,7 +119,7 @@ Introduction to the *sads* package for fitting and evaluating species
 abundance distribution models. Ecology Institute at UNAM, Mexico
 City, September 2026.
 
-[Site](https://piklprado.github.io/sads_UNAM/)
+[Website](https://piklprado.github.io/sads_UNAM/)
 :::
 
 
@@ -124,6 +134,24 @@ Mayor de San Marcos, Lima, Peru, January 2025.
 
 
 [Site](https://pilaboratory.github.io/R_UNMSM/)
+:::
+
+::: {.curso}
+[Intensive course]{.sobretitulo}
+
+### Statistical models: linking data to theory
+
+Statistical inference module of the [Serrapilheira Training Program in
+Quantitative
+Ecology](https://serrapilheira.org/ano/formacao-em-ecologia-quantitativa-2024/).
+Foundations of statistical thinking to link theories and hypotheses to
+data: probability distributions, linear and generalized linear models,
+maximum likelihood, Bayesian statistics, causal inference and
+hierarchical models. January and February 2024.
+
+[With [Sara Mortara](https://liibre.netlify.app/) and [Diogo Melo](https://damelo.net/).]{.curso-docentes}
+
+[Website](https://statistical-modeling.github.io/2024/)
 :::
 
 ::: {.curso}

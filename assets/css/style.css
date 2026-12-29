@@ -523,3 +523,6 @@ figcaption { font-size: .85rem; color: var(--suave); margin-top: .4rem; line-hei
 .projeto-pubs { margin-top: .6rem; }
 .projeto-pubs-lista { margin: .75rem 0 .25rem; padding-left: 0; max-width: var(--prosa); font-size: .9rem; }
 .projeto-pubs-lista li { margin-bottom: .45rem; }
+
+/* Docentes com quem a disciplina é lecionada */
+.curso-docentes { display: block; font-size: .9rem; color: var(--suave); }

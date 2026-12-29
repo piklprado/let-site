@@ -26,6 +26,8 @@ seleção), discute como suas combinações criam e mantêm as
 comunidades biológicas. Combina discussões de artigos mediadas pelos
 estudantes, exercícios em computador e aulas teóricas.
 
+[Com [Luis Schiesari](https://lschiesari.wixsite.com/ecologia-aplicada), [Lucas Nascimento](https://www.projetosabia.ib.usp.br/equipe#h.ib19me2crdgh) e [Renata Pardini](https://cienciadaconservacao.weebly.com/).]{.curso-docentes}
+
 [Site da disciplina](https://ecologia.ib.usp.br/bie5778)
 :::
 
@@ -42,6 +44,8 @@ biológicas, incluindo modelos lineares, inferência por máxima
 verossimilhança e Bayesiana, diagnóstico e validação de modelos e
 inferência causal. Aulas teóricas, tutoriais e exercícios de análises
 de dados.
+
+[Com [Diogo Melo](https://damelo.net/).]{.curso-docentes}
 
 [Site da disciplina](https://bie5781.github.io/)
 :::
@@ -61,6 +65,8 @@ abordagens observacionais, experimentais e de modelagem matemática,
 estimula o pensamento crítico e discute a aplicação de conceitos
 ecológicos na sociedade.
 
+[Com [Glauco Machado](https://g-spotlab.weebly.com/) e [Rodrigo Cogni](https://ecologia.ib.usp.br/ecoevo/).]{.curso-docentes}
+
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0213&verdis=11)
 :::
 
@@ -78,6 +84,8 @@ pressupostos e limites do conhecimento científico nas ciências
 biológicas, e também ética, bioética e a relação entre ciência,
 valores e sociedade na atuação de biólogos e professores.
 
+[Com [João Cortese](https://biofilo.ib.usp.br/).]{.curso-docentes}
+
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=0410117)
 :::
 
@@ -92,6 +100,8 @@ img_curso("img/ensino/biomatematicaBA.png", alt = "Volterra e Lotka diante das e
 Curso intensivo sobre os fundamentos de construção de modelos
 matemáticos para descrever dinâmicas ecológicas, evolutivas e
 epidemiológicas. Salvador, Bianual.
+
+[Com [Flora Bacelar](http://lattes.cnpq.br/0574729707263142), [Roberto Kraenkel](https://professores.ift.unesp.br/roberto.kraenkel/bem-vindo.html), [Gilson Correia de Carvalho](http://lattes.cnpq.br/8361386734266580) e [Elaine Cambui Barbosa](http://lattes.cnpq.br/6159095714435412).]{.curso-docentes}
 
 [Site](https://escolabiomat.com.br)
 
@@ -128,6 +138,24 @@ Ciências Biológicas, Lima, Peru, Janeiro de 2025.
 
 
 [Site](https://pilaboratory.github.io/R_UNMSM/)
+:::
+
+::: {.curso}
+[Curso intensivo]{.sobretitulo}
+
+### Statistical models: linking data to theory
+
+Módulo de inferência estatística do [Programa de Formação em Ecologia
+Quantitativa](https://serrapilheira.org/ano/formacao-em-ecologia-quantitativa-2024/)
+do Instituto Serrapilheira. Fundamentos do raciocínio estatístico para
+ligar teorias e hipóteses a dados: distribuições de probabilidade,
+modelos lineares e generalizados, máxima verossimilhança, estatística
+Bayesiana, inferência causal e modelos hierárquicos. Janeiro e
+fevereiro de 2024.
+
+[Com [Sara Mortara](https://liibre.netlify.app/) e [Diogo Melo](https://damelo.net/).]{.curso-docentes}
+
+[Site](https://statistical-modeling.github.io/2024/)
 :::
 
 ::: {.curso}
