@@ -169,6 +169,8 @@ plantas ocorrem e quão abundantes são. Inclui uma excursão de campo
 para coleta de dados e a leitura crítica de artigos
 científicos. Oferecida de 2013 a 2023.
 
+[Com [Adriana Martini](https://labtrop.ib.usp.br/doku.php?id=equipe:adriana:start) e [Alexandre Oliveira](https://labtrop.ib.usp.br/doku.php?id=equipe:adalardo:start).]{.curso-docentes}
+
 [Ementa](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
 
@@ -180,6 +182,8 @@ científicos. Oferecida de 2013 a 2023.
 Cursos intensivos de construção de modelos matemáticos por grupos
 de estudantes das áreas de exatas e biológicas. São Paulo, 2011
 a 2020. 
+
+[Com [Roberto Kraenkel](https://professores.ift.unesp.br/roberto.kraenkel/bem-vindo.html), [Renato Coutinho](`r url_pessoa("renato-coutinho")`) e outros docentes.]{.curso-docentes}
 
 [Wikisite](https://ecologia.ib.usp.br/ssmb/)
 :::
@@ -194,6 +198,8 @@ teórico-prático, para fomentar diálogos interdisciplinares para
 pesquisa e ação.  São Paulo, Julho
 de 2023. 
 
+[Coordenado por [Lorena Barberia](https://dcp.fflch.usp.br/en/lorena-guadalupe-barberia), com muitos outros docentes.]{.curso-docentes}
+
 [Site](https://sites.usp.br/epischool/)
 
 :::
@@ -207,6 +213,8 @@ Curso de campo teórico-prático da Pós-Graduação em Ecologia da USP,
 com aulas teóricas, trabalhos práticos em grupo e individuais de
 proposição de hipóteses e de testes empíricos, e redação de relatórios
 em formato de artigo. Oferecido de 2007 a 2016.
+
+[Com [Glauco Machado](https://g-spotlab.weebly.com/), [Alexandre Oliveira](https://labtrop.ib.usp.br/doku.php?id=equipe:adalardo:start), [Adriana Martini](https://labtrop.ib.usp.br/doku.php?id=equipe:adriana:start) e outros docentes.]{.curso-docentes}
 
 [Site da disciplina](https://ecologia.ib.usp.br/curso/)
 :::

@@ -165,6 +165,8 @@ determine where plants occur and how abundant they are. It includes a
 field trip for data collection and the critical reading of scientific
 papers. Offered from 2013 to 2023.
 
+[With [Adriana Martini](https://labtrop.ib.usp.br/doku.php?id=equipe:adriana:start) and [Alexandre Oliveira](https://labtrop.ib.usp.br/doku.php?id=equipe:adalardo:start).]{.curso-docentes}
+
 [Syllabus](https://uspdigital.usp.br/jupiterweb/obterDisciplina?sgldis=BIE0320&verdis=5)
 :::
 
@@ -176,6 +178,8 @@ papers. Offered from 2013 to 2023.
 
 Intensive courses in which mixed groups of students from the exact and
 biological sciences build mathematical models. São Paulo, 2011 to 2020.
+
+[With [Roberto Kraenkel](https://professores.ift.unesp.br/roberto.kraenkel/bem-vindo.html), [Renato Coutinho](`r url_pessoa("renato-coutinho")`) and other instructors.]{.curso-docentes}
 
 [Wiki](https://ecologia.ib.usp.br/ssmb/)
 :::
@@ -190,6 +194,8 @@ A [São Paulo School of Advanced Science](https://espca.fapesp.br/home/)
 interdisciplinary dialogue for research and action. São Paulo, July
 2023. 
 
+[Coordinated by [Lorena Barberia](https://dcp.fflch.usp.br/en/lorena-guadalupe-barberia), with many other instructors.]{.curso-docentes}
+
 [Website](https://sites.usp.br/epischool/)
 :::
 
@@ -202,6 +208,8 @@ Theoretical and practical field course of the Graduate Program in
 Ecology at USP, with lectures, group and individual projects in which
 students propose hypotheses and empirical tests, and reports written
 as scientific papers. Offered from 2007 to 2016.
+
+[With [Glauco Machado](https://g-spotlab.weebly.com/), [Alexandre Oliveira](https://labtrop.ib.usp.br/doku.php?id=equipe:adalardo:start), [Adriana Martini](https://labtrop.ib.usp.br/doku.php?id=equipe:adriana:start) and other instructors.]{.curso-docentes}
 
 [Course website](https://ecologia.ib.usp.br/curso/)
 :::
